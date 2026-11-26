@@ -4,18 +4,49 @@
   "projectType": "application",
   "root": "packages/api",
   "sourceRoot": "packages/api/src",
+  "tags": [
+    "scope:api",
+    "type:app",
+    "lang:python"
+  ],
+  "implicitDependencies": [
+    "@onboarded/core",
+    "@onboarded/dba",
+    "@onboarded/shared"
+  ],
   "targets": {
     "serve": {
       "executor": "nx:run-commands",
       "options": {
-        "command": "python3 -m onboarded_api --reload",
-        "cwd": "packages/api",
-        "env": { "PYTHONPATH": "src:../dba/src" }
-      }
+        "cwd": "{workspaceRoot}",
+        "command": "scripts/py -m onboarded_api --reload"
+      },
+      "continuous": true
     },
     "test": {
       "executor": "nx:run-commands",
-      "options": { "command": "python3 -m pytest -q", "cwd": "packages/api" }
+      "options": {
+        "cwd": "{projectRoot}",
+        "command": "../../scripts/py -m pytest -q"
+      },
+      "cache": true,
+      "inputs": [
+        "default",
+        "^default",
+        "{workspaceRoot}/scripts/py"
+      ]
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "{workspaceRoot}",
+        "command": "scripts/py -m ruff check packages/api"
+      },
+      "cache": true,
+      "inputs": [
+        "default",
+        "{workspaceRoot}/pyproject.toml"
+      ]
     }
   }
 }

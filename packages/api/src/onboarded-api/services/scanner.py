@@ -21,7 +21,7 @@ from dataclasses import asdict, dataclass
 from pathlib import Path, PurePosixPath
 from typing import Any, Iterable, Iterator
 
-from onboarded_api.errors import BadRequest, Forbidden
+from onboarded_api.errors import BadRequest, Forbidden  # pyright: ignore[reportMissingImports]
 
 SEVERITY_ORDER = {"critical": 0, "error": 1, "warning": 2, "info": 3}
 SKIP_DIRS = {".git", "node_modules", "bin", "obj", "dist", ".venv", "__pycache__", ".nx"}
@@ -37,7 +37,6 @@ class ScanFinding:
     line: int
     match: str
     fixHint: str
-
 
 @dataclass
 class _Rule:
@@ -55,7 +54,6 @@ class _Rule:
         if self.scope and not any(fnmatch.fnmatch(name, g) for g in self.scope):
             return False
         return not any(_glob_match(rel_path, g) for g in self.exclude)
-
 
 def _glob_regex(pattern: str) -> re.Pattern:
     """Glob → regex with directory boundaries: `*` and `?` stay inside one segment,
@@ -79,10 +77,8 @@ def _glob_regex(pattern: str) -> re.Pattern:
         i += step
     return re.compile("".join(out) + r"\Z")
 
-
 def _glob_match(path: str, pattern: str) -> bool:
     return _glob_regex(pattern).match(path.lstrip("/")) is not None
-
 
 def exit_code(findings: Iterable[ScanFinding | dict]) -> int:
     sev = {f["severity"] if isinstance(f, dict) else f.severity for f in findings}
@@ -93,7 +89,6 @@ def exit_code(findings: Iterable[ScanFinding | dict]) -> int:
     if sev & {"warning", "info"}:
         return 3
     return 0
-
 
 class ScanEngine:
     def __init__(self, scan_rules: dict[str, dict[str, Any]], rule_ids: list[str] | None = None,
@@ -146,10 +141,8 @@ class ScanEngine:
             findings.extend(self.scan_text(text, rel))
         return n, findings
 
-
 def sort_findings(findings: list[ScanFinding]) -> list[ScanFinding]:
     return sorted(findings, key=lambda f: (SEVERITY_ORDER.get(f.severity, 9), f.file, f.line))
-
 
 def resolve_scan_paths(paths: list[str], roots: tuple[Path, ...], max_files: int) -> Iterator[tuple[Path, str]]:
     """Yield (absolute file, display path) for every file under `paths`.
@@ -179,7 +172,6 @@ def resolve_scan_paths(paths: list[str], roots: tuple[Path, ...], max_files: int
             if count > max_files:
                 raise BadRequest(f"More than {max_files} files requested; narrow the paths.")
             yield real, str(real.relative_to(root)).replace("\\", "/")
-
 
 def report(tenant: str, files_scanned: int, findings: list[ScanFinding]) -> dict[str, Any]:
     findings = sort_findings(findings)

@@ -699,12 +699,12 @@ def cmd_guard(a) -> None:
     gd = _git_dir()
     if not gd:
         die("not a git repository")
-    hook = gd / "hooks" / "pre-commit"
+    hook = gd / "hooks" / "pre-commit" # type: ignore
     if hook.exists() and "ob-instance guard" not in hook.read_text():
         die(f"{hook} exists and is not ours — add this line to it:\n  python3 packages/core/scripts/ob_instance.py _precommit || exit 1")
     hook.parent.mkdir(parents=True, exist_ok=True)
     hook.write_text(HOOK)
-    hook.chmod(0o755)
+    hook.chmod(755)
     ok(f"pre-commit guard installed; exclude rules cover {len(confidential_slugs())} confidential instance(s)")
 
 
@@ -722,6 +722,7 @@ def cmd_precommit(a) -> int:
 
 
 def main(argv=None) -> int:
+    assert __doc__ is not None
     p = argparse.ArgumentParser(prog="ob-instance", description=__doc__.split("\n\n")[0])
     sub = p.add_subparsers(dest="cmd", required=True)
 

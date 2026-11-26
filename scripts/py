@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# ─────────────────────────────────────────────────────────────────────────────
+# scripts/py — the workspace Python, for Nx targets, just recipes and humans.
+#
+#   scripts/py -m pytest -q          scripts/py -m onboarded_api --reload
+#   scripts/py -m ruff check packages/api
+#
+# Uses $PY if set, else <repo>/.venv/bin/python (just mvp-install), else python3.
+# Puts every package's src/ on PYTHONPATH so a checkout works before `pip install -e`.
+# ─────────────────────────────────────────────────────────────────────────────
+set -euo pipefail
+REPO=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+
+if [ -n "${PY:-}" ]; then py=$PY
+elif [ -x "$REPO/.venv/bin/python" ]; then py=$REPO/.venv/bin/python
+else py=python3
+fi
+
+src=""
+for d in api dba admin-cli feedback; do src="$src:$REPO/packages/$d/src"; done
+export PYTHONPATH="${src#:}${PYTHONPATH:+:$PYTHONPATH}"
+
+exec "$py" "$@"

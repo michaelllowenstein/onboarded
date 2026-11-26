@@ -1,10 +1,48 @@
 {
   "name": "@onboarded/dba",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "root": "packages/dba",
+  "sourceRoot": "packages/dba/src",
+  "tags": [
+    "scope:dba",
+    "type:lib",
+    "lang:python"
+  ],
+  "implicitDependencies": [
+    "@onboarded/core"
+  ],
   "targets": {
     "test": {
       "executor": "nx:run-commands",
       "options": {
-        "command": "PYTHONPATH=packages/dba/src python3 -m pytest packages/dba/tests/ -v"
+        "cwd": "{projectRoot}",
+        "command": "../../scripts/py -m pytest -q"
+      },
+      "cache": true,
+      "inputs": [
+        "default",
+        "^default",
+        "{workspaceRoot}/scripts/py"
+      ]
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "{workspaceRoot}",
+        "command": "scripts/py -m ruff check packages/dba"
+      },
+      "cache": true,
+      "inputs": [
+        "default",
+        "{workspaceRoot}/pyproject.toml"
+      ]
+    },
+    "cli": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "{workspaceRoot}",
+        "command": "scripts/py -m dba"
       }
     }
   }

@@ -1,0 +1,27 @@
+# Onboarded API — build from the repo root:
+#   docker build -f deploy/docker/Dockerfile.api -t onboarded-api .
+FROM python:3.13-slim AS base
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 \
+    OB_REPO_ROOT=/srv/onboarded OB_API_HOST=0.0.0.0 OB_API_PORT=8000
+WORKDIR /srv/onboarded
+
+# Dependencies first (cache-friendly), then the code the API reads at runtime.
+COPY packages/dba/pyproject.toml packages/dba/
+COPY packages/dba/src packages/dba/src
+COPY packages/api/pyproject.toml packages/api/
+COPY packages/api/src packages/api/src
+RUN pip install ./packages/dba[postgres] ./packages/api
+
+# Runtime data: tenants (domain.json + ticket scripts), the shared normalizer, instance manifests.
+COPY nx.json ./
+COPY packages/core/tenants packages/core/tenants
+COPY packages/core/scripts/domain_view.py packages/core/scripts/
+COPY instances instances
+COPY packages/cli/tests/fixtures packages/cli/tests/fixtures
+
+RUN useradd --system --uid 10001 onboarded
+USER onboarded
+EXPOSE 8000
+HEALTHCHECK --interval=10s --timeout=3s --retries=5 \
+  CMD python -c "import urllib.request,sys; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)" || exit 1
+CMD ["python", "-m", "onboarded_api"]

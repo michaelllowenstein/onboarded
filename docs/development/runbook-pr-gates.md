@@ -175,6 +175,8 @@ smoke items that need extra setup.
 | 15 | `chore/shell-lint` | shellcheck, zsh | `--changed` lints every shell file this branch touched vs master |
 | 16 | `chore/python-entrypoints` | venv | `python -m <pkg> --help` for every package; console scripts resolve |
 | 17 | `fix/lint-findings` | shellcheck, zsh, ruff (in `.venv` via `just mvp-install`) | from here `lint-shell.sh --all` is a gate, not just hygiene |
+| 18 | `chore/nx-projects` | `npm install` (for the Nx steps) | `npx nx run-many -t test --exclude=@onboarded/feedback` until roadmap O6 |
+| 19 | `feat/demo-mode` | `git` (fixture repos); network only for real demos | then follow `docs/development/runbook-demos.md` |
 
 ---
 
@@ -355,10 +357,13 @@ exec-enabled checks) then skip.
 | `scripts/pr.sh flow NN` | routine + smoke list for one PR |
 | `scripts/pr.sh start NN [--patch F] [--force]` | branch for PR NN |
 | `scripts/pr.sh gate NN [--fast] [--strict] [--only] [-v]` | run the gate |
-| `scripts/pr.sh smoke NN` | manual checklist |
+| `scripts/pr.sh smoke NN` | manual checklist |cccccccccccccccccccccccccccccccccccc
 | `scripts/pr.sh finish NN [--push]` | push + open PR (requires strict green) |
 | `scripts/lint-shell.sh [--changed [BASE] \| --all \| FILE…] [-- ARGS]` | ShellCheck / `zsh -n` |
 | `just gate NN [flags]` · `just pr <cmd> NN` · `make gate PR=NN FLAGS=…` | shortcuts |
 
 Environment knobs: `GATE_API_URL`, `LINT_SEVERITY`, `NO_COLOR`, `OB_DB_PORT`,
-`OB_DB_USER`, `PY` (Python used by the gates).
+`OB_DB_USER`, `PY` (Python used by the gates and by `scripts/py`).
+
+Per package (PR-18 onward): `npx nx test @onboarded/api`, `npx nx lint @onboarded/core`,
+`npx nx run @onboarded/admin-cli:cli -- tenants`, `scripts/py -m <module>` for anything else.

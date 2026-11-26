@@ -10,7 +10,7 @@
 all backed by one **REST API** that serves the same data the portal compiles in.
 
 This continues the scratch-build plan (`onboarded-scratch-build-plan.md`, PR-1…PR-8) as
-**PR-9…PR-17**. Each PR ships as an overlay archive (see *Applying the archives*) and
+**PR-9…PR-19**. Each PR ships as an overlay archive (see *Applying the archives*) and
 carries its own **gate** — the routine every PR must pass before the next one starts is in
 [`PR_WORKFLOW.md`](PR_WORKFLOW.md) (`scripts/pr.sh start → gate → smoke → finish`); the
 hands-on runbook, including ShellCheck, is `docs/development/runbook-pr-gates.md`.
@@ -56,6 +56,7 @@ hands-on runbook, including ShellCheck, is `docs/development/runbook-pr-gates.md
 | # | Finding | Recommendation |
 |---|---|---|
 | O1 | zsh scan engine uses `grep -E` (ERE). Rules with look-aheads (`todo_comment`, and now `missing_cancellation_token`) error silently there (`2>/dev/null`) while the API/CLI (Python `re`) honour them | switch the engine to `rg` → `grep -P` fallback and declare patterns PCRE in `tenant.schema.json` |
+| O7 | Portal has no `lint` target: ESLint is not in `devDependencies` | `npx nx g @nx/angular:setup-eslint`-style setup (or `@angular-eslint`), then add `lint` to the portal |
 | O2 | `package-lock.json` is stale (no resolved `typescript`, mixed versions) | `rm package-lock.json && npm install`, commit |
 | O3 | `deploy/local/db/.env` (local Postgres passwords) appears in the export | confirm it is untracked; rotate if it was ever pushed |
 | O4 | Hand-written API types in `shared` | generate from `/openapi.json` with `openapi-typescript` once the API settles |
@@ -88,6 +89,8 @@ hands-on runbook, including ShellCheck, is `docs/development/runbook-pr-gates.md
 | 15 | `chore/shell-lint` | scripts, docs | `.shellcheckrc`, `scripts/lint-shell.sh`, `.gitattributes` (LF), `pr.sh doctor`, gates runbook | `gate 15` (bash -n, CRLF, ShellCheck on tooling + changed files, `zsh -n`) | `tooling` |
 | 16 | `chore/python-entrypoints` | dba, api, admin-cli, feedback | guarded `__main__` everywhere, `onboarded-api --host/--port/--version`, documented `__init__`s, feedback made installable (`ob-feedback telemetry …`) | `gate 16` (help/version/console scripts, framework-free services) | `python-entrypoints` |
 | 17 | `fix/lint-findings` | cli data, core, dba, api, root | fixes from the first real `lint-shell.sh --all` run; ruff rules pinned (`E4 E7 E9 F`) with scoped ignores; F12, F13 | `gate 17` (repo-wide ShellCheck + `zsh -n`, ruff clean, regressions for F12/F13) | `lint-fixes` |
+| 18 | `chore/nx-projects` | all 8 packages, root | complete `project.json` everywhere (tags, implicit deps, `test`/`lint`/`cli`/`serve`/`typecheck`), `scripts/py`, `nx.json` defaultBase `master` + cache inputs | `gate 18` (structure, cross-refs, `package.json` scripts → real targets, `nx show projects`) | `nx-projects` |
+| 19 | `feat/demo-mode` | core, root scripts, portal | `derive_domain.py` drafts a tenant from any repo (10 stack layouts, stack + secrets rule packs, status enum, glossary xrefs); `scripts/demo.sh` new/tour/use/portal/list/rm on confidential instances; portal `-c demo`; runbook `docs/development/runbook-demos.md` | `gate 19` (deriver tests, both regex engines, e2e new→tour→rm in throwaway HOME + clone, git stays clean) | `demo-mode` |
 
 Merge order is linear (each branch is cut from the previous). PR-11 needs only PR-9/10;
 PR-12 needs only PR-9 (snapshots) — they can be reviewed in parallel.
@@ -122,7 +125,7 @@ scripts/pr.sh gate 00 --strict && scripts/pr.sh finish 00 --push
 scripts/pr.sh start 09 --patch PR-09.patch     # refuses unless PR-00 is green on HEAD
 scripts/pr.sh gate 09 --strict
 scripts/pr.sh smoke 09
-scripts/pr.sh finish 09 --push                 # … then 10 through 17 the same way
+scripts/pr.sh finish 09 --push                 # … then 10 through 19 the same way
 ```
 
 If `git am` stops on drift: resolve, `git add`, `git am --continue`, then gate.

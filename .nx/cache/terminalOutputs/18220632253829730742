@@ -1,0 +1,5 @@
+> npx tsc -p packages/portal/tsconfig.app.json --noEmit
+
+[1mnpm[22m [96mnotice[39m [94mrun[39m @onboarded/source@0.0.0 npx
+[1mnpm[22m [96mnotice[39m [94mrun[39m 'tsc' -p packages/portal/tsconfig.app.json --noEmit
+⠙[1G[0K

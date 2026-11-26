@@ -1,5 +1,139 @@
 {
   "nodes": {
+    "@onboarded/admin-cli": {
+      "name": "@onboarded/admin-cli",
+      "type": "app",
+      "data": {
+        "root": "packages/admin-cli",
+        "name": "@onboarded/admin-cli",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "projectType": "application",
+        "sourceRoot": "packages/admin-cli/src",
+        "tags": [
+          "scope:admin-cli",
+          "type:app",
+          "lang:python"
+        ],
+        "implicitDependencies": [
+          "@onboarded/api",
+          "@onboarded/dba",
+          "@onboarded/core"
+        ],
+        "targets": {
+          "cli": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/py -m onboarded_admin"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "test": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/admin-cli",
+              "command": "../../scripts/py -m pytest -q"
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "^default",
+              "{workspaceRoot}/scripts/py"
+            ],
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/py -m ruff check packages/admin-cli"
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "{workspaceRoot}/pyproject.toml"
+            ],
+            "configurations": {},
+            "parallelism": true
+          }
+        }
+      }
+    },
+    "@onboarded/feedback": {
+      "name": "@onboarded/feedback",
+      "type": "lib",
+      "data": {
+        "root": "packages/feedback",
+        "name": "@onboarded/feedback",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "projectType": "library",
+        "sourceRoot": "packages/feedback/src",
+        "tags": [
+          "scope:feedback",
+          "type:lib",
+          "lang:python",
+          "status:wip"
+        ],
+        "implicitDependencies": [
+          "@onboarded/core"
+        ],
+        "targets": {
+          "cli": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/py -m onboarded_feedback"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "smoke": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "commands": [
+                "scripts/py -m onboarded_feedback --version",
+                "scripts/py -c \"import onboarded_feedback.telemetry\""
+              ],
+              "parallel": false
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "test": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/feedback",
+              "command": "../../scripts/py -m pytest -q"
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "^default",
+              "{workspaceRoot}/scripts/py"
+            ],
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/py -m ruff check packages/feedback"
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "{workspaceRoot}/pyproject.toml"
+            ],
+            "configurations": {},
+            "parallelism": true
+          }
+        }
+      }
+    },
     "@onboarded/portal": {
       "name": "@onboarded/portal",
       "type": "app",
@@ -7,7 +141,10 @@
         "root": "packages/portal",
         "name": "@onboarded/portal",
         "tags": [
-          "npm:private"
+          "npm:private",
+          "scope:portal",
+          "type:app",
+          "lang:ts"
         ],
         "metadata": {
           "targetGroups": {},
@@ -32,7 +169,7 @@
                 }
               ],
               "styles": [
-                "packages/portal/src/styles.scss"
+                "packages/portal/src/styles.css"
               ],
               "scripts": []
             },
@@ -46,47 +183,60 @@
                   },
                   {
                     "type": "anyComponentStyle",
-                    "maximumWarning": "4kB",
-                    "maximumError": "8kB"
+                    "maximumWarning": "8kB",
+                    "maximumError": "10kB"
                   }
                 ],
                 "outputHashing": "all",
                 "fileReplacements": [
                   {
-                    "replace": "packages/portal/src/environments/environment.ts",
-                    "with": "packages/portal/src/environments/environment.prod.ts"
+                    "replace": "packages/portal/src/envs/env.ts",
+                    "with": "packages/portal/src/envs/env.prod.ts"
                   }
                 ]
               },
               "msi": {
-                "budgets": [
-                  {
-                    "type": "initial",
-                    "maximumWarning": "500kB",
-                    "maximumError": "1MB"
-                  }
-                ],
-                "outputHashing": "all"
-              },
-              "generic": {
                 "fileReplacements": [
                   {
-                    "replace": "packages/portal/src/environments/environment.ts",
-                    "with": "packages/portal/src/environments/environment.generic.ts"
+                    "replace": "packages/portal/src/envs/env.ts",
+                    "with": "packages/portal/src/envs/env.msi.ts"
                   }
                 ]
               },
+              "flotilla": {
+                "fileReplacements": [
+                  {
+                    "replace": "packages/portal/src/envs/env.ts",
+                    "with": "packages/portal/src/envs/env.flotilla.ts"
+                  }
+                ]
+              },
+              "generic": {},
               "development": {
                 "optimization": false,
                 "extractLicenses": false,
                 "sourceMap": true
+              },
+              "demo": {
+                "fileReplacements": [
+                  {
+                    "replace": "packages/portal/src/envs/env.ts",
+                    "with": "packages/portal/src/envs/env.demo.ts"
+                  }
+                ]
               }
             },
             "defaultConfiguration": "production",
-            "parallelism": true,
             "dependsOn": [
-              "^build"
+              "^build",
+              {
+                "projects": [
+                  "@onboarded/core"
+                ],
+                "target": "generate-ts"
+              }
             ],
+            "parallelism": true,
             "inputs": [
               "production",
               "^production"
@@ -95,6 +245,9 @@
           },
           "serve": {
             "executor": "@angular/build:dev-server",
+            "options": {
+              "proxyConfig": "packages/portal/proxy.conf.json"
+            },
             "configurations": {
               "production": {
                 "buildTarget": "@onboarded/portal:build:production"
@@ -104,16 +257,27 @@
               },
               "generic": {
                 "buildTarget": "@onboarded/portal:build:generic,development"
+              },
+              "msi": {
+                "buildTarget": "@onboarded/portal:build:msi,development"
+              },
+              "flotilla": {
+                "buildTarget": "@onboarded/portal:build:flotilla,development"
+              },
+              "demo": {
+                "buildTarget": "@onboarded/portal:build:demo,development"
               }
             },
             "defaultConfiguration": "development",
-            "options": {},
-            "parallelism": true
-          },
-          "extract-i18n": {
-            "executor": "@angular/build:extract-i18n",
-            "configurations": {},
-            "options": {},
+            "continuous": true,
+            "dependsOn": [
+              {
+                "projects": [
+                  "@onboarded/core"
+                ],
+                "target": "generate-ts"
+              }
+            ],
             "parallelism": true
           },
           "test": {
@@ -128,16 +292,8 @@
                 }
               ],
               "styles": [
-                "packages/portal/src/styles.scss"
+                "packages/portal/src/styles.css"
               ]
-            },
-            "configurations": {},
-            "parallelism": true
-          },
-          "typecheck": {
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "tsc -p packages/portal/tsconfig.app.json --noEmit"
             },
             "configurations": {},
             "parallelism": true,
@@ -146,19 +302,49 @@
               "^default"
             ],
             "cache": true
+          },
+          "typecheck": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "npx tsc -p packages/portal/tsconfig.app.json --noEmit"
+            },
+            "dependsOn": [
+              {
+                "projects": [
+                  "@onboarded/core"
+                ],
+                "target": "generate-ts"
+              }
+            ],
+            "cache": true,
+            "inputs": [
+              "default",
+              "^default"
+            ],
+            "configurations": {},
+            "parallelism": true
+          },
+          "extract-i18n": {
+            "executor": "@angular/build:extract-i18n",
+            "configurations": {},
+            "options": {},
+            "parallelism": true
           }
         },
         "$schema": "../../node_modules/nx/schemas/project-schema.json",
         "projectType": "application",
-        "prefix": "ob",
         "sourceRoot": "packages/portal/src",
+        "prefix": "ob",
+        "implicitDependencies": [
+          "@onboarded/shared"
+        ],
         "generators": {
           "@schematics/angular:component": {
             "inlineStyle": true,
             "style": "css"
           }
-        },
-        "implicitDependencies": []
+        }
       }
     },
     "@onboarded/shared": {
@@ -168,7 +354,10 @@
         "root": "packages/shared",
         "name": "@onboarded/shared",
         "tags": [
-          "npm:private"
+          "npm:private",
+          "scope:shared",
+          "type:lib",
+          "lang:ts"
         ],
         "metadata": {
           "targetGroups": {},
@@ -181,24 +370,45 @@
           }
         },
         "targets": {
+          "generate": {
+            "executor": "nx:noop",
+            "dependsOn": [
+              {
+                "projects": [
+                  "@onboarded/core"
+                ],
+                "target": "generate-ts"
+              }
+            ],
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "cache": false
+          },
           "typecheck": {
             "executor": "nx:run-commands",
             "options": {
-              "command": "tsc -p packages/shared/tsconfig.json --noEmit"
+              "cwd": "",
+              "command": "npx tsc -p packages/shared/tsconfig.json --noEmit --strict"
             },
-            "configurations": {},
-            "parallelism": true,
+            "dependsOn": [
+              "generate"
+            ],
+            "cache": true,
             "inputs": [
               "default",
               "^default"
             ],
-            "cache": true
+            "configurations": {},
+            "parallelism": true
           }
         },
         "$schema": "../../node_modules/nx/schemas/project-schema.json",
         "projectType": "library",
         "sourceRoot": "packages/shared/src",
-        "implicitDependencies": []
+        "implicitDependencies": [
+          "@onboarded/core"
+        ]
       }
     },
     "@onboarded/core": {
@@ -208,7 +418,10 @@
         "root": "packages/core",
         "name": "@onboarded/core",
         "tags": [
-          "npm:private"
+          "npm:private",
+          "scope:core",
+          "type:lib",
+          "lang:python"
         ],
         "metadata": {
           "targetGroups": {},
@@ -222,19 +435,70 @@
           "validate": {
             "executor": "nx:run-commands",
             "options": {
-              "command": "python3 packages/core/scripts/validate_domain.py --all",
-              "cwd": ""
+              "cwd": "",
+              "command": "scripts/py packages/core/scripts/validate_domain.py --all"
             },
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/tenants/**/domain/*.json",
+              "{projectRoot}/data/**/*",
+              "{projectRoot}/scripts/validate_domain.py"
+            ],
             "configurations": {},
             "parallelism": true
           },
           "generate": {
             "executor": "nx:run-commands",
-            "cache": false,
             "options": {
-              "command": "python3 packages/core/scripts/generate_adapters.py --all",
-              "cwd": ""
+              "cwd": "",
+              "command": "scripts/py packages/core/scripts/generate_adapters.py --all"
             },
+            "cache": false,
+            "configurations": {},
+            "parallelism": true
+          },
+          "generate-ts": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/py packages/core/scripts/generate_adapters.py --all --ts-only"
+            },
+            "cache": false,
+            "outputs": [
+              "{workspaceRoot}/packages/shared/src/lib/tenants"
+            ],
+            "configurations": {},
+            "parallelism": true
+          },
+          "check-generated": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "commands": [
+                "scripts/py packages/core/scripts/generate_adapters.py --all --ts-only",
+                "git diff --exit-code --stat -- packages/shared/src/lib/tenants"
+              ],
+              "parallel": false
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "commands": [
+                "scripts/py -m ruff check packages/core/scripts",
+                "scripts/lint-shell.sh $(git ls-files packages/core | grep -E '\\.(sh|zsh)$')"
+              ],
+              "parallel": false
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "{workspaceRoot}/pyproject.toml",
+              "{workspaceRoot}/.shellcheckrc"
+            ],
             "configurations": {},
             "parallelism": true
           }
@@ -244,6 +508,68 @@
         "implicitDependencies": []
       }
     },
+    "@onboarded/api": {
+      "name": "@onboarded/api",
+      "type": "app",
+      "data": {
+        "root": "packages/api",
+        "name": "@onboarded/api",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "projectType": "application",
+        "sourceRoot": "packages/api/src",
+        "tags": [
+          "scope:api",
+          "type:app",
+          "lang:python"
+        ],
+        "implicitDependencies": [
+          "@onboarded/core",
+          "@onboarded/dba",
+          "@onboarded/shared"
+        ],
+        "targets": {
+          "serve": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/py -m onboarded_api --reload"
+            },
+            "continuous": true,
+            "configurations": {},
+            "parallelism": true
+          },
+          "test": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/api",
+              "command": "../../scripts/py -m pytest -q"
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "^default",
+              "{workspaceRoot}/scripts/py"
+            ],
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/py -m ruff check packages/api"
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "{workspaceRoot}/pyproject.toml"
+            ],
+            "configurations": {},
+            "parallelism": true
+          }
+        }
+      }
+    },
     "@onboarded/cli": {
       "name": "@onboarded/cli",
       "type": "lib",
@@ -251,7 +577,10 @@
         "root": "packages/cli",
         "name": "@onboarded/cli",
         "tags": [
-          "npm:private"
+          "npm:private",
+          "scope:cli",
+          "type:lib",
+          "lang:shell"
         ],
         "metadata": {
           "targetGroups": {},
@@ -266,6 +595,7 @@
           "test-bats": {
             "executor": "nx:run-commands",
             "options": {
+              "cwd": "",
               "commands": [
                 "bats packages/cli/tests/bats/nav/test_nav_generic.bats --formatter tap",
                 "bats packages/cli/tests/bats/nav/test_nav_msi.bats --formatter tap",
@@ -275,11 +605,28 @@
             },
             "configurations": {},
             "parallelism": true
+          },
+          "lint": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/lint-shell.sh $(git ls-files packages/cli | grep -E '\\.(sh|zsh)$')"
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "{workspaceRoot}/.shellcheckrc"
+            ],
+            "configurations": {},
+            "parallelism": true
           }
         },
         "$schema": "../../node_modules/nx/schemas/project-schema.json",
         "projectType": "library",
-        "implicitDependencies": []
+        "sourceRoot": "packages/cli/src",
+        "implicitDependencies": [
+          "@onboarded/core"
+        ]
       }
     },
     "@onboarded/dba": {
@@ -288,18 +635,57 @@
       "data": {
         "root": "packages/dba",
         "name": "@onboarded/dba",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "projectType": "library",
+        "sourceRoot": "packages/dba/src",
+        "tags": [
+          "scope:dba",
+          "type:lib",
+          "lang:python"
+        ],
+        "implicitDependencies": [
+          "@onboarded/core"
+        ],
         "targets": {
           "test": {
             "executor": "nx:run-commands",
             "options": {
-              "command": "PYTHONPATH=packages/dba/src python3 -m pytest packages/dba/tests/ -v"
+              "cwd": "packages/dba",
+              "command": "../../scripts/py -m pytest -q"
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "^default",
+              "{workspaceRoot}/scripts/py"
+            ],
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/py -m ruff check packages/dba"
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "{workspaceRoot}/pyproject.toml"
+            ],
+            "configurations": {},
+            "parallelism": true
+          },
+          "cli": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/py -m dba"
             },
             "configurations": {},
             "parallelism": true
           }
-        },
-        "implicitDependencies": [],
-        "tags": []
+        }
       }
     }
   },
@@ -13779,7 +14165,36 @@
     }
   },
   "dependencies": {
+    "@onboarded/admin-cli": [
+      {
+        "source": "@onboarded/admin-cli",
+        "target": "@onboarded/api",
+        "type": "implicit"
+      },
+      {
+        "source": "@onboarded/admin-cli",
+        "target": "@onboarded/dba",
+        "type": "implicit"
+      },
+      {
+        "source": "@onboarded/admin-cli",
+        "target": "@onboarded/core",
+        "type": "implicit"
+      }
+    ],
+    "@onboarded/feedback": [
+      {
+        "source": "@onboarded/feedback",
+        "target": "@onboarded/core",
+        "type": "implicit"
+      }
+    ],
     "@onboarded/portal": [
+      {
+        "source": "@onboarded/portal",
+        "target": "@onboarded/shared",
+        "type": "implicit"
+      },
       {
         "source": "@onboarded/portal",
         "target": "npm:@angular/core",
@@ -13806,10 +14221,45 @@
         "type": "static"
       }
     ],
-    "@onboarded/shared": [],
+    "@onboarded/shared": [
+      {
+        "source": "@onboarded/shared",
+        "target": "@onboarded/core",
+        "type": "implicit"
+      }
+    ],
     "@onboarded/core": [],
-    "@onboarded/cli": [],
-    "@onboarded/dba": [],
+    "@onboarded/api": [
+      {
+        "source": "@onboarded/api",
+        "target": "@onboarded/core",
+        "type": "implicit"
+      },
+      {
+        "source": "@onboarded/api",
+        "target": "@onboarded/dba",
+        "type": "implicit"
+      },
+      {
+        "source": "@onboarded/api",
+        "target": "@onboarded/shared",
+        "type": "implicit"
+      }
+    ],
+    "@onboarded/cli": [
+      {
+        "source": "@onboarded/cli",
+        "target": "@onboarded/core",
+        "type": "implicit"
+      }
+    ],
+    "@onboarded/dba": [
+      {
+        "source": "@onboarded/dba",
+        "target": "@onboarded/core",
+        "type": "implicit"
+      }
+    ],
     "npm:@algolia/abtesting": [
       {
         "source": "npm:@algolia/abtesting",
@@ -32721,5 +33171,5 @@
   },
   "version": "6.0",
   "errors": [],
-  "computedAt": 1794641841770
+  "computedAt": 1795684412591
 }

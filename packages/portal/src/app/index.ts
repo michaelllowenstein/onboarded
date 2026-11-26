@@ -1,5 +1,10 @@
+import { NgIf } from '@angular/common';
 import { Component, inject, signal } from '@angular/core';
-import { RouterOutlet, RouterLink, RouterLinkActive } from '@angular/router';
+import {
+  RouterOutlet,
+  RouterLink,
+  RouterLinkActive
+} from '@angular/router';
 import { DomainService } from './core/services/domain';
 
 interface NavItem {
@@ -11,7 +16,7 @@ interface NavItem {
 @Component({
   selector: 'ob-root',
   standalone: true,
-  imports: [RouterOutlet, RouterLink, RouterLinkActive],
+  imports: [NgIf, RouterOutlet, RouterLink, RouterLinkActive],
   templateUrl: './index.html',
   styleUrls: ['./index.scss'],
 })

@@ -16,3 +16,4 @@ packages/dba/.venv/
 
 # PR gate state (scripts/pr.sh)
 .gates/
+patch/

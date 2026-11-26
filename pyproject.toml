@@ -8,6 +8,7 @@ dependencies = [
     "onboarded-api",
     "onboarded-admin",
     "onboarded-feedback",
+    "pytest>=9.2.0",
 ]
 
 [dependency-groups]

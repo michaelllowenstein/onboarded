@@ -3,10 +3,20 @@
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
   "projectType": "library",
   "root": "packages/cli",
+  "sourceRoot": "packages/cli/src",
+  "tags": [
+    "scope:cli",
+    "type:lib",
+    "lang:shell"
+  ],
+  "implicitDependencies": [
+    "@onboarded/core"
+  ],
   "targets": {
     "test-bats": {
       "executor": "nx:run-commands",
       "options": {
+        "cwd": "{workspaceRoot}",
         "commands": [
           "bats packages/cli/tests/bats/nav/test_nav_generic.bats --formatter tap",
           "bats packages/cli/tests/bats/nav/test_nav_msi.bats --formatter tap",
@@ -14,6 +24,18 @@
         ],
         "parallel": false
       }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "{workspaceRoot}",
+        "command": "scripts/lint-shell.sh $(git ls-files packages/cli | grep -E '\\.(sh|zsh)$')"
+      },
+      "cache": true,
+      "inputs": [
+        "default",
+        "{workspaceRoot}/.shellcheckrc"
+      ]
     }
   }
 }

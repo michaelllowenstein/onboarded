@@ -1,0 +1,26 @@
+# Onboarded MVP stack:  docker compose up --build   → portal http://localhost:4200
+#   api     FastAPI on :8000 (internal), tenants baked into the image
+#   portal  nginx serving the Angular build, proxying /api → api
+# The DBA database is the separate local Postgres (deploy/local/db); point the API at it
+# with OB_DB_HOST/OB_DB_PORT/OB_DB_USER/OB_DB_PASSWORD in .env if you want to run SQL.
+name: onboarded
+services:
+  api:
+    build: { context: ., dockerfile: deploy/docker/Dockerfile.api }
+    environment:
+      OB_API_CORS_ORIGINS: http://localhost:4200
+      OB_API_DBA_EXEC: ${OB_API_DBA_EXEC:-0}
+      OB_DB_HOST: ${OB_DB_HOST:-host.docker.internal}
+      OB_DB_PORT: ${OB_DB_PORT:-55432}
+      OB_DB_USER: ${OB_DB_USER:-}
+      OB_DB_PASSWORD: ${OB_DB_PASSWORD:-}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    ports: ["127.0.0.1:8000:8000"]
+  portal:
+    build:
+      context: .
+      dockerfile: deploy/docker/Dockerfile.portal
+      args: { TENANT: "${OB_TENANT:-generic}" }
+    depends_on:
+      api: { condition: service_healthy }
+    ports: ["127.0.0.1:4200:80"]

@@ -40,6 +40,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         app.state.settings = settings
+        assert settings is not None
         app.state.store = DomainStore(settings.tenants_dir, settings.core_scripts).load()
         app.state.dba_available = dba_available()
         yield
@@ -56,6 +57,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         msgs = "; ".join(f"{'.'.join(str(p) for p in e['loc'])}: {e['msg']}" for e in exc.errors())
         return _problem(422, "Invalid request", msgs)
 
+    assert settings is not None
     app.add_middleware(CORSMiddleware, allow_origins=list(settings.cors_origins),
                        allow_methods=["GET", "POST"], allow_headers=["*"])
     app.include_router(system.router)

@@ -2,6 +2,7 @@
 
 > Step-by-step operations, tool setup, ShellCheck and troubleshooting:
 > `docs/development/runbook-pr-gates.md`. Check your machine first with `scripts/pr.sh doctor`.
+> Live demos on any repository (PR-19): `docs/development/runbook-demos.md`.
 
 Every PR in `MVP_ROADMAP.md` §4 goes through the same seven steps, driven by
 `scripts/pr.sh`. A PR is "done" only when its **gate is green in `--strict` mode on the
@@ -29,6 +30,7 @@ The next PR cannot `start` until then.
 | 7 | merge | after review, on the merged branch: `scripts/pr.sh gate NN --strict` again (a merge is a new commit, so the marker is `stale` and `start` of the next PR refuses until the merged result is green) |
 
 Shortcuts: `just gate NN [flags]`, `just pr <cmd> NN`, `make gate PR=NN`.
+Per-package work outside the routine goes through Nx: `npx nx test|lint @onboarded/<pkg>`.
 
 Exit codes: `0` green · `1` a step failed · `2` usage or precondition (dirty tree, gate not green).
 
@@ -65,6 +67,8 @@ Exit codes: `0` green · `1` a step failed · `2` usage or precondition (dirty t
 | **15** shell lint | `.shellcheckrc`; every bash script parses; no CRLF in shell files; `.gitattributes` pins LF; ShellCheck on PR tooling and on every shell file changed vs master; `zsh -n` on zsh files; `pr.sh doctor` runs; runbook present | `doctor` all ✔; `lint-shell.sh --all` triage; editor extension agrees |
 | **16** entry points | every `src/` dir is a package; importing `pkg.__main__` doesn't run it; `python -m <pkg> --help` for dba / api / admin / feedback; `__version__` == pyproject; console scripts resolve; API services import without FastAPI; feedback telemetry round-trip; `suggest` exits 3 | `--help`/`--version` of each installed script; `ob_telemetry_show` from zsh |
 | **17** lint findings | generic `nav_maps_db.zsh` only in `+=( "k" "v" )` form (10 entries); `validate_domain` unknown tenant → message + exit 1; ruff rules pinned and clean; **ShellCheck + `zsh -n` on the whole repo** | `lint-shell.sh --all` clean on your machine; generic DB maps load in zsh |
+| **18** Nx projects | `scripts/py` imports every package; every package has a valid `project.json` (name/root/schema/type/tags); implicit deps and `dependsOn` point at real projects/targets; referenced scripts exist; `package.json` scripts point at real targets; `nx.json` defaultBase is a real branch; cheap targets run; **slow**: `nx show projects` = 8, `nx run-many -t lint` | `nx graph`; `nx serve` api + portal; `nx affected -t test` |
+| **19** demo mode | deriver tests for 10 stack layouts (ops, statuses, rule packs, tests excluded, schema-valid, `to_view` works); every shipped pattern compiles in Python `re` **and** `grep -E`; ruff; ShellCheck on `demo.sh`; `rm` refuses non-demo instances; portal `demo` config + fallback path + gitignore; **slow**: `new ×2 → tour → use → rm ×2` in a throwaway HOME, workspace and clone, git stays clean, no leftovers | a real repo from the runbook series; Swagger + portal `-c demo`; `rm` then `git status` |
 
 ## Worked example (PR-11)
 

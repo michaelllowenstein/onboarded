@@ -4,12 +4,40 @@
   "projectType": "library",
   "root": "packages/shared",
   "sourceRoot": "packages/shared/src",
+  "tags": [
+    "scope:shared",
+    "type:lib",
+    "lang:ts"
+  ],
+  "implicitDependencies": [
+    "@onboarded/core"
+  ],
   "targets": {
+    "generate": {
+      "executor": "nx:noop",
+      "dependsOn": [
+        {
+          "projects": [
+            "@onboarded/core"
+          ],
+          "target": "generate-ts"
+        }
+      ]
+    },
     "typecheck": {
       "executor": "nx:run-commands",
       "options": {
-        "command": "tsc -p packages/shared/tsconfig.json --noEmit"
-      }
+        "cwd": "{workspaceRoot}",
+        "command": "npx tsc -p packages/shared/tsconfig.json --noEmit --strict"
+      },
+      "dependsOn": [
+        "generate"
+      ],
+      "cache": true,
+      "inputs": [
+        "default",
+        "^default"
+      ]
     }
   }
 }

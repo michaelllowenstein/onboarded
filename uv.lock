@@ -299,6 +299,7 @@ dependencies = [
     { name = "onboarded-api" },
     { name = "onboarded-dba", extra = ["postgres"] },
     { name = "onboarded-feedback" },
+    { name = "pytest" },
 ]
 
 [package.dev-dependencies]
@@ -315,6 +316,7 @@ requires-dist = [
     { name = "onboarded-api", editable = "packages/api" },
     { name = "onboarded-dba", extras = ["postgres"], editable = "packages/dba" },
     { name = "onboarded-feedback", editable = "packages/feedback" },
+    { name = "pytest", specifier = ">=9.2.0" },
 ]
 
 [package.metadata.requires-dev]

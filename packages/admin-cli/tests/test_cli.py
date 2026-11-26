@@ -95,6 +95,19 @@ def test_scan_directory_with_rule_filter(capsys, tmp_path):
     assert code == 3 and {f["ruleId"] for f in r["findings"]} == {"todo_comment"}
 
 
+def test_scan_excludes_apply_relative_to_cwd(capsys, tmp_path, monkeypatch):
+    """From a project root, **/tests/** excludes a test file just as the API would."""
+    (tmp_path / "src").mkdir()
+    (tmp_path / "tests").mkdir()
+    for d in ("src", "tests"):
+        shutil.copy2(FIXTURES / "ViolationService.cs", tmp_path / d / "ViolationService.cs")
+    monkeypatch.chdir(tmp_path)
+    code, r = jrun(capsys, "scan", ".", "-r", "hardcoded_secret")
+    assert code == 1 and {f["file"] for f in r["findings"]} == {"src/ViolationService.cs"}
+    code, r = jrun(capsys, "scan", "tests/ViolationService.cs", "-r", "hardcoded_secret")
+    assert code == 0 and r["filesScanned"] == 1
+
+
 def test_scan_unknown_rule_exit_5(capsys, tmp_path):
     (tmp_path / "a.cs").write_text("")
     assert run(capsys, "scan", str(tmp_path), "-r", "nope")[0] == 5

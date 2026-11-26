@@ -2,9 +2,17 @@
   "name": "@onboarded/portal",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
   "projectType": "application",
-  "prefix": "ob",
   "root": "packages/portal",
   "sourceRoot": "packages/portal/src",
+  "tags": [
+    "scope:portal",
+    "type:app",
+    "lang:ts"
+  ],
+  "implicitDependencies": [
+    "@onboarded/shared"
+  ],
+  "prefix": "ob",
   "generators": {
     "@schematics/angular:component": {
       "inlineStyle": true,
@@ -25,54 +33,110 @@
             "input": "packages/portal/public"
           }
         ],
-        "styles": ["packages/portal/src/styles.scss"],
+        "styles": [
+          "packages/portal/src/styles.css"
+        ],
         "scripts": []
       },
       "configurations": {
         "production": {
           "budgets": [
-            { "type": "initial", "maximumWarning": "500kB", "maximumError": "1MB" },
-            { "type": "anyComponentStyle", "maximumWarning": "4kB", "maximumError": "8kB" }
+            {
+              "type": "initial",
+              "maximumWarning": "500kB",
+              "maximumError": "1MB"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "8kB",
+              "maximumError": "10kB"
+            }
           ],
           "outputHashing": "all",
           "fileReplacements": [
             {
-              "replace": "packages/portal/src/environments/environment.ts",
-              "with": "packages/portal/src/environments/environment.prod.ts"
+              "replace": "packages/portal/src/envs/env.ts",
+              "with": "packages/portal/src/envs/env.prod.ts"
             }
           ]
         },
         "msi": {
-          "budgets": [{ "type": "initial", "maximumWarning": "500kB", "maximumError": "1MB" }],
-          "outputHashing": "all"
-        },
-        "generic": {
           "fileReplacements": [
             {
-              "replace": "packages/portal/src/environments/environment.ts",
-              "with": "packages/portal/src/environments/environment.generic.ts"
+              "replace": "packages/portal/src/envs/env.ts",
+              "with": "packages/portal/src/envs/env.msi.ts"
             }
           ]
         },
+        "flotilla": {
+          "fileReplacements": [
+            {
+              "replace": "packages/portal/src/envs/env.ts",
+              "with": "packages/portal/src/envs/env.flotilla.ts"
+            }
+          ]
+        },
+        "generic": {},
         "development": {
           "optimization": false,
           "extractLicenses": false,
           "sourceMap": true
+        },
+        "demo": {
+          "fileReplacements": [
+            {
+              "replace": "packages/portal/src/envs/env.ts",
+              "with": "packages/portal/src/envs/env.demo.ts"
+            }
+          ]
         }
       },
-      "defaultConfiguration": "production"
+      "defaultConfiguration": "production",
+      "dependsOn": [
+        "^build",
+        {
+          "projects": [
+            "@onboarded/core"
+          ],
+          "target": "generate-ts"
+        }
+      ]
     },
     "serve": {
       "executor": "@angular/build:dev-server",
-      "configurations": {
-        "production": { "buildTarget": "@onboarded/portal:build:production" },
-        "development": { "buildTarget": "@onboarded/portal:build:development" },
-        "generic": { "buildTarget": "@onboarded/portal:build:generic,development" }
+      "options": {
+        "proxyConfig": "packages/portal/proxy.conf.json"
       },
-      "defaultConfiguration": "development"
-    },
-    "extract-i18n": {
-      "executor": "@angular/build:extract-i18n"
+      "configurations": {
+        "production": {
+          "buildTarget": "@onboarded/portal:build:production"
+        },
+        "development": {
+          "buildTarget": "@onboarded/portal:build:development"
+        },
+        "generic": {
+          "buildTarget": "@onboarded/portal:build:generic,development"
+        },
+        "msi": {
+          "buildTarget": "@onboarded/portal:build:msi,development"
+        },
+        "flotilla": {
+          "buildTarget": "@onboarded/portal:build:flotilla,development"
+        },
+        "demo": {
+          "buildTarget": "@onboarded/portal:build:demo,development"
+        }
+      },
+      "defaultConfiguration": "development",
+      "continuous": true,
+      "dependsOn": [
+        {
+          "projects": [
+            "@onboarded/core"
+          ],
+          "target": "generate-ts"
+        }
+      ]
     },
     "test": {
       "executor": "@angular/build:karma",
@@ -85,14 +149,33 @@
             "input": "packages/portal/public"
           }
         ],
-        "styles": ["packages/portal/src/styles.scss"]
+        "styles": [
+          "packages/portal/src/styles.css"
+        ]
       }
     },
     "typecheck": {
       "executor": "nx:run-commands",
       "options": {
-        "command": "tsc -p packages/portal/tsconfig.app.json --noEmit"
-      }
+        "cwd": "{workspaceRoot}",
+        "command": "npx tsc -p packages/portal/tsconfig.app.json --noEmit"
+      },
+      "dependsOn": [
+        {
+          "projects": [
+            "@onboarded/core"
+          ],
+          "target": "generate-ts"
+        }
+      ],
+      "cache": true,
+      "inputs": [
+        "default",
+        "^default"
+      ]
+    },
+    "extract-i18n": {
+      "executor": "@angular/build:extract-i18n"
     }
   }
 }

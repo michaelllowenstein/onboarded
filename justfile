@@ -234,7 +234,7 @@ SYS_PY := `sh -c '[ -x .venv/bin/python ] && echo .venv/bin/python || echo pytho
 # One-time Python deps for api + admin-cli + dba (into the repo .venv)
 mvp-install:
     @cd {{ONBOARDED_DIR}} && [ -d .venv ] || python3 -m venv .venv
-    @cd {{ONBOARDED_DIR}} && .venv/bin/pip install -q -e 'packages/dba[postgres]' -e 'packages/api[test]' -e packages/admin-cli -e packages/feedback
+    @cd {{ONBOARDED_DIR}} && .venv/bin/pip install -q -e 'packages/dba[postgres]' -e 'packages/api[test]' -e packages/admin-cli -e packages/feedback ruff
     @cd {{ONBOARDED_DIR}} && npm install --no-audit --no-fund
     @echo "✔ installed — next: just api   (and in another terminal) just portal"
 

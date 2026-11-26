@@ -52,6 +52,30 @@
       "packages/cli/project.json",
       "nx/core/project-json"
     ],
+    "sourceRoot": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:cli": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:lib": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.lang:shell": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.@onboarded/core": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
     "targets.test-bats": [
       "packages/cli/project.json",
       "nx/core/project-json"
@@ -64,6 +88,10 @@
       "packages/cli/project.json",
       "nx/core/project-json"
     ],
+    "targets.test-bats.options.cwd": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
     "targets.test-bats.options.commands": [
       "packages/cli/project.json",
       "nx/core/project-json"
@@ -71,6 +99,38 @@
     "targets.test-bats.options.parallel": [
       "packages/cli/project.json",
       "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.inputs": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.cwd": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
     ]
   },
   "packages/core": {
@@ -122,6 +182,18 @@
       "packages/core/project.json",
       "nx/core/project-json"
     ],
+    "tags.scope:core": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:lib": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.lang:python": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
     "targets.validate": [
       "packages/core/project.json",
       "nx/core/project-json"
@@ -134,11 +206,19 @@
       "packages/core/project.json",
       "nx/core/project-json"
     ],
-    "targets.validate.options.command": [
+    "targets.validate.cache": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.validate.inputs": [
       "packages/core/project.json",
       "nx/core/project-json"
     ],
     "targets.validate.options.cwd": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.validate.options.command": [
       "packages/core/project.json",
       "nx/core/project-json"
     ],
@@ -150,15 +230,11 @@
       "packages/core/project.json",
       "nx/core/project-json"
     ],
-    "targets.generate.cache": [
-      "packages/core/project.json",
-      "nx/core/project-json"
-    ],
     "targets.generate.options": [
       "packages/core/project.json",
       "nx/core/project-json"
     ],
-    "targets.generate.options.command": [
+    "targets.generate.cache": [
       "packages/core/project.json",
       "nx/core/project-json"
     ],
@@ -166,7 +242,103 @@
       "packages/core/project.json",
       "nx/core/project-json"
     ],
+    "targets.generate.options.command": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.generate-ts": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.generate-ts.executor": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.generate-ts.options": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.generate-ts.cache": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.generate-ts.outputs": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.generate-ts.options.cwd": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.generate-ts.options.command": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.check-generated": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.check-generated.executor": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.check-generated.options": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.check-generated.options.cwd": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.check-generated.options.commands": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.check-generated.options.parallel": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.inputs": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.cwd": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.commands": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.parallel": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
     "targets.generate.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.generate-ts.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
       "nx.json",
       "nx/target-defaults"
     ]
@@ -220,11 +392,31 @@
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
+    "sourceRoot": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
     "prefix": [
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
-    "sourceRoot": [
+    "tags.scope:portal": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:app": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.lang:ts": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.@onboarded/shared": [
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
@@ -261,6 +453,10 @@
       "nx/core/project-json"
     ],
     "targets.build.defaultConfiguration": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
@@ -312,19 +508,19 @@
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
-    "targets.build.configurations.msi.budgets": [
+    "targets.build.configurations.msi.fileReplacements": [
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
-    "targets.build.configurations.msi.outputHashing": [
+    "targets.build.configurations.flotilla": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.flotilla.fileReplacements": [
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
     "targets.build.configurations.generic": [
-      "packages/portal/project.json",
-      "nx/core/project-json"
-    ],
-    "targets.build.configurations.generic.fileReplacements": [
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
@@ -344,6 +540,14 @@
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
+    "targets.build.configurations.demo": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.demo.fileReplacements": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
     "targets.serve": [
       "packages/portal/project.json",
       "nx/core/project-json"
@@ -352,11 +556,27 @@
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
+    "targets.serve.options": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
     "targets.serve.configurations": [
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
     "targets.serve.defaultConfiguration": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.continuous": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.dependsOn": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.proxyConfig": [
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
@@ -384,11 +604,27 @@
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
-    "targets.extract-i18n": [
+    "targets.serve.configurations.msi": [
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
-    "targets.extract-i18n.executor": [
+    "targets.serve.configurations.msi.buildTarget": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.flotilla": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.flotilla.buildTarget": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.demo": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.demo.buildTarget": [
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
@@ -432,13 +668,33 @@
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
+    "targets.typecheck.dependsOn": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.typecheck.cache": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.typecheck.inputs": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.typecheck.options.cwd": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
     "targets.typecheck.options.command": [
       "packages/portal/project.json",
       "nx/core/project-json"
     ],
-    "targets.build.dependsOn": [
-      "nx.json",
-      "nx/target-defaults"
+    "targets.extract-i18n": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n.executor": [
+      "packages/portal/project.json",
+      "nx/core/project-json"
     ],
     "targets.build.inputs": [
       "nx.json",
@@ -452,11 +708,15 @@
       "nx.json",
       "nx/target-defaults"
     ],
-    "targets.typecheck.inputs": [
+    "targets.test.inputs": [
       "nx.json",
       "nx/target-defaults"
     ],
-    "targets.typecheck.cache": [
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
       "nx.json",
       "nx/target-defaults"
     ],
@@ -526,6 +786,38 @@
       "packages/shared/project.json",
       "nx/core/project-json"
     ],
+    "tags.scope:shared": [
+      "packages/shared/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:lib": [
+      "packages/shared/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.lang:ts": [
+      "packages/shared/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies": [
+      "packages/shared/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.@onboarded/core": [
+      "packages/shared/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.generate": [
+      "packages/shared/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.generate.executor": [
+      "packages/shared/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.generate.dependsOn": [
+      "packages/shared/project.json",
+      "nx/core/project-json"
+    ],
     "targets.typecheck": [
       "packages/shared/project.json",
       "nx/core/project-json"
@@ -538,19 +830,323 @@
       "packages/shared/project.json",
       "nx/core/project-json"
     ],
-    "targets.typecheck.options.command": [
+    "targets.typecheck.dependsOn": [
+      "packages/shared/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.typecheck.cache": [
       "packages/shared/project.json",
       "nx/core/project-json"
     ],
     "targets.typecheck.inputs": [
+      "packages/shared/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.typecheck.options.cwd": [
+      "packages/shared/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.typecheck.options.command": [
+      "packages/shared/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.generate.cache": [
       "nx.json",
       "nx/target-defaults"
     ],
-    "targets.typecheck.cache": [
+    "targets.generate.parallelism": [
       "nx.json",
       "nx/target-defaults"
     ],
     "targets.typecheck.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "packages/admin-cli": {
+    "root": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:admin-cli": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:app": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.lang:python": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.@onboarded/api": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.@onboarded/dba": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.@onboarded/core": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli.executor": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli.options": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli.options.cwd": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli.options.command": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.inputs": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.cwd": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.inputs": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.cwd": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "packages/admin-cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "packages/api": {
+    "root": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:api": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:app": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.lang:python": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.@onboarded/core": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.@onboarded/dba": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.@onboarded/shared": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.continuous": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.cwd": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.inputs": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.cwd": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.inputs": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.cwd": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "packages/api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
       "nx.json",
       "nx/target-defaults"
     ]
@@ -561,6 +1157,42 @@
       "nx/core/project-json"
     ],
     "name": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:dba": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:lib": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.lang:python": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.@onboarded/core": [
       "packages/dba/project.json",
       "nx/core/project-json"
     ],
@@ -580,9 +1212,239 @@
       "packages/dba/project.json",
       "nx/core/project-json"
     ],
+    "targets.test.cache": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.inputs": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.cwd": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
     "targets.test.options.command": [
       "packages/dba/project.json",
       "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.inputs": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.cwd": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli.executor": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli.options": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli.options.cwd": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli.options.command": [
+      "packages/dba/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "packages/feedback": {
+    "root": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:feedback": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.type:lib": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.lang:python": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.status:wip": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.@onboarded/core": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli.executor": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli.options": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli.options.cwd": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.cli.options.command": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.smoke": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.smoke.executor": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.smoke.options": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.smoke.options.cwd": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.smoke.options.commands": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.smoke.options.parallel": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.inputs": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.cwd": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.inputs": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.cwd": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "packages/feedback/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
     ]
   }
 }

@@ -92,3 +92,22 @@ dba-test:
 
 i:
 	@$(PY) $(ONBOARDED_DIR)/packages/core/scripts/ob_instance.py $(ARGS)
+
+# ── MVP (mirrors justfile) ──────────────────────────────────────────────────
+MVP_PY := $(shell [ -x .venv/bin/python ] && echo .venv/bin/python || echo python3)
+MVP_PATH := $(ONBOARDED_DIR)/packages/api/src:$(ONBOARDED_DIR)/packages/dba/src:$(ONBOARDED_DIR)/packages/admin-cli/src
+.PHONY: api admin portal mvp-test mvp-up mvp-down
+api:
+	@cd $(ONBOARDED_DIR) && PYTHONPATH=$(MVP_PATH) $(MVP_PY) -m onboarded_api --reload
+admin:
+	@cd $(ONBOARDED_DIR) && PYTHONPATH=$(MVP_PATH) $(MVP_PY) -m onboarded_admin $(ARGS)
+portal:
+	@cd $(ONBOARDED_DIR) && python3 packages/core/scripts/generate_adapters.py --all --ts-only >/dev/null && npx nx serve @onboarded/portal
+mvp-test:
+	@cd $(ONBOARDED_DIR)/packages/api && $(MVP_PY) -m pytest -q
+	@cd $(ONBOARDED_DIR)/packages/admin-cli && $(MVP_PY) -m pytest -q
+	@cd $(ONBOARDED_DIR)/packages/dba && $(MVP_PY) -m pytest -q
+mvp-up:
+	@cd $(ONBOARDED_DIR) && docker compose up --build -d
+mvp-down:
+	@cd $(ONBOARDED_DIR) && docker compose down

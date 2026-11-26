@@ -1,9 +1,10 @@
-# Dev overrides: API hot-reload; portal served by ng serve locally
+# Dev overrides (merged automatically): API hot-reloads from the working tree.
+# For portal hot-reload use `just portal` on the host instead of the container.
 services:
   api:
-    command: uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+    command: ["python", "-m", "onboarded_api", "--reload"]
+    environment:
+      PYTHONPATH: /srv/onboarded/packages/api/src:/srv/onboarded/packages/dba/src
     volumes:
-      - ./packages/api:/app
-      - ./packages/core:/core:ro
-  portal:
-    profiles: ["prod-portal"]
+      - ./packages/api/src:/srv/onboarded/packages/api/src:ro
+      - ./packages/core/tenants:/srv/onboarded/packages/core/tenants:ro

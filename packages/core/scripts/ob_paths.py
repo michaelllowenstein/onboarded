@@ -41,6 +41,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as _dt
+from importlib.machinery import ModuleSpec
 import importlib.util
 import json
 import os
@@ -548,7 +549,7 @@ def cmd_fix(a) -> int:
     new = dict(conf)
     if a.workspace:
         new["OB_WORKSPACE"] = str(Path(a.workspace).expanduser().resolve())
-    elif not conf_path(conf, "OB_WORKSPACE") or not conf_path(conf, "OB_WORKSPACE").is_dir():
+    elif not conf_path(conf, "OB_WORKSPACE") or not conf_path(conf, "OB_WORKSPACE").is_dir(): # type: ignore
         # an existing folder with data beats creating a new empty one; the old name keeps
         # working until you run move-workspace
         for cand in (os.environ.get("OB_WORKSPACE"), str(DEFAULT_WORKSPACE), str(LEGACY_WORKSPACE)):
@@ -567,7 +568,7 @@ def cmd_fix(a) -> int:
             plan.append("note  MSI_NAV_DIR removed (--no-msi-nav)")
     elif a.msi_nav:
         new["MSI_NAV_DIR"] = str(Path(a.msi_nav).expanduser().resolve())
-    elif msi_wanted and not (conf_path(conf, "MSI_NAV_DIR") and conf_path(conf, "MSI_NAV_DIR").is_dir()):
+    elif msi_wanted and not (conf_path(conf, "MSI_NAV_DIR") and conf_path(conf, "MSI_NAV_DIR").is_dir()): # type: ignore
         envmn = os.environ.get("MSI_NAV_DIR")
         cands = ([Path(envmn)] if envmn else []) + msi_nav_candidates()
         found = next((p for p in cands if p.is_dir()), None)
@@ -678,9 +679,10 @@ def cmd_fix(a) -> int:
     if any(m.get("classification") == "confidential" for m in mans.values()):
         plan.append("sync  .git/info/exclude confidential block")
         if apply:
-            spec = importlib.util.spec_from_file_location("ob_instance", REPO / "packages/core/scripts/ob_instance.py")
+            spec: ModuleSpec = importlib.util.spec_from_file_location("ob_instance", REPO / "packages/core/scripts/ob_instance.py") # type: ignore
             mod = importlib.util.module_from_spec(spec)
             os.environ["OB_WORKSPACE"] = str(ws)
+            assert spec.loader is not None
             spec.loader.exec_module(mod)
             mod.sync_git_exclude()
 

@@ -36,7 +36,7 @@ def test_view_has_every_required_collection(store, slug):
 def test_api_view_equals_generated_ts_snapshot(store, slug):
     """Portal build-time data and API runtime data must be the same object."""
     ts = (REPO / "packages/shared/src/lib/tenants" / f"{slug}.ts").read_text(encoding="utf-8")
-    body = re.search(r"TENANT_DOMAIN: TenantDomain = (\{.*\});\s*$", ts, re.S).group(1)
+    body = re.search(r"TENANT_DOMAIN: TenantDomain = (\{.*\});\s*$", ts, re.S).group(1) # type: ignore
     assert json.loads(body) == store.view(slug), \
         "stale snapshot — run: npm run generate:ts"
 

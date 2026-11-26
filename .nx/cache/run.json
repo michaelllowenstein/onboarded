@@ -1,29 +1,29 @@
 {
   "run": {
-    "command": "nx run-many -t typecheck",
-    "startTime": "2026-11-13T06:21:33.592Z",
-    "endTime": "2026-11-13T06:21:37.501Z",
+    "command": "nx build @onboarded/portal",
+    "startTime": "2026-11-26T09:13:32.777Z",
+    "endTime": "2026-11-26T09:13:37.380Z",
     "inner": false
   },
   "tasks": [
     {
-      "taskId": "@onboarded/portal:typecheck",
-      "target": "typecheck",
-      "projectName": "@onboarded/portal",
-      "hash": "8665408578230869614",
-      "startTime": "2026-11-13T06:21:33.603Z",
-      "endTime": "2026-11-13T06:21:35.132Z",
+      "taskId": "@onboarded/core:generate-ts",
+      "target": "generate-ts",
+      "projectName": "@onboarded/core",
+      "hash": "8106542299879623949",
+      "startTime": "2026-11-26T09:13:32.792Z",
+      "endTime": "2026-11-26T09:13:32.863Z",
       "params": "",
       "cacheStatus": "cache-miss",
-      "status": 1
+      "status": 0
     },
     {
-      "taskId": "@onboarded/shared:typecheck",
-      "target": "typecheck",
-      "projectName": "@onboarded/shared",
-      "hash": "15439870986182504442",
-      "startTime": "2026-11-13T06:21:33.603Z",
-      "endTime": "2026-11-13T06:21:37.496Z",
+      "taskId": "@onboarded/portal:build:production",
+      "target": "build",
+      "projectName": "@onboarded/portal",
+      "hash": "1723333179647115069",
+      "startTime": "2026-11-26T09:13:33.051Z",
+      "endTime": "2026-11-26T09:13:37.363Z",
       "params": "",
       "cacheStatus": "cache-miss",
       "status": 0

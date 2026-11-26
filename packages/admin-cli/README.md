@@ -1,4 +1,4 @@
-# @onboarded/admin-cli
+# ob-admin — Onboarded admin CLI
 
 One CLI, two backends, same answers:
 

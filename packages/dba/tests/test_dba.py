@@ -66,7 +66,7 @@ def test_registries(tmp_path):
     (tmp_path / "tenants" / "noscripts").mkdir()
     reg = TenantRegistry(tmp_path / "tenants")
     assert reg.auto_discover() == ["demo"]
-    assert [x.id for x in reg.get_registry("demo").all_tickets()] == ["42"]
+    assert [x.id for x in reg.get_registry("demo").all_tickets()] == ["42"] # type: ignore
 
 
 # ── connection ───────────────────────────────────────────────────────────────
@@ -141,7 +141,7 @@ def test_postgres_whole_script_one_batch_all_results(fake_db):
 def test_psql_meta_rejected_before_sending(fake_db):
     with Runner(pg()) as r:
         res = r.execute_raw("SELECT 1;\n\\gexec\n")
-    assert not res[0].ok and "line 2" in res[0].error and fake_db.last.executed == []
+    assert not res[0].ok and "line 2" in res[0].error and fake_db.last.executed == [] # type: ignore
 
 
 def test_error_rolls_back_and_logs(fake_db, monkeypatch):
@@ -156,7 +156,7 @@ def test_error_rolls_back_and_logs(fake_db, monkeypatch):
     assert sql.startswith("INSERT INTO err.db_exception_tank")
     assert params[0] == "sara" and params[1] == "42703" and params[3] == "demo:1001/fix"
     assert len(sent) == 3                                   # stop_on_error: batch 2 never ran
-    assert res[-1].error.startswith("[42703]")
+    assert res[-1].error.startswith("[42703]") # type: ignore
 
 
 def test_continue_on_error_and_no_error_table(fake_db, monkeypatch):
