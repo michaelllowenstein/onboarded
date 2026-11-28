@@ -7,7 +7,6 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
-from typing import Literal
 
 import pytest
 
@@ -39,11 +38,11 @@ def derive(tmp_path, stack):
     root = sf.build(tmp_path, stack)
     dom = {"tenant": {"slug": "t", "brand_name": "T", "cli_name": "ob"},
            "config": {"repos": {stack: {"env": "T_REPO", "default": stack}}}}
-    return dd.derive(dom, [dd.Repo(stack, root)], 40) # pyright: ignore[reportAttributeAccessIssue]
+    return dd.derive(dom, [dd.Repo(stack, root)], 40)
 
 
 @pytest.mark.parametrize("stack", sorted(EXPECT))
-def test_stack(tmp_path: Path, stack: str):
+def test_stack(tmp_path, stack):
     sid, ops, codes, pack_rule = EXPECT[stack]
     out, rep = derive(tmp_path, stack)
     assert sid in rep["stacks"]
@@ -56,7 +55,7 @@ def test_stack(tmp_path: Path, stack: str):
 
 
 @pytest.mark.parametrize("stack", sorted(EXPECT))
-def test_draft_is_schema_valid_and_viewable(tmp_path: Path, stack: str):
+def test_draft_is_schema_valid_and_viewable(tmp_path, stack):
     jsonschema = pytest.importorskip("jsonschema")
     out, _ = derive(tmp_path, stack)
     jsonschema.validate({k: v for k, v in out.items() if k != "$schema"}, SCHEMA)
@@ -64,42 +63,42 @@ def test_draft_is_schema_valid_and_viewable(tmp_path: Path, stack: str):
     assert view["tenant"]["terminology"]["statuses"] == "status codes"   # not the generic insurance wording
 
 
-def test_services_and_components_attach_by_prefix(tmp_path: Path):
+def test_services_and_components_attach_by_prefix(tmp_path):
     out, _ = derive(tmp_path, "rails")
     assert out["operations"]["article"]["services"] == ["rails:app/services/article_publisher_service.rb"]
     out, _ = derive(tmp_path, "express")
     assert "express:client/src/components/ProductCard.jsx" in out["operations"]["product"]["js"]
 
 
-def test_dotnet_only_rules_dropped_elsewhere(tmp_path: Path):
+def test_dotnet_only_rules_dropped_elsewhere(tmp_path):
     out, _ = derive(tmp_path, "go")
     assert "missing_cancellation_token" not in out["scan_rules"]
     assert "*.go" in out["scan_rules"]["hardcoded_secret"]["scope"]
 
 
-def test_max_ops_and_xrefs(tmp_path: Path):
+def test_max_ops_and_xrefs(tmp_path):
     root = sf.build(tmp_path, "dotnet")
-    out, rep = dd.derive({"tenant": {"slug": "t"}, "config": {"repos": {"r": {"env": "X", "default": "r"}}}}, # pyright: ignore[reportAttributeAccessIssue]
-                         [dd.Repo("r", root)], 1) # pyright: ignore[reportAttributeAccessIssue]
+    out, rep = dd.derive({"tenant": {"slug": "t"}, "config": {"repos": {"r": {"env": "X", "default": "r"}}}},
+                         [dd.Repo("r", root)], 1)
     assert list(out["operations"]) == ["order"] and rep["dropped"] == ["customer"]
     assert out["glossary_xrefs"]["order"] == "Code path: OrdersController -> OrderService"
 
 
 def _all_rules():
     out = {}
-    for pack in dd.STACK_PACKS.values(): # pyright: ignore[reportAttributeAccessIssue]
+    for pack in dd.STACK_PACKS.values():
         out.update({k: v["pattern"] for k, v in pack.items()})
-    out.update({k: v[1] for k, v in dd.SECRETS_PACK.items()}) # pyright: ignore[reportAttributeAccessIssue]
+    out.update({k: v[1] for k, v in dd.SECRETS_PACK.items()})
     return out
 
 
 @pytest.mark.parametrize("rid,pattern", sorted(_all_rules().items()))
-def test_patterns_portable_python_and_grep(rid: tuple, pattern: tuple):
+def test_patterns_portable_python_and_grep(rid, pattern):
     """The API/CLI (Python re) and the zsh engine (grep -E) must agree on every pattern."""
-    re.compile(pattern) # pyright: ignore[reportArgumentType, reportCallIssue]
-    assert not pattern.startswith("-") # pyright: ignore[reportAttributeAccessIssue]
+    re.compile(pattern)
+    assert not pattern.startswith("-")
     if shutil.which("grep"):
-        rc = subprocess.run(["grep", "-qE", "--", pattern], input="nothing to see", text=True).returncode # pyright: ignore[reportArgumentType, reportCallIssue]
+        rc = subprocess.run(["grep", "-qE", "--", pattern], input="nothing to see", text=True).returncode
         assert rc in (0, 1), f"grep -E rejects {rid}: {pattern}"
 
 
@@ -108,8 +107,8 @@ def test_patterns_portable_python_and_grep(rid: tuple, pattern: tuple):
     ("aws_access_key", "AKIAIOSFODNN7EXAMPLE", "AKIA123"),
     ("private_key_block", "-----BEGIN RSA PRIVATE KEY-----", "BEGIN PUBLIC KEY"),
 ])
-def test_secrets_pack_agrees_in_both_engines(rid: Literal['conn_string_password'] | Literal['aws_access_key'] | Literal['private_key_block'], hit: Literal['Server=x;Password=hunter2secret;'] | Literal['AKIAIOSFODNN7EXAMPLE'] | Literal['-----BEGIN RSA PRIVATE KEY-----'], miss: Literal['Password=;'] | Literal['AKIA123'] | Literal['BEGIN PUBLIC KEY']):
-    pat = dd.SECRETS_PACK[rid][1] # pyright: ignore[reportAttributeAccessIssue]
+def test_secrets_pack_agrees_in_both_engines(rid, hit, miss):
+    pat = dd.SECRETS_PACK[rid][1]
     assert re.search(pat, hit) and not re.search(pat, miss)
     if shutil.which("grep"):
         g = lambda t: subprocess.run(["grep", "-qE", "--", pat], input=t, text=True).returncode == 0  # noqa: E731
@@ -121,5 +120,5 @@ def test_secrets_pack_agrees_in_both_engines(rid: Literal['conn_string_password'
     ("invoices.controller", "invoice"), ("articles_controller", "article"), ("HealthController", ""),
     ("ApiController", ""), ("CategoriesController", "category"), ("AddressesController", "address"),
 ])
-def test_feature_key(stem: Literal['OrdersController'] | Literal['IOrderService'] | Literal['order_items_service'] | Literal['invoices.controller'] | Literal['articles_controller'] | Literal['HealthController'] | Literal['ApiController'] | Literal['CategoriesController'] | Literal['AddressesController'], key: Literal['order'] | Literal['order_item'] | Literal['invoice'] | Literal['article'] | Literal[''] | Literal['category'] | Literal['address']):
-    assert dd.feature_key(stem) == key # pyright: ignore[reportAttributeAccessIssue]
+def test_feature_key(stem, key):
+    assert dd.feature_key(stem) == key

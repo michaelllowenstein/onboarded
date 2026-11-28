@@ -234,7 +234,7 @@ SYS_PY := `sh -c '[ -x .venv/bin/python ] && echo .venv/bin/python || echo pytho
 # One-time Python deps for api + admin-cli + dba (into the repo .venv)
 mvp-install:
     @cd {{ONBOARDED_DIR}} && [ -d .venv ] || python3 -m venv .venv
-    @cd {{ONBOARDED_DIR}} && .venv/bin/pip install -q -e 'packages/dba[postgres]' -e 'packages/api[test]' -e packages/admin-cli -e packages/feedback ruff
+    @cd {{ONBOARDED_DIR}} && .venv/bin/pip install -q -e 'packages/dba[postgres]' -e 'packages/api[test]' -e packages/admin-cli -e packages/feedback -e 'packages/agent[test]' ruff
     @cd {{ONBOARDED_DIR}} && npm install --no-audit --no-fund
     @echo "✔ installed — next: just api   (and in another terminal) just portal"
 
@@ -246,6 +246,18 @@ api:
 admin *ARGS:
     @cd {{ONBOARDED_DIR}} && PYTHONPATH={{API_PYTHONPATH}} {{SYS_PY}} -m onboarded_admin {{ARGS}}
 
+# Agent CLI (MCP server, ask, eval, audit). Usage: just agent ask --tenant twenty "where do we refresh tokens?"
+agent *ARGS:
+    @cd {{ONBOARDED_DIR}} && scripts/py -m onboarded_agent {{ARGS}}
+
+# MCP server on stdio for the current tenant — what `claude mcp add` launches
+agent-mcp:
+    @cd {{ONBOARDED_DIR}} && scripts/py -m onboarded_agent serve --tenant {{OB_TENANT}}
+
+# Golden-set evals. MODE=retrieval (no model) | agent (needs a provider key)
+agent-eval MODE="retrieval" *ARGS:
+    @cd {{ONBOARDED_DIR}} && scripts/py -m onboarded_agent eval --tenant {{OB_TENANT}} --mode {{MODE}} {{ARGS}}
+
 # Portal dev server for the current tenant (proxies /api to :8000)
 portal:
     @cd {{ONBOARDED_DIR}} && python3 packages/core/scripts/generate_adapters.py --all --ts-only >/dev/null
@@ -256,6 +268,7 @@ mvp-test:
     @cd {{ONBOARDED_DIR}}/packages/api && {{SYS_PY}} -m pytest -q
     @cd {{ONBOARDED_DIR}}/packages/admin-cli && {{SYS_PY}} -m pytest -q
     @cd {{ONBOARDED_DIR}}/packages/dba && {{SYS_PY}} -m pytest -q
+    @cd {{ONBOARDED_DIR}}/packages/agent && {{SYS_PY}} -m pytest -q
     @cd {{ONBOARDED_DIR}} && [ ! -d node_modules ] || npx nx typecheck @onboarded/portal
 
 # Containerised stack: portal http://localhost:4200, API http://localhost:8000

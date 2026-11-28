@@ -1,0 +1,162 @@
+{
+  "$schema": "../../data/tenant.schema.json",
+  "version": "1.0.0",
+  "tenant": {
+    "slug": "twenty",
+    "brand_name": "Twenty CRM",
+    "cli_name": "ob",
+    "terminology": {
+      "operations": "",
+      "statuses": "",
+      "products": "",
+      "queues": "",
+      "portals": ""
+    }
+  },
+  "config": {
+    "repos": {
+      "twenty": {
+        "env": "TWENTY_REPO_CRM",
+        "default": "twenty"
+      }
+    }
+  },
+  "operations": {
+    "google_connect": {
+      "label": "Connect a Google Workspace account (OAuth)",
+      "controllers": [
+        "twenty:packages/twenty-server/src/engine/core-modules/auth/controllers/google-apis-auth.controller.ts"
+      ],
+      "services": [
+        "twenty:packages/twenty-server/src/engine/core-modules/auth/services/google-apis.service.ts"
+      ],
+      "queues": [],
+      "js": []
+    },
+    "microsoft_connect": {
+      "label": "Connect a Microsoft 365 account (OAuth, Graph)",
+      "controllers": [
+        "twenty:packages/twenty-server/src/engine/core-modules/auth/controllers/microsoft-apis-auth.controller.ts"
+      ],
+      "services": [
+        "twenty:packages/twenty-server/src/engine/core-modules/auth/services/microsoft-apis.service.ts"
+      ],
+      "queues": [],
+      "js": []
+    },
+    "token_refresh": {
+      "label": "Refresh OAuth access tokens for connected accounts",
+      "controllers": [],
+      "services": [
+        "twenty:packages/twenty-server/src/modules/connected-account/refresh-tokens-manager/services/connected-account-refresh-tokens.service.ts",
+        "twenty:packages/twenty-server/src/modules/connected-account/refresh-tokens-manager/drivers/google/services/google-api-refresh-tokens.service.ts",
+        "twenty:packages/twenty-server/src/modules/connected-account/refresh-tokens-manager/drivers/microsoft/services/microsoft-api-refresh-tokens.service.ts",
+        "twenty:packages/twenty-server/src/modules/connected-account/refresh-tokens-manager/drivers/microsoft/utils/parse-msal-error.util.ts"
+      ],
+      "queues": [],
+      "js": []
+    },
+    "message_sync": {
+      "label": "Sync email from Gmail / Microsoft Graph (paged list fetch, then import)",
+      "controllers": [
+        "twenty:packages/twenty-server/src/modules/messaging-webhooks/messaging-webhooks.controller.ts"
+      ],
+      "services": [
+        "twenty:packages/twenty-server/src/modules/messaging/message-import-manager/services/messaging-message-list-fetch.service.ts",
+        "twenty:packages/twenty-server/src/modules/messaging/message-import-manager/services/messaging-messages-import.service.ts",
+        "twenty:packages/twenty-server/src/modules/messaging/message-import-manager/drivers/gmail/services/gmail-get-message-list.service.ts",
+        "twenty:packages/twenty-server/src/modules/messaging/message-import-manager/drivers/microsoft/services/microsoft-get-message-list.service.ts",
+        "twenty:packages/twenty-server/src/modules/messaging/common/services/message-channel-sync-status.service.ts"
+      ],
+      "queues": [],
+      "js": []
+    },
+    "calendar_sync": {
+      "label": "Sync calendar events from Google / Microsoft",
+      "controllers": [],
+      "services": [
+        "twenty:packages/twenty-server/src/modules/calendar/calendar-event-import-manager/jobs/calendar-event-list-fetch.job.ts",
+        "twenty:packages/twenty-server/src/modules/calendar/common/services/calendar-channel-sync-status.service.ts",
+        "twenty:packages/twenty-server/src/modules/calendar/calendar-event-import-manager/drivers/microsoft-calendar/services/microsoft-calendar-event-list-fetch-error-handler.service.ts"
+      ],
+      "queues": [],
+      "js": []
+    },
+    "mcp": {
+      "label": "Expose the workspace to AI agents over MCP",
+      "controllers": [
+        "twenty:packages/twenty-server/src/engine/api/mcp/controllers/mcp-core.controller.ts"
+      ],
+      "services": [
+        "twenty:packages/twenty-server/src/engine/api/mcp/services/mcp-protocol.service.ts",
+        "twenty:packages/twenty-server/src/engine/api/mcp/services/mcp-tool-executor.service.ts"
+      ],
+      "queues": [],
+      "js": []
+    },
+    "webhooks": {
+      "label": "Outbound webhooks, with rate limiting",
+      "controllers": [
+        "twenty:packages/twenty-server/src/engine/metadata-modules/webhook/controllers/webhook.controller.ts"
+      ],
+      "services": [
+        "twenty:packages/twenty-server/src/engine/metadata-modules/webhook/webhook.service.ts",
+        "twenty:packages/twenty-server/src/engine/metadata-modules/webhook/jobs/webhook-rate-limit.service.ts"
+      ],
+      "queues": [],
+      "js": []
+    },
+    "oauth_provider": {
+      "label": "Twenty as an OAuth provider for third-party apps",
+      "controllers": [
+        "twenty:packages/twenty-server/src/engine/core-modules/application/application-oauth/controllers/oauth-token.controller.ts"
+      ],
+      "services": [
+        "twenty:packages/twenty-server/src/engine/core-modules/application/application-oauth/oauth.service.ts"
+      ],
+      "queues": [],
+      "js": []
+    }
+  },
+  "statuses": {
+    "PENDING_CONFIGURATION": "Pending configuration",
+    "MESSAGE_LIST_FETCH_PENDING": "Message list fetch pending",
+    "MESSAGE_LIST_FETCH_SCHEDULED": "Message list fetch scheduled",
+    "MESSAGE_LIST_FETCH_ONGOING": "Message list fetch ongoing",
+    "MESSAGES_IMPORT_PENDING": "Messages import pending",
+    "MESSAGES_IMPORT_SCHEDULED": "Messages import scheduled",
+    "MESSAGES_IMPORT_ONGOING": "Messages import ongoing",
+    "FAILED": "Failed"
+  },
+  "glossary": {
+    "connected_account": {
+      "label": "Connected account",
+      "definition": "A user's linked Google or Microsoft account. Holds the OAuth access and refresh tokens.",
+      "see_also": [
+        "refresh_token",
+        "message_channel"
+      ]
+    },
+    "message_channel": {
+      "label": "Message channel",
+      "definition": "One mailbox being synced. Its syncStage field moves through the MessageChannelSyncStage enum.",
+      "see_also": [
+        "sync_stage"
+      ]
+    },
+    "sync_stage": {
+      "label": "Sync stage",
+      "definition": "Where a channel is in the pipeline: list fetch, then message import, or FAILED.",
+      "see_also": [
+        "message_channel"
+      ]
+    },
+    "refresh_token": {
+      "label": "Refresh token",
+      "definition": "Long-lived OAuth credential used to mint new access tokens. Permanent provider errors mark the account for reconnection.",
+      "see_also": [
+        "connected_account"
+      ]
+    }
+  }
+}
