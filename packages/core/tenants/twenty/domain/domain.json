@@ -158,5 +158,96 @@
         "connected_account"
       ]
     }
+  },
+  "scan_rules": {
+    "hardcoded_secret": {
+      "label": "Hardcoded credential",
+      "pattern": "(password|secret|apiKey|clientSecret)['\"]?\\s*[:=]\\s*['\"][^'\"]{8,}['\"]",
+      "severity": "critical",
+      "category": "security",
+      "scope": [
+        "*.ts",
+        "*.tsx",
+        "*.json"
+      ],
+      "repos": [],
+      "exclude": [
+        "**/__tests__/**",
+        "**/*.spec.ts",
+        "**/test/**"
+      ],
+      "reference": "OWASP A02:2021",
+      "fixHint": "Read it from TwentyConfigService / environment variables."
+    },
+    "token_in_log": {
+      "label": "OAuth token written to a log",
+      "pattern": "logger\\.(log|warn|error|debug)\\(.*(accessToken|refreshToken)",
+      "severity": "error",
+      "category": "security",
+      "scope": [
+        "*.ts"
+      ],
+      "repos": [
+        "twenty"
+      ],
+      "exclude": [
+        "**/__tests__/**",
+        "**/*.spec.ts"
+      ],
+      "reference": "OWASP A09:2021",
+      "fixHint": "Log the connected account id, never the token."
+    },
+    "console_log": {
+      "label": "console.log in server code",
+      "pattern": "console\\.log\\(",
+      "severity": "warning",
+      "category": "convention",
+      "scope": [
+        "*.ts"
+      ],
+      "repos": [
+        "twenty"
+      ],
+      "exclude": [
+        "**/__tests__/**",
+        "**/*.spec.ts",
+        "**/scripts/**"
+      ],
+      "reference": "internal",
+      "fixHint": "Use the Nest Logger."
+    },
+    "todo_comment": {
+      "label": "TODO without issue reference",
+      "pattern": "TODO(?!.*#\\d+)",
+      "severity": "info",
+      "category": "convention",
+      "scope": [
+        "*.ts",
+        "*.tsx"
+      ],
+      "repos": [],
+      "exclude": [],
+      "reference": "internal",
+      "fixHint": "Reference an issue: TODO #123"
+    },
+    "any_type": {
+      "label": "Explicit any",
+      "pattern": ":\\s*any\\b",
+      "severity": "info",
+      "category": "convention",
+      "scope": [
+        "*.ts",
+        "*.tsx"
+      ],
+      "repos": [
+        "twenty"
+      ],
+      "exclude": [
+        "**/__tests__/**",
+        "**/*.spec.ts"
+      ],
+      "reference": "internal",
+      "fixHint": "Use unknown or a precise type."
+    }
   }
 }

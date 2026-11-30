@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onboarded-agent"
+version = "0.1.0"
+description = "onboarded for AI agents — MCP server, guarded tool-calling loop, golden-set evals"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "mcp>=2.0,<3",          # Python SDK v2 (MCPServer); model providers use stdlib HTTP, no SDKs
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "anyio>=4"]
+
+[project.scripts]
+ob-agent = "onboarded_agent.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

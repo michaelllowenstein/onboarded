@@ -1,0 +1,98 @@
+> npx tsc -p packages/shared/tsconfig.json --noEmit --strict
+
+⠙[1G[0K[1mnpm[22m [96mnotice[39m [94mrun[39m @onboarded/source@0.0.0 npx
+⠙[1G[0K[1mnpm[22m [96mnotice[39m [94mrun[39m 'tsc' -p packages/shared/tsconfig.json --noEmit --strict
+⠙[1G[0K[96mpackages/shared/src/lib/tenants/flotilla.ts[0m:[93m278[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m278[0m       "webjobs": "OnIsarStatus",
+[7m   [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/flotilla.ts[0m:[93m284[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m284[0m       "webjobs": "OnIsarRobotInfo",
+[7m   [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/flotilla.ts[0m:[93m290[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m290[0m       "webjobs": "OnIsarMissionUpdate",
+[7m   [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/flotilla.ts[0m:[93m296[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m296[0m       "webjobs": "OnIsarTaskUpdate",
+[7m   [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/flotilla.ts[0m:[93m302[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m302[0m       "webjobs": "OnIsarMissionAborted",
+[7m   [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/flotilla.ts[0m:[93m308[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m308[0m       "webjobs": "OnIsarStartup",
+[7m   [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/flotilla.ts[0m:[93m314[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m314[0m       "webjobs": "OnIsarInterventionNeededUpdate",
+[7m   [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/flotilla.ts[0m:[93m320[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m320[0m       "webjobs": "OnIsarBatteryUpdate",
+[7m   [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/flotilla.ts[0m:[93m326[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m326[0m       "webjobs": "OnIsarPoseUpdate",
+[7m   [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/generic.ts[0m:[93m8[0m:[93m3[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"viewVersion"' does not exist in type 'TenantDomain'.
+
+[7m8[0m   "viewVersion": "1",
+[7m [0m [91m  ~~~~~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/msi.ts[0m:[93m1196[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m1196[0m       "webjobs": "CreateWorker",
+[7m    [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/msi.ts[0m:[93m1202[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m1202[0m       "webjobs": "UpdateWorker",
+[7m    [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/msi.ts[0m:[93m1208[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m1208[0m       "webjobs": "DeleteWorker",
+[7m    [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/msi.ts[0m:[93m1214[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m1214[0m       "webjobs": "ExportWorker",
+[7m    [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/msi.ts[0m:[93m1220[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m1220[0m       "webjobs": "ImportWorker",
+[7m    [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/msi.ts[0m:[93m1226[0m:[93m7[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"webjobs"' does not exist in type 'Queue'.
+
+[7m1226[0m       "webjobs": "NotifyWorker",
+[7m    [0m [91m      ~~~~~~~~~[0m
+
+[96mpackages/shared/src/lib/tenants/twenty.ts[0m:[93m8[0m:[93m3[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and '"viewVersion"' does not exist in type 'TenantDomain'.
+
+[7m8[0m   "viewVersion": "1",
+[7m [0m [91m  ~~~~~~~~~~~~~[0m
+
+
+Found 17 errors in 4 files.
+
+Errors  Files
+     9  packages/shared/src/lib/tenants/flotilla.ts[90m:278[0m
+     1  packages/shared/src/lib/tenants/generic.ts[90m:8[0m
+     6  packages/shared/src/lib/tenants/msi.ts[90m:1196[0m
+     1  packages/shared/src/lib/tenants/twenty.ts[90m:8[0m
+⠙[1G[0K

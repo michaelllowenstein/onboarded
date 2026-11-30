@@ -72,12 +72,13 @@ def _cross_validate(domain: dict, tenant: str) -> list[str]:
             f"tenant.slug '{slug}' does not match directory name '{tenant}'"
         )
 
-    # Glossary see_also references must exist as glossary keys
+    # Glossary see_also references must be glossary keys or operation keys.
+    # An operation key lends the term's words to that operation in agent search (PR-20).
     for term, entry in gloss.items():
         for ref in entry.get("see_also", []):
-            if ref not in gloss:
+            if ref not in gloss and ref not in ops:
                 warnings.append(
-                    f"glossary[{term}].see_also references '{ref}' which is not in glossary"
+                    f"glossary[{term}].see_also references '{ref}' which is not a glossary term or operation"
                 )
 
     # scan_rules patterns should compile as valid regex

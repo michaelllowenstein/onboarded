@@ -1,0 +1,8 @@
+{"id": "create", "question": "Where is a new resource created?", "operation": "create", "tags": ["smoke"]}
+{"id": "delete", "question": "Which controller deletes a resource?", "operation": "delete", "tags": ["smoke"]}
+{"id": "export", "question": "How do we export data?", "operation": "export", "tags": ["smoke"]}
+{"id": "import", "question": "Where is data imported from a file?", "operation": "import", "tags": ["smoke"]}
+{"id": "auth", "question": "Where does authentication happen?", "operation": "auth", "tags": ["smoke"]}
+{"id": "notify", "question": "Which service sends notifications to users?", "operation": "notify", "tags": ["smoke"]}
+{"id": "search", "question": "How do I search resources?", "operation": "search", "tags": ["smoke"]}
+{"id": "list", "question": "Where are resources listed?", "operation": "list", "tags": ["smoke"]}

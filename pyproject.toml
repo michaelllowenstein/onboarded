@@ -8,6 +8,7 @@ dependencies = [
     "onboarded-api",
     "onboarded-admin",
     "onboarded-feedback",
+    "onboarded-agent",
     "pytest>=9.2.0",
 ]
 
@@ -23,6 +24,7 @@ onboarded-dba = { path = "packages/dba", editable = true }
 onboarded-api = { path = "packages/api", editable = true }
 onboarded-admin = { path = "packages/admin-cli", editable = true }
 onboarded-feedback = { path = "packages/feedback", editable = true }
+onboarded-agent = { path = "packages/agent", editable = true }
 
 [tool.pytest.ini_options]
 testpaths = ["packages/dba/tests"]   # api/admin-cli run per package (conftest names collide): just mvp-test

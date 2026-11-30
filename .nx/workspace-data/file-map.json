@@ -25,223 +25,31 @@
   "fileMap": {
     "nonProjectFiles": [
       {
-        "file": "templates/generic/scaffolds/README.md",
-        "hash": "3059690082283797304"
-      },
-      {
-        "file": "templates/flotilla/stuck_missions.sql",
-        "hash": "7721019953159504979"
-      },
-      {
-        "file": "templates/flotilla/scaffolds/rollback.sql",
-        "hash": "27789380598532019"
-      },
-      {
-        "file": "docker-compose.yml",
-        "hash": "10340157366641226753"
-      },
-      {
-        "file": "templates/generic/scaffolds/diagnostic.sql",
-        "hash": "10131463502608088302"
-      },
-      {
-        "file": "templates/flotilla/scaffolds/fix.sql",
-        "hash": "1488212880384395201"
-      },
-      {
-        "file": "scripts/gates/pr-13.sh",
-        "hash": "2970615749218636058"
-      },
-      {
-        "file": "instances/flotilla/FINDINGS.md",
-        "hash": "12833359253967227972"
-      },
-      {
-        "file": "deploy/nginx/nginx.conf",
-        "hash": "3244421341483603138"
-      },
-      {
-        "file": "tsconfig.json",
-        "hash": "1379983966652230747"
-      },
-      {
-        "file": "deploy/local/db/docker-compose.db.yml",
-        "hash": "5644297605316314916"
-      },
-      {
-        "file": ".msi-nav-snapshot.sha",
-        "hash": "3208305615283270009"
-      },
-      {
-        "file": "scripts/pr.sh",
-        "hash": "3048474629815704805"
-      },
-      {
-        "file": "docs/reports/Onboarded_Project_Summary.docx",
-        "hash": "14645617732576709851"
-      },
-      {
-        "file": "docker-compose.override.yml",
-        "hash": "5378646261337857556"
-      },
-      {
-        "file": ".angular/cache/20.3.42/@onboarded/portal/.tsbuildinfo",
-        "hash": "1884976123586027748"
-      },
-      {
         "file": "deploy/nginx/spa.conf",
         "hash": "3954780987851436487"
       },
       {
-        "file": "scripts/demo.sh",
-        "hash": "13751858493130209194"
+        "file": "templates/generic/scaffolds/fix.sql",
+        "hash": "1488212880384395201"
       },
       {
-        "file": "scripts/gates/pr-18.sh",
-        "hash": "7815521363805193680"
+        "file": "scripts/gates/pr-09.sh",
+        "hash": "3203381781081980671"
       },
       {
-        "file": "scripts/gates/lib.sh",
-        "hash": "8184485279773175044"
+        "file": "scripts/py",
+        "hash": "8570738307516982097"
       },
       {
-        "file": "templates/flotilla/robot_missions.sql",
-        "hash": "12329513764552251053"
+        "file": "instances/flotilla/instance.json",
+        "hash": "13319340328167478721"
       },
       {
-        "file": ".python-version",
-        "hash": "11649148331255907086"
-      },
-      {
-        "file": "deploy/local/sync.conf",
-        "hash": "5522045162765487573"
-      },
-      {
-        "file": "templates/generic/scaffolds/dryrun.sql",
-        "hash": "8827380028643197150"
-      },
-      {
-        "file": ".env",
-        "hash": "14925237822487847378"
-      },
-      {
-        "file": "scripts/gates/pr-10.sh",
-        "hash": "13950042248920937533"
-      },
-      {
-        "file": "scripts/gates/pr-12.sh",
-        "hash": "1713249139263355029"
-      },
-      {
-        "file": "docs/patent/Onboarded_Patent_Application_v2_Lowenstein.docx",
-        "hash": "6575878789686340228"
-      },
-      {
-        "file": ".gitignore",
-        "hash": "6461724828740095107"
-      },
-      {
-        "file": "deploy/docker/Dockerfile.api",
-        "hash": "17084015858356616589"
-      },
-      {
-        "file": "templates/generic/scaffolds/rollback.sql",
-        "hash": "27789380598532019"
-      },
-      {
-        "file": "templates/flotilla/scaffolds/dryrun.sql",
-        "hash": "8827380028643197150"
-      },
-      {
-        "file": "scripts/gates/pr-15.sh",
-        "hash": "6296010102389991970"
-      },
-      {
-        "file": "docs/development/commands.md",
-        "hash": "1609657413064317387"
-      },
-      {
-        "file": "templates/msi/scaffolds/dryrun.sql",
-        "hash": "12762928888802743671"
-      },
-      {
-        "file": "scripts/lint-shell.sh",
-        "hash": "12600270910949180205"
-      },
-      {
-        "file": "docs/development/instances.md",
-        "hash": "8973983660252328231"
-      },
-      {
-        "file": "docs/patent/PATENT_APPLICATION_v1_DRAFT.docx",
-        "hash": "18373525898893469196"
-      },
-      {
-        "file": "deploy/local/db/init-local-db.sh",
-        "hash": "2683766224615938120"
-      },
-      {
-        "file": "uv.lock",
-        "hash": "688433595483966290"
-      },
-      {
-        "file": "deploy/local/README.md",
-        "hash": "3244421341483603138"
-      },
-      {
-        "file": "docs/roadmap/PR_WORKFLOW.md",
-        "hash": "10409934950315096757"
-      },
-      {
-        "file": "templates/generic/schema_probe.sql",
-        "hash": "1428409606532909108"
-      },
-      {
-        "file": "scripts/gates/pr-17.sh",
-        "hash": "12473897252674628733"
-      },
-      {
-        "file": "instances/generic/instance.json",
-        "hash": "16040360063146498817"
-      },
-      {
-        "file": "templates/flotilla/schema_probe.sql",
-        "hash": "1428409606532909108"
-      },
-      {
-        "file": "templates/flotilla/scaffolds/diagnostic.sql",
-        "hash": "10131463502608088302"
-      },
-      {
-        "file": "docs/development/paths.md",
-        "hash": "7031436689381701971"
-      },
-      {
-        "file": "docs/development/windows.md",
-        "hash": "1340269826062194011"
-      },
-      {
-        "file": "docs/development/architecture.md",
-        "hash": "2443904806997081688"
+        "file": "docs/development/linux.md",
+        "hash": "17643141092942741680"
       },
       {
         "file": "deploy/k8s/onboarded.yml",
-        "hash": "3244421341483603138"
-      },
-      {
-        "file": "docs/patent/Onboarded_Patent_Application_v1_PreReview.docx",
-        "hash": "193386187432179152"
-      },
-      {
-        "file": ".gitattributes",
-        "hash": "16242417220962480003"
-      },
-      {
-        "file": "docs/development/derivation.md",
-        "hash": "7739818815607420358"
-      },
-      {
-        "file": "deploy/azure/staticwebapp.config.json",
         "hash": "3244421341483603138"
       },
       {
@@ -249,367 +57,689 @@
         "hash": "1225136643880051562"
       },
       {
-        "file": "package.json",
-        "hash": "16984738026970950430"
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/chunk-N6IE726F.js",
+        "hash": "8288054259513967149"
       },
       {
-        "file": "docs/development/linux.md",
-        "hash": "17643141092942741680"
+        "file": "scripts/gates/pr-12.sh",
+        "hash": "1713249139263355029"
       },
       {
         "file": ".shellcheckrc",
         "hash": "8614531354258240040"
       },
       {
-        "file": "deploy/local/db/.gitignore",
-        "hash": "7017456405475698020"
+        "file": "scripts/gates/pr-11.sh",
+        "hash": "6867014142802735144"
       },
       {
-        "file": "deploy/local/onboarded-sync.py",
-        "hash": "4132026568244789826"
-      },
-      {
-        "file": "templates/msi/scaffolds/fix.sql",
-        "hash": "2774321318024648604"
-      },
-      {
-        "file": "scripts/py",
-        "hash": "16679185908933383864"
-      },
-      {
-        "file": "docs/roadmap/MVP_ROADMAP.md",
-        "hash": "6790023935061175973"
-      },
-      {
-        "file": ".nx/pipelines/ci.yaml",
-        "hash": "662516118807665292"
-      },
-      {
-        "file": "scripts/gates/planned-paths.txt",
-        "hash": "13443748603005883994"
-      },
-      {
-        "file": "scripts/gates/pr-00.sh",
-        "hash": "15116778609457095754"
-      },
-      {
-        "file": "deploy/local/db/sql/10_instance_db.sql",
-        "hash": "10924151139514568437"
-      },
-      {
-        "file": "instances/flotilla/instance.json",
-        "hash": "13319340328167478721"
-      },
-      {
-        "file": "templates/msi/scaffolds/README.md",
-        "hash": "18206544877746936626"
-      },
-      {
-        "file": "docs/development/local-db.md",
-        "hash": "17526424924096463964"
-      },
-      {
-        "file": "templates/msi/scaffolds/rollback.sql",
-        "hash": "18011590613759308927"
+        "file": "instances/flotilla/FINDINGS.md",
+        "hash": "12833359253967227972"
       },
       {
         "file": "deploy/local/db/sql/20_demo_schema.sql",
         "hash": "5874517416370464686"
       },
       {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/@angular_platform-browser.js.map",
+        "hash": "9947606979680686569"
+      },
+      {
+        "file": "deploy/local/README.md",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "templates/generic/scaffolds/README.md",
+        "hash": "3059690082283797304"
+      },
+      {
         "file": "templates/msi/scaffolds/diagnostic.sql",
         "hash": "4794614274845562976"
       },
       {
-        "file": "pyproject.toml",
-        "hash": "12619622937926068189"
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/chunk-FSXMPODO.js.map",
+        "hash": "4937009385229488053"
       },
       {
-        "file": "templates/flotilla/mission_run.sql",
-        "hash": "11599762247703933"
+        "file": "docs/development/paths.md",
+        "hash": "7031436689381701971"
       },
       {
-        "file": "deploy/local/db/.env.example",
-        "hash": "17801108247957973370"
+        "file": ".angular/cache/20.3.42/@onboarded/portal/.tsbuildinfo",
+        "hash": "8459842689864204927"
       },
       {
-        "file": "scripts/gates/pr-14.sh",
-        "hash": "9685375113521072624"
+        "file": ".nx/pipelines/ci.yaml",
+        "hash": "662516118807665292"
       },
       {
-        "file": "deploy/local/release.manifest",
-        "hash": "9349828507064582818"
+        "file": "scripts/gates/pr-20.sh",
+        "hash": "10776281308469691133"
       },
       {
-        "file": "README.md",
-        "hash": "10559633570700218264"
+        "file": "docs/patent/PATENT_APPLICATION_v1_DRAFT.docx",
+        "hash": "18373525898893469196"
       },
       {
-        "file": "scripts/gates/pr-09.sh",
-        "hash": "3203381781081980671"
+        "file": "docs/development/architecture.md",
+        "hash": "2443904806997081688"
       },
       {
-        "file": "packages/.gitkeep",
-        "hash": "3244421341483603138"
+        "file": "scripts/gates/lib.sh",
+        "hash": "1019906660282675139"
       },
       {
-        "file": "docs/reports/Domain_Schema_Extensions.md",
-        "hash": "8540567996818127609"
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/chunk-6CG2FQJN.js",
+        "hash": "14697910748610895356"
       },
       {
-        "file": "docs/development/runbook-pr-gates.md",
-        "hash": "8713921192171159149"
+        "file": "docs/roadmap/MVP_ROADMAP.md",
+        "hash": "6790023935061175973"
       },
       {
-        "file": "instances/flotilla/SCORECARD.md",
-        "hash": "12863934549911525839"
+        "file": ".gitignore",
+        "hash": "6461724828740095107"
       },
       {
-        "file": "package-lock.json",
-        "hash": "14000435612604991118"
+        "file": "docs/roadmap/PR_WORKFLOW.md",
+        "hash": "10409934950315096757"
       },
       {
-        "file": "reorient.sh",
-        "hash": "6774791317446725160"
+        "file": "deploy/local/db/docker-compose.db.yml",
+        "hash": "5644297605316314916"
       },
       {
-        "file": "templates/generic/scaffolds/fix.sql",
-        "hash": "1488212880384395201"
+        "file": "docs/development/commands.md",
+        "hash": "1609657413064317387"
       },
       {
-        "file": "templates/flotilla/scaffolds/README.md",
-        "hash": "3059690082283797304"
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/chunk-4PQQKNVG.js.map",
+        "hash": "14262899584538677878"
+      },
+      {
+        "file": "docs/reports/Onboarded_Project_Summary.docx",
+        "hash": "14645617732576709851"
       },
       {
         "file": "deploy/docker/Dockerfile.portal",
         "hash": "1498761946061917803"
       },
       {
-        "file": "deploy/local/db/sql/00_roles.sql",
-        "hash": "4211534257318932471"
+        "file": "deploy/nginx/nginx.conf",
+        "hash": "3244421341483603138"
       },
       {
-        "file": "nx.json",
-        "hash": "12878525481575426106"
+        "file": "deploy/local/db/init-local-db.sh",
+        "hash": "2683766224615938120"
       },
       {
-        "file": "justfile",
-        "hash": "5684114027397327244"
+        "file": "docs/patent/Onboarded_Patent_Application_v1_PreReview.docx",
+        "hash": "193386187432179152"
       },
       {
-        "file": "scripts/gates/pr-11.sh",
-        "hash": "6867014142802735144"
+        "file": "scripts/demo.sh",
+        "hash": "13751858493130209194"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/chunk-6CG2FQJN.js.map",
+        "hash": "12133735909838207176"
+      },
+      {
+        "file": "README.md",
+        "hash": "10559633570700218264"
+      },
+      {
+        "file": ".python-version",
+        "hash": "11649148331255907086"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/chunk-N6IE726F.js.map",
+        "hash": "11521182420959641226"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/@angular_router.js",
+        "hash": "16129879861969409178"
+      },
+      {
+        "file": "templates/msi/scaffolds/README.md",
+        "hash": "18206544877746936626"
+      },
+      {
+        "file": "scripts/gates/pr-17.sh",
+        "hash": "12473897252674628733"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/@angular_core.js.map",
+        "hash": "9947606979680686569"
+      },
+      {
+        "file": "reorient.sh",
+        "hash": "6774791317446725160"
+      },
+      {
+        "file": "scripts/gates/pr-15.sh",
+        "hash": "6296010102389991970"
+      },
+      {
+        "file": "docs/development/windows.md",
+        "hash": "1340269826062194011"
+      },
+      {
+        "file": "docs/development/agent.md",
+        "hash": "13004665229366226352"
+      },
+      {
+        "file": ".env",
+        "hash": "14925237822487847378"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/chunk-4PQQKNVG.js",
+        "hash": "10290445968681126318"
+      },
+      {
+        "file": "docs/reports/Domain_Schema_Extensions.md",
+        "hash": "8540567996818127609"
+      },
+      {
+        "file": "deploy/local/db/.gitignore",
+        "hash": "7017456405475698020"
+      },
+      {
+        "file": "scripts/lint-shell.sh",
+        "hash": "12600270910949180205"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/chunk-FSXMPODO.js",
+        "hash": "2703352347550996603"
+      },
+      {
+        "file": "templates/msi/scaffolds/fix.sql",
+        "hash": "2774321318024648604"
       },
       {
         "file": "Makefile",
         "hash": "6622255714196499711"
       },
       {
+        "file": "scripts/gates/pr-00.sh",
+        "hash": "15116778609457095754"
+      },
+      {
+        "file": ".gitattributes",
+        "hash": "16242417220962480003"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/angular-compiler.db-lock",
+        "hash": "18440561378830965877"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/@angular_router.js.map",
+        "hash": "7778638869312258354"
+      },
+      {
+        "file": "scripts/gates/pr-14.sh",
+        "hash": "9685375113521072624"
+      },
+      {
+        "file": "packages/.gitkeep",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "deploy/local/onboarded-sync.py",
+        "hash": "4132026568244789826"
+      },
+      {
+        "file": "templates/flotilla/scaffolds/dryrun.sql",
+        "hash": "8827380028643197150"
+      },
+      {
+        "file": "templates/flotilla/mission_run.sql",
+        "hash": "11599762247703933"
+      },
+      {
+        "file": "docs/development/derivation.md",
+        "hash": "7739818815607420358"
+      },
+      {
+        "file": "deploy/local/db/sql/00_roles.sql",
+        "hash": "4211534257318932471"
+      },
+      {
+        "file": "templates/flotilla/scaffolds/README.md",
+        "hash": "3059690082283797304"
+      },
+      {
+        "file": "package.json",
+        "hash": "16984738026970950430"
+      },
+      {
+        "file": "scripts/pr.sh",
+        "hash": "3048474629815704805"
+      },
+      {
+        "file": "templates/generic/scaffolds/dryrun.sql",
+        "hash": "8827380028643197150"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/@angular_common_http.js.map",
+        "hash": "9947606979680686569"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps_ssr/_metadata.json",
+        "hash": "5473607211297691245"
+      },
+      {
+        "file": "templates/msi/scaffolds/dryrun.sql",
+        "hash": "12762928888802743671"
+      },
+      {
+        "file": "docs/development/instances.md",
+        "hash": "8973983660252328231"
+      },
+      {
+        "file": "deploy/local/release.manifest",
+        "hash": "9349828507064582818"
+      },
+      {
+        "file": "templates/flotilla/scaffolds/fix.sql",
+        "hash": "1488212880384395201"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps_ssr/package.json",
+        "hash": "8630294688235076505"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "14000435612604991118"
+      },
+      {
+        "file": "deploy/docker/Dockerfile.api",
+        "hash": "17084015858356616589"
+      },
+      {
+        "file": ".msi-nav-snapshot.sha",
+        "hash": "3208305615283270009"
+      },
+      {
+        "file": "docs/development/runbook-pr-gates.md",
+        "hash": "8713921192171159149"
+      },
+      {
+        "file": "deploy/local/db/sql/10_instance_db.sql",
+        "hash": "10924151139514568437"
+      },
+      {
         "file": "install.sh",
         "hash": "15099284310569795166"
+      },
+      {
+        "file": "docker-compose.override.yml",
+        "hash": "5378646261337857556"
+      },
+      {
+        "file": "scripts/gates/pr-10.sh",
+        "hash": "13950042248920937533"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/@angular_platform-browser.js",
+        "hash": "1778606785662475271"
+      },
+      {
+        "file": "templates/generic/scaffolds/diagnostic.sql",
+        "hash": "10131463502608088302"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/@angular_common.js",
+        "hash": "7262117895988111580"
+      },
+      {
+        "file": "docs/development/local-db.md",
+        "hash": "17526424924096463964"
+      },
+      {
+        "file": "scripts/gates/pr-18.sh",
+        "hash": "9353618436829242996"
+      },
+      {
+        "file": "deploy/azure/staticwebapp.config.json",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "templates/generic/schema_probe.sql",
+        "hash": "1428409606532909108"
+      },
+      {
+        "file": "templates/flotilla/stuck_missions.sql",
+        "hash": "7721019953159504979"
+      },
+      {
+        "file": "deploy/local/db/.env.example",
+        "hash": "17801108247957973370"
+      },
+      {
+        "file": "instances/generic/instance.json",
+        "hash": "16040360063146498817"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/@angular_common_http.js",
+        "hash": "17629758393580419453"
+      },
+      {
+        "file": "scripts/gates/pr-13.sh",
+        "hash": "2970615749218636058"
+      },
+      {
+        "file": "templates/flotilla/scaffolds/diagnostic.sql",
+        "hash": "10131463502608088302"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/_metadata.json",
+        "hash": "4925790792302717770"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/package.json",
+        "hash": "8630294688235076505"
+      },
+      {
+        "file": "pyproject.toml",
+        "hash": "204822987476125847"
+      },
+      {
+        "file": "uv.lock",
+        "hash": "13150877320744530809"
+      },
+      {
+        "file": "docker-compose.yml",
+        "hash": "10340157366641226753"
+      },
+      {
+        "file": "deploy/local/sync.conf",
+        "hash": "5522045162765487573"
+      },
+      {
+        "file": "templates/flotilla/robot_missions.sql",
+        "hash": "12329513764552251053"
+      },
+      {
+        "file": "scripts/gates/planned-paths.txt",
+        "hash": "13443748603005883994"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/@angular_common.js.map",
+        "hash": "9947606979680686569"
+      },
+      {
+        "file": "templates/flotilla/scaffolds/rollback.sql",
+        "hash": "27789380598532019"
+      },
+      {
+        "file": "nx.json",
+        "hash": "12878525481575426106"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/chunk-LNNFLEII.js.map",
+        "hash": "5395155959108076684"
+      },
+      {
+        "file": "instances/flotilla/SCORECARD.md",
+        "hash": "12863934549911525839"
+      },
+      {
+        "file": "templates/generic/scaffolds/rollback.sql",
+        "hash": "27789380598532019"
+      },
+      {
+        "file": "templates/msi/scaffolds/rollback.sql",
+        "hash": "18011590613759308927"
+      },
+      {
+        "file": "docs/patent/Onboarded_Patent_Application_v2_Lowenstein.docx",
+        "hash": "6575878789686340228"
+      },
+      {
+        "file": "instances/twenty/instance.json",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "tsconfig.json",
+        "hash": "1379983966652230747"
+      },
+      {
+        "file": "justfile",
+        "hash": "8856374719325400053"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/chunk-LNNFLEII.js",
+        "hash": "4763354682355688323"
+      },
+      {
+        "file": "templates/flotilla/schema_probe.sql",
+        "hash": "1428409606532909108"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/angular-compiler.db",
+        "hash": "5038504360554712163"
+      },
+      {
+        "file": ".angular/cache/20.3.42/@onboarded/portal/vite/deps/@angular_core.js",
+        "hash": "5321121363083771577"
       }
     ],
     "projectFileMap": {
-      "@onboarded/core": [
+      "@onboarded/api": [
         {
-          "file": "packages/core/.gitkeep",
+          "file": "packages/api/README.md",
+          "hash": "11980878378845652293"
+        },
+        {
+          "file": "packages/api/project.json",
+          "hash": "4243835883158208636"
+        },
+        {
+          "file": "packages/api/pyproject.toml",
+          "hash": "6758091169429842712"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/__init__.py",
+          "hash": "1054089602497276699"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/__main__.py",
+          "hash": "8285946145794964725"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/deps.py",
+          "hash": "648469975413129790"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/errors.py",
+          "hash": "7481488603193115505"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/main.py",
+          "hash": "2256461658899062482"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/routers/__init__.oy",
+          "hash": "16002576572829918104"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/routers/dba.py",
+          "hash": "15637351922565594804"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/routers/domain.py",
+          "hash": "15954934590653017225"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/routers/scan.py",
+          "hash": "3568831714787563136"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/routers/system.py",
+          "hash": "8844325111316614264"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/schemas.py",
+          "hash": "7628453340690680780"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/services/__init__.py",
+          "hash": "12350247285110195779"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/services/dba_service.py",
+          "hash": "12189360370858632884"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/services/domain_store.py",
+          "hash": "371491073884206773"
+        },
+        {
+          "file": "packages/api/src/onboarded-api/services/lookup.py",
           "hash": "3244421341483603138"
         },
         {
-          "file": "packages/core/README.md",
-          "hash": "3244421341483603138"
+          "file": "packages/api/src/onboarded-api/services/scan_service.py",
+          "hash": "884257634466055682"
         },
         {
-          "file": "packages/core/data/tenant.schema.json",
-          "hash": "5056138200856654541"
+          "file": "packages/api/src/onboarded-api/services/scanner.py",
+          "hash": "16465416761431334070"
         },
         {
-          "file": "packages/core/generated/flotilla/nav_maps.ps1",
-          "hash": "10456272383747435860"
+          "file": "packages/api/src/onboarded-api/settings.py",
+          "hash": "5410764653335902429"
         },
         {
-          "file": "packages/core/generated/flotilla/nav_maps.zsh",
-          "hash": "4534417144630111070"
+          "file": "packages/api/src/onboarded_api.egg-info/PKG-INFO",
+          "hash": "3680082420667447403"
         },
         {
-          "file": "packages/core/generated/flotilla/nav_maps_db.ps1",
-          "hash": "7432663483743285217"
+          "file": "packages/api/src/onboarded_api.egg-info/SOURCES.txt",
+          "hash": "9623769373187331129"
         },
         {
-          "file": "packages/core/generated/flotilla/nav_maps_db.zsh",
-          "hash": "5878793628170011846"
+          "file": "packages/api/src/onboarded_api.egg-info/dependency_links.txt",
+          "hash": "4055606894390288348"
         },
         {
-          "file": "packages/core/generated/flotilla/scan_rules.ps1",
-          "hash": "1892646061866589853"
+          "file": "packages/api/src/onboarded_api.egg-info/entry_points.txt",
+          "hash": "9623034507123583997"
         },
         {
-          "file": "packages/core/generated/flotilla/scan_rules.zsh",
-          "hash": "13673133739121297741"
+          "file": "packages/api/src/onboarded_api.egg-info/requires.txt",
+          "hash": "9713124742433840687"
         },
         {
-          "file": "packages/core/generated/generic/nav_maps.ps1",
-          "hash": "9224489614334084638"
+          "file": "packages/api/src/onboarded_api.egg-info/top_level.txt",
+          "hash": "10915240855970608133"
         },
         {
-          "file": "packages/core/generated/generic/nav_maps.zsh",
-          "hash": "2021378841958605484"
+          "file": "packages/api/tests/conftest.py",
+          "hash": "14121753079221597674"
         },
         {
-          "file": "packages/core/generated/generic/nav_maps_db.zsh",
-          "hash": "2843434778392104082"
+          "file": "packages/api/tests/test_dba.py",
+          "hash": "9449630969399071807"
         },
         {
-          "file": "packages/core/generated/generic/scan_rules.ps1",
-          "hash": "15149740424558658908"
+          "file": "packages/api/tests/test_http.py",
+          "hash": "6023187401812376630"
         },
         {
-          "file": "packages/core/generated/generic/scan_rules.zsh",
-          "hash": "15688478687236979233"
+          "file": "packages/api/tests/test_services.py",
+          "hash": "2471570031242933061"
+        }
+      ],
+      "@onboarded/dba": [
+        {
+          "file": "packages/dba/project.json",
+          "hash": "4558573295213261460"
         },
         {
-          "file": "packages/core/generated/msi/nav_maps.ps1",
-          "hash": "18299084454535026261"
+          "file": "packages/dba/pyproject.toml",
+          "hash": "9547857987926777798"
         },
         {
-          "file": "packages/core/generated/msi/nav_maps.zsh",
-          "hash": "11232906863874053961"
+          "file": "packages/dba/src/dba/__init__.py",
+          "hash": "366763976444400245"
         },
         {
-          "file": "packages/core/generated/msi/nav_maps_db.ps1",
-          "hash": "8013370274736279999"
+          "file": "packages/dba/src/dba/__main__.py",
+          "hash": "9803015124243314998"
         },
         {
-          "file": "packages/core/generated/msi/nav_maps_db.zsh",
-          "hash": "4680696868923393335"
+          "file": "packages/dba/src/dba/cli.py",
+          "hash": "4309999193217166595"
         },
         {
-          "file": "packages/core/generated/msi/scan_rules.ps1",
-          "hash": "3970117054677161679"
+          "file": "packages/dba/src/dba/connection.py",
+          "hash": "12813145114617644430"
         },
         {
-          "file": "packages/core/generated/msi/scan_rules.zsh",
-          "hash": "1291315509165188283"
+          "file": "packages/dba/src/dba/formatters/__init__.py",
+          "hash": "14206543885029172906"
         },
         {
-          "file": "packages/core/package.json",
-          "hash": "17759258642011001158"
+          "file": "packages/dba/src/dba/formatters/console.py",
+          "hash": "8675460246636436879"
         },
         {
-          "file": "packages/core/project.json",
-          "hash": "2131854378761049074"
+          "file": "packages/dba/src/dba/formatters/csv.py",
+          "hash": "13573074526779330108"
         },
         {
-          "file": "packages/core/scripts/bootstrap.sh",
-          "hash": "8142006458791468082"
+          "file": "packages/dba/src/dba/models.py",
+          "hash": "16233741139412372078"
         },
         {
-          "file": "packages/core/scripts/derive_domain.py",
-          "hash": "3244421341483603138"
+          "file": "packages/dba/src/dba/registry.py",
+          "hash": "15711118036959425526"
         },
         {
-          "file": "packages/core/scripts/domain_view.py",
-          "hash": "8597451278934690387"
+          "file": "packages/dba/src/dba/runner.py",
+          "hash": "12921363190740606624"
         },
         {
-          "file": "packages/core/scripts/ef_snapshot.py",
-          "hash": "7214477876431682067"
+          "file": "packages/dba/src/dba/sandbox.py",
+          "hash": "16762713312022174026"
         },
         {
-          "file": "packages/core/scripts/generate_adapters.py",
-          "hash": "9032474129002090315"
+          "file": "packages/dba/src/dba/scaffold.py",
+          "hash": "10610285170810215187"
         },
         {
-          "file": "packages/core/scripts/ob_instance.py",
-          "hash": "5113182235488945013"
+          "file": "packages/dba/src/onboarded_dba.egg-info/PKG-INFO",
+          "hash": "7847236042684254349"
         },
         {
-          "file": "packages/core/scripts/ob_paths.py",
-          "hash": "10316226487792644225"
+          "file": "packages/dba/src/onboarded_dba.egg-info/SOURCES.txt",
+          "hash": "10222741598343746506"
         },
         {
-          "file": "packages/core/scripts/patch_domain.py",
-          "hash": "16727050187188590076"
+          "file": "packages/dba/src/onboarded_dba.egg-info/dependency_links.txt",
+          "hash": "4055606894390288348"
         },
         {
-          "file": "packages/core/scripts/validate_domain.py",
-          "hash": "14534818121622899323"
+          "file": "packages/dba/src/onboarded_dba.egg-info/entry_points.txt",
+          "hash": "5284776932554260537"
         },
         {
-          "file": "packages/core/tenants/flotilla/domain/domain.json",
-          "hash": "2251952675510289364"
+          "file": "packages/dba/src/onboarded_dba.egg-info/requires.txt",
+          "hash": "15735914733177374726"
         },
         {
-          "file": "packages/core/tenants/flotilla/scripts/2001/diagnostic.sql",
-          "hash": "8999507749312898594"
+          "file": "packages/dba/src/onboarded_dba.egg-info/top_level.txt",
+          "hash": "4984114176853986487"
         },
         {
-          "file": "packages/core/tenants/flotilla/scripts/2001/dryrun.sql",
-          "hash": "17536121155574131802"
+          "file": "packages/dba/tests/conftest.py",
+          "hash": "13052894544483208383"
         },
         {
-          "file": "packages/core/tenants/flotilla/scripts/2001/fix.sql",
-          "hash": "2595620004477967386"
-        },
-        {
-          "file": "packages/core/tenants/flotilla/scripts/2001/rollback.sql",
-          "hash": "17066494201083681103"
-        },
-        {
-          "file": "packages/core/tenants/flotilla/scripts/2001/runbook.md",
-          "hash": "17704888501955953938"
-        },
-        {
-          "file": "packages/core/tenants/generic/.gitkeep",
-          "hash": "3244421341483603138"
-        },
-        {
-          "file": "packages/core/tenants/generic/domain/domain.json",
-          "hash": "13836171326851858397"
-        },
-        {
-          "file": "packages/core/tenants/generic/schema.json",
-          "hash": "1202525042154749435"
-        },
-        {
-          "file": "packages/core/tenants/generic/scripts/1001/diagnostic.sql",
-          "hash": "13877208794912828865"
-        },
-        {
-          "file": "packages/core/tenants/generic/scripts/1001/dryrun.sql",
-          "hash": "2647778964712110922"
-        },
-        {
-          "file": "packages/core/tenants/generic/scripts/1001/fix.sql",
-          "hash": "12988000501524291944"
-        },
-        {
-          "file": "packages/core/tenants/generic/scripts/1001/rollback.sql",
-          "hash": "703587712605548956"
-        },
-        {
-          "file": "packages/core/tenants/generic/scripts/1001/runbook.md",
-          "hash": "987931270185965925"
-        },
-        {
-          "file": "packages/core/tenants/msi/.gitkeep",
-          "hash": "3244421341483603138"
-        },
-        {
-          "file": "packages/core/tenants/msi/domain/domain.json",
-          "hash": "14685079002665378019"
-        },
-        {
-          "file": "packages/core/tenants/msi/schema.json",
-          "hash": "2322896184298925596"
-        },
-        {
-          "file": "packages/core/tests/stack_fixtures.py",
-          "hash": "4505972398350332723"
-        },
-        {
-          "file": "packages/core/tests/test_derive_domain.py",
-          "hash": "17772151636899989176"
+          "file": "packages/dba/tests/test_dba.py",
+          "hash": "2793456043081286958"
         }
       ],
       "@onboarded/shared": [
@@ -646,12 +776,180 @@
           "hash": "7000427623972198781"
         },
         {
+          "file": "packages/shared/src/lib/tenants/twenty.ts",
+          "hash": "10644677557291074808"
+        },
+        {
           "file": "packages/shared/src/lib/types/tenant.types.ts",
           "hash": "15765703126593059778"
         },
         {
           "file": "packages/shared/tsconfig.json",
           "hash": "12027473961051572267"
+        }
+      ],
+      "@onboarded/agent": [
+        {
+          "file": "packages/agent/README.md",
+          "hash": "10294549591730634367"
+        },
+        {
+          "file": "packages/agent/project.json",
+          "hash": "12217817966611763899"
+        },
+        {
+          "file": "packages/agent/pyproject.toml",
+          "hash": "4971372917957574868"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent.egg-info/PKG-INFO",
+          "hash": "17758896904324921194"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent.egg-info/SOURCES.txt",
+          "hash": "6051211912772868505"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent.egg-info/dependency_links.txt",
+          "hash": "4055606894390288348"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent.egg-info/entry_points.txt",
+          "hash": "15895705330610622369"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent.egg-info/requires.txt",
+          "hash": "13009236775776047074"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent.egg-info/top_level.txt",
+          "hash": "3343014288872598925"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent/__init_.py",
+          "hash": "9619984805112031326"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent/__main__.py",
+          "hash": "5537086027508717427"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent/agent.py",
+          "hash": "999896620363940595"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent/evals.py",
+          "hash": "9348028002874590576"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent/guardrails.py",
+          "hash": "16908712054772494756"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent/knowledge.py",
+          "hash": "3377715771042008799"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent/llm.py",
+          "hash": "7812337225574878046"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent/models.py",
+          "hash": "3748471239545682880"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent/server.py",
+          "hash": "3663145908512737200"
+        },
+        {
+          "file": "packages/agent/src/onboarded_agent/tools.py",
+          "hash": "9837935347070106245"
+        },
+        {
+          "file": "packages/agent/tests/conftest.py",
+          "hash": "2508285642470566967"
+        },
+        {
+          "file": "packages/agent/tests/test_agent_server.py",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "packages/agent/tests/test_agent_server_evals.py",
+          "hash": "4678600569460528787"
+        },
+        {
+          "file": "packages/agent/tests/test_guardrails.py",
+          "hash": "9768577199899994593"
+        },
+        {
+          "file": "packages/agent/tests/test_knowledge_tools.py",
+          "hash": "9458099318292650383"
+        },
+        {
+          "file": "packages/agent/tests/test_providers.py",
+          "hash": "10403804148750506202"
+        }
+      ],
+      "@onboarded/admin-cli": [
+        {
+          "file": "packages/admin-cli/README.md",
+          "hash": "12297727075360418600"
+        },
+        {
+          "file": "packages/admin-cli/project.json",
+          "hash": "1858710492964316820"
+        },
+        {
+          "file": "packages/admin-cli/pyproject.toml",
+          "hash": "12005761344860430403"
+        },
+        {
+          "file": "packages/admin-cli/src/onboarded-admin/__init__.py",
+          "hash": "8093642008040441270"
+        },
+        {
+          "file": "packages/admin-cli/src/onboarded-admin/__main__.py",
+          "hash": "5829907839860462502"
+        },
+        {
+          "file": "packages/admin-cli/src/onboarded-admin/backends.py",
+          "hash": "10624263146817848704"
+        },
+        {
+          "file": "packages/admin-cli/src/onboarded-admin/cli.py",
+          "hash": "14818308187408790881"
+        },
+        {
+          "file": "packages/admin-cli/src/onboarded-admin/render.py",
+          "hash": "11837713566208799639"
+        },
+        {
+          "file": "packages/admin-cli/src/onboarded_admin.egg-info/PKG-INFO",
+          "hash": "11885902963926928251"
+        },
+        {
+          "file": "packages/admin-cli/src/onboarded_admin.egg-info/SOURCES.txt",
+          "hash": "7566422443333749237"
+        },
+        {
+          "file": "packages/admin-cli/src/onboarded_admin.egg-info/dependency_links.txt",
+          "hash": "4055606894390288348"
+        },
+        {
+          "file": "packages/admin-cli/src/onboarded_admin.egg-info/entry_points.txt",
+          "hash": "4535839382891988621"
+        },
+        {
+          "file": "packages/admin-cli/src/onboarded_admin.egg-info/requires.txt",
+          "hash": "3289802199075694745"
+        },
+        {
+          "file": "packages/admin-cli/src/onboarded_admin.egg-info/top_level.txt",
+          "hash": "1267915211564195895"
+        },
+        {
+          "file": "packages/admin-cli/tests/test_cli.py",
+          "hash": "15655728788758275831"
         }
       ],
       "@onboarded/feedback": [
@@ -790,6 +1088,108 @@
         {
           "file": "packages/feedback/tests/test_telemetry.py",
           "hash": "14468986043514989674"
+        }
+      ],
+      "@onboarded/cli": [
+        {
+          "file": "packages/cli/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "packages/cli/README.md",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "packages/cli/package.json",
+          "hash": "14427467593741002454"
+        },
+        {
+          "file": "packages/cli/project.json",
+          "hash": "6227459414149039098"
+        },
+        {
+          "file": "packages/cli/src/core/ob_core_display.zsh",
+          "hash": "9423306087257690266"
+        },
+        {
+          "file": "packages/cli/src/core/ob_core_loader.zsh",
+          "hash": "696558961524110497"
+        },
+        {
+          "file": "packages/cli/src/nav/ob_nav_capsule.zsh",
+          "hash": "17265335461240389751"
+        },
+        {
+          "file": "packages/cli/src/nav/ob_nav_db.zsh",
+          "hash": "9811071907121981968"
+        },
+        {
+          "file": "packages/cli/src/nav/ob_nav_engine.zsh",
+          "hash": "13913319833472115227"
+        },
+        {
+          "file": "packages/cli/src/nav/ob_nav_env.zsh",
+          "hash": "11874810130557478737"
+        },
+        {
+          "file": "packages/cli/src/nav/ob_nav_ticket.zsh",
+          "hash": "1355820501601381697"
+        },
+        {
+          "file": "packages/cli/src/nav/ob_nav_where_ext.zsh",
+          "hash": "4004576174860213579"
+        },
+        {
+          "file": "packages/cli/src/ob_dispatcher.zsh",
+          "hash": "9705233503425186937"
+        },
+        {
+          "file": "packages/cli/src/ob_instance.zsh",
+          "hash": "2458390526268844633"
+        },
+        {
+          "file": "packages/cli/src/ob_profile.zsh",
+          "hash": "10795011743396029297"
+        },
+        {
+          "file": "packages/cli/src/scan/ob_scan_engine.zsh",
+          "hash": "7169653316341246000"
+        },
+        {
+          "file": "packages/cli/tests/bats/nav/test_nav_generic.bats",
+          "hash": "17939055631273000481"
+        },
+        {
+          "file": "packages/cli/tests/bats/nav/test_nav_msi.bats",
+          "hash": "9811120562915107953"
+        },
+        {
+          "file": "packages/cli/tests/bats/scan/test_scan_msi.bats",
+          "hash": "9747629240147015207"
+        },
+        {
+          "file": "packages/cli/tests/battery/ob_battery.zsh",
+          "hash": "7437224735830009309"
+        },
+        {
+          "file": "packages/cli/tests/fixtures/scan_fixtures/PolicyService.clean.cs",
+          "hash": "1898233039048533465"
+        },
+        {
+          "file": "packages/cli/tests/fixtures/scan_fixtures/TestData.violation.json",
+          "hash": "13286924738917350803"
+        },
+        {
+          "file": "packages/cli/tests/fixtures/scan_fixtures/ViolationService.cs",
+          "hash": "1187933445235227190"
+        },
+        {
+          "file": "packages/cli/tests/helpers/ob_nav_helper.zsh",
+          "hash": "10603811347791374442"
+        },
+        {
+          "file": "packages/cli/tests/helpers/ob_scan_helper.zsh",
+          "hash": "17815956578692720429"
         }
       ],
       "@onboarded/portal": [
@@ -1024,384 +1424,234 @@
           "hash": "15991657728441075600"
         }
       ],
-      "@onboarded/api": [
+      "@onboarded/core": [
         {
-          "file": "packages/api/README.md",
-          "hash": "11980878378845652293"
-        },
-        {
-          "file": "packages/api/project.json",
-          "hash": "4243835883158208636"
-        },
-        {
-          "file": "packages/api/pyproject.toml",
-          "hash": "6758091169429842712"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/__init__.py",
-          "hash": "1054089602497276699"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/__main__.py",
-          "hash": "8285946145794964725"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/deps.py",
-          "hash": "648469975413129790"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/errors.py",
-          "hash": "7481488603193115505"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/main.py",
-          "hash": "2256461658899062482"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/routers/__init__.oy",
-          "hash": "16002576572829918104"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/routers/dba.py",
-          "hash": "15637351922565594804"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/routers/domain.py",
-          "hash": "15954934590653017225"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/routers/scan.py",
-          "hash": "3568831714787563136"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/routers/system.py",
-          "hash": "8844325111316614264"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/schemas.py",
-          "hash": "7628453340690680780"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/services/__init__.py",
-          "hash": "12350247285110195779"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/services/dba_service.py",
-          "hash": "12189360370858632884"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/services/domain_store.py",
-          "hash": "371491073884206773"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/services/lookup.py",
+          "file": "packages/core/.gitkeep",
           "hash": "3244421341483603138"
         },
         {
-          "file": "packages/api/src/onboarded-api/services/scan_service.py",
-          "hash": "884257634466055682"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/services/scanner.py",
-          "hash": "16465416761431334070"
-        },
-        {
-          "file": "packages/api/src/onboarded-api/settings.py",
-          "hash": "5410764653335902429"
-        },
-        {
-          "file": "packages/api/src/onboarded_api.egg-info/PKG-INFO",
-          "hash": "3680082420667447403"
-        },
-        {
-          "file": "packages/api/src/onboarded_api.egg-info/SOURCES.txt",
-          "hash": "9623769373187331129"
-        },
-        {
-          "file": "packages/api/src/onboarded_api.egg-info/dependency_links.txt",
-          "hash": "4055606894390288348"
-        },
-        {
-          "file": "packages/api/src/onboarded_api.egg-info/entry_points.txt",
-          "hash": "9623034507123583997"
-        },
-        {
-          "file": "packages/api/src/onboarded_api.egg-info/requires.txt",
-          "hash": "9713124742433840687"
-        },
-        {
-          "file": "packages/api/src/onboarded_api.egg-info/top_level.txt",
-          "hash": "10915240855970608133"
-        },
-        {
-          "file": "packages/api/tests/conftest.py",
-          "hash": "14121753079221597674"
-        },
-        {
-          "file": "packages/api/tests/test_dba.py",
-          "hash": "9449630969399071807"
-        },
-        {
-          "file": "packages/api/tests/test_http.py",
-          "hash": "6023187401812376630"
-        },
-        {
-          "file": "packages/api/tests/test_services.py",
-          "hash": "2471570031242933061"
-        }
-      ],
-      "@onboarded/admin-cli": [
-        {
-          "file": "packages/admin-cli/README.md",
-          "hash": "12297727075360418600"
-        },
-        {
-          "file": "packages/admin-cli/project.json",
-          "hash": "1858710492964316820"
-        },
-        {
-          "file": "packages/admin-cli/pyproject.toml",
-          "hash": "12005761344860430403"
-        },
-        {
-          "file": "packages/admin-cli/src/onboarded-admin/__init__.py",
-          "hash": "8093642008040441270"
-        },
-        {
-          "file": "packages/admin-cli/src/onboarded-admin/__main__.py",
-          "hash": "5829907839860462502"
-        },
-        {
-          "file": "packages/admin-cli/src/onboarded-admin/backends.py",
-          "hash": "10624263146817848704"
-        },
-        {
-          "file": "packages/admin-cli/src/onboarded-admin/cli.py",
-          "hash": "14818308187408790881"
-        },
-        {
-          "file": "packages/admin-cli/src/onboarded-admin/render.py",
-          "hash": "11837713566208799639"
-        },
-        {
-          "file": "packages/admin-cli/src/onboarded_admin.egg-info/PKG-INFO",
-          "hash": "11885902963926928251"
-        },
-        {
-          "file": "packages/admin-cli/src/onboarded_admin.egg-info/SOURCES.txt",
-          "hash": "7566422443333749237"
-        },
-        {
-          "file": "packages/admin-cli/src/onboarded_admin.egg-info/dependency_links.txt",
-          "hash": "4055606894390288348"
-        },
-        {
-          "file": "packages/admin-cli/src/onboarded_admin.egg-info/entry_points.txt",
-          "hash": "4535839382891988621"
-        },
-        {
-          "file": "packages/admin-cli/src/onboarded_admin.egg-info/requires.txt",
-          "hash": "3289802199075694745"
-        },
-        {
-          "file": "packages/admin-cli/src/onboarded_admin.egg-info/top_level.txt",
-          "hash": "1267915211564195895"
-        },
-        {
-          "file": "packages/admin-cli/tests/test_cli.py",
-          "hash": "15655728788758275831"
-        }
-      ],
-      "@onboarded/cli": [
-        {
-          "file": "packages/cli/.gitkeep",
+          "file": "packages/core/README.md",
           "hash": "3244421341483603138"
         },
         {
-          "file": "packages/cli/README.md",
+          "file": "packages/core/data/tenant.schema.json",
+          "hash": "5056138200856654541"
+        },
+        {
+          "file": "packages/core/generated/flotilla/nav_maps.ps1",
+          "hash": "12112437233709212500"
+        },
+        {
+          "file": "packages/core/generated/flotilla/nav_maps.zsh",
+          "hash": "13835545786732791189"
+        },
+        {
+          "file": "packages/core/generated/flotilla/nav_maps_db.ps1",
+          "hash": "16307677971012794625"
+        },
+        {
+          "file": "packages/core/generated/flotilla/nav_maps_db.zsh",
+          "hash": "2754937081856081588"
+        },
+        {
+          "file": "packages/core/generated/flotilla/scan_rules.ps1",
+          "hash": "99745602531370250"
+        },
+        {
+          "file": "packages/core/generated/flotilla/scan_rules.zsh",
+          "hash": "4374858032496034055"
+        },
+        {
+          "file": "packages/core/generated/generic/nav_maps.ps1",
+          "hash": "17600266191430739142"
+        },
+        {
+          "file": "packages/core/generated/generic/nav_maps.zsh",
+          "hash": "7283852165681094367"
+        },
+        {
+          "file": "packages/core/generated/generic/nav_maps_db.zsh",
+          "hash": "2843434778392104082"
+        },
+        {
+          "file": "packages/core/generated/generic/scan_rules.ps1",
+          "hash": "6099036032841480653"
+        },
+        {
+          "file": "packages/core/generated/generic/scan_rules.zsh",
+          "hash": "5038765464528024081"
+        },
+        {
+          "file": "packages/core/generated/msi/nav_maps.ps1",
+          "hash": "4565193291207999809"
+        },
+        {
+          "file": "packages/core/generated/msi/nav_maps.zsh",
+          "hash": "6896831995185154793"
+        },
+        {
+          "file": "packages/core/generated/msi/nav_maps_db.ps1",
+          "hash": "4737314948071671889"
+        },
+        {
+          "file": "packages/core/generated/msi/nav_maps_db.zsh",
+          "hash": "8942655741976273171"
+        },
+        {
+          "file": "packages/core/generated/msi/scan_rules.ps1",
+          "hash": "10365800965633408984"
+        },
+        {
+          "file": "packages/core/generated/msi/scan_rules.zsh",
+          "hash": "12248950765446967013"
+        },
+        {
+          "file": "packages/core/generated/twenty/nav_maps.ps1",
+          "hash": "11264521599810324296"
+        },
+        {
+          "file": "packages/core/generated/twenty/nav_maps.zsh",
+          "hash": "15083871184596196958"
+        },
+        {
+          "file": "packages/core/generated/twenty/scan_rules.ps1",
+          "hash": "7914550294506923010"
+        },
+        {
+          "file": "packages/core/generated/twenty/scan_rules.zsh",
+          "hash": "3392419709521933487"
+        },
+        {
+          "file": "packages/core/package.json",
+          "hash": "17759258642011001158"
+        },
+        {
+          "file": "packages/core/project.json",
+          "hash": "2131854378761049074"
+        },
+        {
+          "file": "packages/core/scripts/bootstrap.sh",
+          "hash": "8142006458791468082"
+        },
+        {
+          "file": "packages/core/scripts/derive_domain.py",
+          "hash": "12181300916440242485"
+        },
+        {
+          "file": "packages/core/scripts/domain_view.py",
+          "hash": "8597451278934690387"
+        },
+        {
+          "file": "packages/core/scripts/ef_snapshot.py",
+          "hash": "7214477876431682067"
+        },
+        {
+          "file": "packages/core/scripts/generate_adapters.py",
+          "hash": "9032474129002090315"
+        },
+        {
+          "file": "packages/core/scripts/ob_instance.py",
+          "hash": "5113182235488945013"
+        },
+        {
+          "file": "packages/core/scripts/ob_paths.py",
+          "hash": "10316226487792644225"
+        },
+        {
+          "file": "packages/core/scripts/patch_domain.py",
+          "hash": "16727050187188590076"
+        },
+        {
+          "file": "packages/core/scripts/validate_domain.py",
+          "hash": "11490036409369379971"
+        },
+        {
+          "file": "packages/core/tenants/flotilla/domain/domain.json",
+          "hash": "2251952675510289364"
+        },
+        {
+          "file": "packages/core/tenants/flotilla/scripts/2001/diagnostic.sql",
+          "hash": "8999507749312898594"
+        },
+        {
+          "file": "packages/core/tenants/flotilla/scripts/2001/dryrun.sql",
+          "hash": "17536121155574131802"
+        },
+        {
+          "file": "packages/core/tenants/flotilla/scripts/2001/fix.sql",
+          "hash": "2595620004477967386"
+        },
+        {
+          "file": "packages/core/tenants/flotilla/scripts/2001/rollback.sql",
+          "hash": "17066494201083681103"
+        },
+        {
+          "file": "packages/core/tenants/flotilla/scripts/2001/runbook.md",
+          "hash": "17704888501955953938"
+        },
+        {
+          "file": "packages/core/tenants/generic/.gitkeep",
           "hash": "3244421341483603138"
         },
         {
-          "file": "packages/cli/package.json",
-          "hash": "14427467593741002454"
+          "file": "packages/core/tenants/generic/domain/domain.json",
+          "hash": "13836171326851858397"
         },
         {
-          "file": "packages/cli/project.json",
-          "hash": "6227459414149039098"
+          "file": "packages/core/tenants/generic/evals/golden.jsonl",
+          "hash": "17874278189545066631"
         },
         {
-          "file": "packages/cli/src/core/ob_core_display.zsh",
-          "hash": "9423306087257690266"
+          "file": "packages/core/tenants/generic/schema.json",
+          "hash": "1202525042154749435"
         },
         {
-          "file": "packages/cli/src/core/ob_core_loader.zsh",
-          "hash": "696558961524110497"
+          "file": "packages/core/tenants/generic/scripts/1001/diagnostic.sql",
+          "hash": "13877208794912828865"
         },
         {
-          "file": "packages/cli/src/nav/ob_nav_capsule.zsh",
-          "hash": "17265335461240389751"
+          "file": "packages/core/tenants/generic/scripts/1001/dryrun.sql",
+          "hash": "2647778964712110922"
         },
         {
-          "file": "packages/cli/src/nav/ob_nav_db.zsh",
-          "hash": "9811071907121981968"
+          "file": "packages/core/tenants/generic/scripts/1001/fix.sql",
+          "hash": "12988000501524291944"
         },
         {
-          "file": "packages/cli/src/nav/ob_nav_engine.zsh",
-          "hash": "13913319833472115227"
+          "file": "packages/core/tenants/generic/scripts/1001/rollback.sql",
+          "hash": "703587712605548956"
         },
         {
-          "file": "packages/cli/src/nav/ob_nav_env.zsh",
-          "hash": "11874810130557478737"
+          "file": "packages/core/tenants/generic/scripts/1001/runbook.md",
+          "hash": "987931270185965925"
         },
         {
-          "file": "packages/cli/src/nav/ob_nav_ticket.zsh",
-          "hash": "1355820501601381697"
+          "file": "packages/core/tenants/msi/.gitkeep",
+          "hash": "3244421341483603138"
         },
         {
-          "file": "packages/cli/src/nav/ob_nav_where_ext.zsh",
-          "hash": "4004576174860213579"
+          "file": "packages/core/tenants/msi/domain/domain.json",
+          "hash": "14685079002665378019"
         },
         {
-          "file": "packages/cli/src/ob_dispatcher.zsh",
-          "hash": "9705233503425186937"
+          "file": "packages/core/tenants/msi/schema.json",
+          "hash": "2322896184298925596"
         },
         {
-          "file": "packages/cli/src/ob_instance.zsh",
-          "hash": "2458390526268844633"
+          "file": "packages/core/tenants/twenty/domain/domain.json",
+          "hash": "16068809320463789644"
         },
         {
-          "file": "packages/cli/src/ob_profile.zsh",
-          "hash": "10795011743396029297"
+          "file": "packages/core/tenants/twenty/evals/golden.jsonl",
+          "hash": "3377884400707352497"
         },
         {
-          "file": "packages/cli/src/scan/ob_scan_engine.zsh",
-          "hash": "7169653316341246000"
+          "file": "packages/core/tests/stack_fixtures.py",
+          "hash": "4505972398350332723"
         },
         {
-          "file": "packages/cli/tests/bats/nav/test_nav_generic.bats",
-          "hash": "17939055631273000481"
-        },
-        {
-          "file": "packages/cli/tests/bats/nav/test_nav_msi.bats",
-          "hash": "9811120562915107953"
-        },
-        {
-          "file": "packages/cli/tests/bats/scan/test_scan_msi.bats",
-          "hash": "9747629240147015207"
-        },
-        {
-          "file": "packages/cli/tests/battery/ob_battery.zsh",
-          "hash": "7437224735830009309"
-        },
-        {
-          "file": "packages/cli/tests/fixtures/scan_fixtures/PolicyService.clean.cs",
-          "hash": "1898233039048533465"
-        },
-        {
-          "file": "packages/cli/tests/fixtures/scan_fixtures/TestData.violation.json",
-          "hash": "13286924738917350803"
-        },
-        {
-          "file": "packages/cli/tests/fixtures/scan_fixtures/ViolationService.cs",
-          "hash": "1187933445235227190"
-        },
-        {
-          "file": "packages/cli/tests/helpers/ob_nav_helper.zsh",
-          "hash": "10603811347791374442"
-        },
-        {
-          "file": "packages/cli/tests/helpers/ob_scan_helper.zsh",
-          "hash": "17815956578692720429"
-        }
-      ],
-      "@onboarded/dba": [
-        {
-          "file": "packages/dba/project.json",
-          "hash": "4558573295213261460"
-        },
-        {
-          "file": "packages/dba/pyproject.toml",
-          "hash": "9547857987926777798"
-        },
-        {
-          "file": "packages/dba/src/dba/__init__.py",
-          "hash": "366763976444400245"
-        },
-        {
-          "file": "packages/dba/src/dba/__main__.py",
-          "hash": "9803015124243314998"
-        },
-        {
-          "file": "packages/dba/src/dba/cli.py",
-          "hash": "4309999193217166595"
-        },
-        {
-          "file": "packages/dba/src/dba/connection.py",
-          "hash": "12813145114617644430"
-        },
-        {
-          "file": "packages/dba/src/dba/formatters/__init__.py",
-          "hash": "14206543885029172906"
-        },
-        {
-          "file": "packages/dba/src/dba/formatters/console.py",
-          "hash": "8675460246636436879"
-        },
-        {
-          "file": "packages/dba/src/dba/formatters/csv.py",
-          "hash": "13573074526779330108"
-        },
-        {
-          "file": "packages/dba/src/dba/models.py",
-          "hash": "16233741139412372078"
-        },
-        {
-          "file": "packages/dba/src/dba/registry.py",
-          "hash": "15711118036959425526"
-        },
-        {
-          "file": "packages/dba/src/dba/runner.py",
-          "hash": "12921363190740606624"
-        },
-        {
-          "file": "packages/dba/src/dba/sandbox.py",
-          "hash": "16762713312022174026"
-        },
-        {
-          "file": "packages/dba/src/dba/scaffold.py",
-          "hash": "10610285170810215187"
-        },
-        {
-          "file": "packages/dba/src/onboarded_dba.egg-info/PKG-INFO",
-          "hash": "7847236042684254349"
-        },
-        {
-          "file": "packages/dba/src/onboarded_dba.egg-info/SOURCES.txt",
-          "hash": "10222741598343746506"
-        },
-        {
-          "file": "packages/dba/src/onboarded_dba.egg-info/dependency_links.txt",
-          "hash": "4055606894390288348"
-        },
-        {
-          "file": "packages/dba/src/onboarded_dba.egg-info/entry_points.txt",
-          "hash": "5284776932554260537"
-        },
-        {
-          "file": "packages/dba/src/onboarded_dba.egg-info/requires.txt",
-          "hash": "15735914733177374726"
-        },
-        {
-          "file": "packages/dba/src/onboarded_dba.egg-info/top_level.txt",
-          "hash": "4984114176853986487"
-        },
-        {
-          "file": "packages/dba/tests/conftest.py",
-          "hash": "13052894544483208383"
-        },
-        {
-          "file": "packages/dba/tests/test_dba.py",
-          "hash": "2793456043081286958"
+          "file": "packages/core/tests/test_derive_domain.py",
+          "hash": "17501592848778871976"
         }
       ]
     }

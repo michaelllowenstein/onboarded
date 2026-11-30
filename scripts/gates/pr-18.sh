@@ -81,10 +81,10 @@ gate_18() {
   step "nx.json defaultBase is a real branch"      -- _default_base_exists
   step "cheap targets run as Nx would"             -- _targets_run
   if [ -x node_modules/.bin/nx ]; then
-    step "nx loads all 8 projects" --slow -- bash -c '[ "$(npx nx show projects | grep -c "^@onboarded/")" -eq 8 ]'
+    step "nx loads every package as a project" --slow -- bash -c '[ "$(npx nx show projects | grep -c "^@onboarded/")" -eq "$(find packages -mindepth 2 -maxdepth 2 -name project.json | wc -l)" ]'
     step "nx lint (python + shell)" --slow -- npx nx run-many -t lint --exclude=@onboarded/portal
   else
-    _skip "nx loads all 8 projects" "npm install (node_modules/.bin/nx missing)"
+    _skip "nx loads every package as a project" "npm install (node_modules/.bin/nx missing)"
     _skip "nx lint (python + shell)" "npm install (node_modules/.bin/nx missing)"
   fi
 }

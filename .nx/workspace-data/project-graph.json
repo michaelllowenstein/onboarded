@@ -411,6 +411,84 @@
         ]
       }
     },
+    "@onboarded/agent": {
+      "name": "@onboarded/agent",
+      "type": "app",
+      "data": {
+        "root": "packages/agent",
+        "name": "@onboarded/agent",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "projectType": "application",
+        "sourceRoot": "packages/agent/src",
+        "tags": [
+          "scope:agent",
+          "type:app",
+          "lang:python"
+        ],
+        "implicitDependencies": [
+          "@onboarded/core"
+        ],
+        "targets": {
+          "cli": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/py -m onboarded_agent"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "serve": {
+            "executor": "nx:run-commands",
+            "continuous": true,
+            "options": {
+              "cwd": "",
+              "command": "scripts/py -m onboarded_agent serve"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "eval": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/py -m onboarded_agent eval --tenant generic --min-hit1 0.8"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "test": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/agent",
+              "command": "../../scripts/py -m pytest -q"
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "^default",
+              "{workspaceRoot}/scripts/py"
+            ],
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "",
+              "command": "scripts/py -m ruff check packages/agent"
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "{workspaceRoot}/pyproject.toml"
+            ],
+            "configurations": {},
+            "parallelism": true
+          }
+        }
+      }
+    },
     "@onboarded/core": {
       "name": "@onboarded/core",
       "type": "lib",
@@ -14224,6 +14302,13 @@
     "@onboarded/shared": [
       {
         "source": "@onboarded/shared",
+        "target": "@onboarded/core",
+        "type": "implicit"
+      }
+    ],
+    "@onboarded/agent": [
+      {
+        "source": "@onboarded/agent",
         "target": "@onboarded/core",
         "type": "implicit"
       }
@@ -33171,5 +33256,5 @@
   },
   "version": "6.0",
   "errors": [],
-  "computedAt": 1795684412591
+  "computedAt": 1796046185891
 }

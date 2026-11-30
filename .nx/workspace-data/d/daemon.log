@@ -9984,3 +9984,1077 @@ RunEnd duration: 127
 [NX v22.7.2 Daemon Server] - 2026-11-26T09:13:38.871Z - Time taken for 'postTasksExecution' 0.9769180000294ms
 [NX v22.7.2 Daemon Client] - 2026-11-26T09:13:38.871Z - [Messenger] Received message, length: 4
 [NX v22.7.2 Daemon Server] - 2026-11-26T09:13:38.889Z - Closed a connection. Number of open connections: 0
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:23.895Z - [Client] Starting new daemon server in background
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:23.900Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.160Z - New daemon starting from: /home/m/develop/product/onboarded/node_modules/nx/dist/src/daemon/server/server.js
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.161Z - New daemon __dirname: /home/m/develop/product/onboarded/node_modules/nx/dist/src/daemon/server
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.161Z - New daemon nxVersion: 22.7.2
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.162Z - New daemon getInstalledNxVersion(): 22.7.2
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.165Z - Time taken for 'workspace context init' 10.09518700000001ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.168Z - [Server] Starting outdated check interval (20ms)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.173Z - Started listening on: /tmp/5029308b9ac783e45938/d.sock
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.177Z - [WATCHER]: Subscribed to changes within: /home/m/develop/product/onboarded (native)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.178Z - [LATEST-NX]: Pulling latest Nx...
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:24.180Z - [Client] Server available
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:24.180Z - [Client] Daemon server started, pid=953462
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:24.180Z - [Messenger] Setting up socket listeners
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:24.181Z - [Messenger] listen() complete
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.192Z - [AI-AGENTS]: Starting agent configuration status computation
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.198Z - Established a connection. Number of open connections: 1
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.199Z - Established a connection. Number of open connections: 2
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.200Z - Closed a connection. Number of open connections: 1
+[isolated-plugin] spawned worker for "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/js" (pid: 953513, socket: /tmp/plugin953462-0-380.639827.sock)
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:24.289Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:24.290Z - [Messenger] Message sent
+[isolated-plugin] spawned worker for "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/package-json" (pid: 953516, socket: /tmp/plugin953462-1-388.131924.sock)
+[isolated-plugin] spawned worker for "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 953520, socket: /tmp/plugin953462-2-395.429461.sock)
+[isolated-plugin] spawned worker for "@nx/angular/plugin" (pid: 953526, socket: /tmp/plugin953462-3-402.130426.sock)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.312Z - Received raw message of length 7662
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.313Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.314Z - [REQUEST]: Client Request for Project Graph Received
+[plugin-worker] "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/package-json" (pid: 953516) listening on /tmp/plugin953462-1-388.131924.sock
+[isolated-plugin] connected to worker for "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/package-json" (pid: 953516)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.573Z - Time taken for 'start-plugin-worker:/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/package-json' 281.47889399999997ms
+[plugin-worker] "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/package-json" (pid: 953516) connected
+Time taken for 'plugin worker 953516 code loading' 216.28542600000003ms
+[plugin-worker] "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/js" (pid: 953513) listening on /tmp/plugin953462-0-380.639827.sock
+Time taken for 'plugin worker 953513 code loading' 232.16823699999998ms
+[isolated-plugin] connected to worker for "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/js" (pid: 953513)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.583Z - Time taken for 'start-plugin-worker:/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/js' 299.608939ms
+[plugin-worker] "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/js" (pid: 953513) connected
+[plugin-worker] "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 953520) listening on /tmp/plugin953462-2-395.429461.sock
+[isolated-plugin] connected to worker for "@nx/angular/plugin" (pid: 953526)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.603Z - Time taken for 'start-plugin-worker:@nx/angular/plugin' 298.3307ms
+Time taken for 'plugin worker 953520 code loading' 228.800706ms
+[plugin-worker] "@nx/angular/plugin" (pid: 953526) listening on /tmp/plugin953462-3-402.130426.sock
+[isolated-plugin] connected to worker for "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 953520)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.605Z - Time taken for 'start-plugin-worker:/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 306.819216ms
+[plugin-worker] "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 953520) connected
+[plugin-worker] "@nx/angular/plugin" (pid: 953526) connected
+Time taken for 'plugin worker 953526 code loading' 216.592449ms
+[plugin-worker] "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/package-json" (pid: 953516) loaded successfully
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.694Z - Time taken for 'Load Nx Plugin: /home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/package-json' 413.380809ms
+[plugin-worker] "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 953520) loaded successfully
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.721Z - Time taken for 'Load Nx Plugin: /home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 440.245956ms
+[plugin-worker] "/home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/js" (pid: 953513) loaded successfully
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.729Z - Time taken for 'loadDefaultNxPlugins' 449.687368ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:24.729Z - Time taken for 'Load Nx Plugin: /home/m/develop/product/onboarded/node_modules/nx/dist/src/plugins/js' 449.44953599999997ms
+[plugin-worker] "@nx/angular/plugin" (pid: 953526) loaded successfully
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.034Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.034Z - [REQUEST]: 
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.034Z - [REQUEST]: 
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.036Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.038Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.043Z - [Messenger] Received message, length: 47
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.049Z - Time taken for 'loadSpecifiedNxPlugins' 752.1838810000002ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.050Z - Time taken for 'Load Nx Plugin: @nx/angular/plugin' 752.0449980000001ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.050Z - Time taken for 'hash changed files from watcher' 0.6261680000000069ms
+[isolated-plugin] shutting down worker for "@nx/angular/plugin" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.056Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.057Z - [Messenger] Received message, length: 179
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.058Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.058Z - [Messenger] Received message, length: 153
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.067Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.068Z - [Messenger] Received message, length: 112
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 19.639884999999936ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.082Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.083Z - [Messenger] Received message, length: 47
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.131Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.131Z - [Messenger] Received message, length: 47
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.136Z - Time taken for 'build-project-configs' 67.43121600000018ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.137Z - Time taken for 'createNodes:merge' 21.62840499999993ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.137Z - Time taken for 'native-file-deps' 0.016194000000041342ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.137Z - Time taken for 'get-workspace-files' 2.3636430000001383ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.137Z - Time taken for 'get-all-workspace-files' 0.3411900000000969ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.137Z - Time taken for 'read cache' 1.7561580000001413ms
+Time taken for 'build typescript dependencies' 13.213316999999961ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.169Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.170Z - [Messenger] Received message, length: 47
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.183Z - [SYNC]: collect registered sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.194Z - Wrote project graph cache to /home/m/develop/product/onboarded/.nx/workspace-data/project-graph.json
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.194Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.195Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.195Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.197Z - Time taken for 'total for creating and serializing project graph' 880.5132859999999ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.197Z - Time taken for 'total execution time for createProjectGraph()' 60.377983000000086ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.197Z - Time taken for 'createDependencies' 45.99807099999998ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.197Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 45.33455500000014ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.197Z - Time taken for 'createMetadata' 0.03371599999991304ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.197Z - Time taken for 'serialize graph' 4.805832000000009ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.197Z - Time taken for 'write cache' 9.963907000000063ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.200Z - Done responding to the client project-graph
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.201Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 880. Response time: 7.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.202Z - [Messenger] Received message, length: 712586
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.208Z - [Messenger] Sending message type: PRE_TASKS_EXECUTION
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.208Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.209Z - Received raw message of length 1229
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.209Z - Received json message of type PRE_TASKS_EXECUTION
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.211Z - Serializing response for PRE_TASKS_EXECUTION message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.211Z - Responding to PRE_TASKS_EXECUTION message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.211Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.212Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.212Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 2. Response time: 1.
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.212Z - Time taken for 'preTasksExecution' 2.0412689999998292ms
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.212Z - [Messenger] Received message, length: 2
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.257Z - [Messenger] Sending message type: HASH_TASKS
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.257Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.258Z - Received raw message of length 38846
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.258Z - Received json message of type HASH_TASKS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.259Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 4.892581ms - processed 4 tasks (setup: 3.86768ms, parallel_planning: 981.266µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "6461724828740095107" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "8614531354258240040" (".shellcheckrc") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "204822987476125847" ("pyproject.toml") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "8570738307516982097" ("scripts/py") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "1225136643880051562" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "6088421679909269816"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "6461724828740095107" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "6461724828740095107" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12878525481575426106" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12878525481575426106" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "12697348542354315501"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "12697348542354315501"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "6461724828740095107" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12878525481575426106" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12878525481575426106" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "12697348542354315501"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "12697348542354315501"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 3.862458ms - processed 4 plans (setup: 415.1µs, hashing: 3.443067ms, assembly: 83.699µs)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.278Z - Serializing response for HASH_TASKS message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.279Z - Responding to HASH_TASKS message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.279Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.279Z - Done responding to the client handleHashTasks
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:25.279Z - Handled json message HASH_TASKS. Handling time: 20. Response time: 1.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:25.279Z - [Messenger] Received message, length: 3829
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:26.328Z - [NX-CONSOLE]: Failed to use latest Nx for console status. Error: An error occurred while checking the provenance of nx@latest. This could indicate a security risk. Please double check https://www.npmjs.com/package/nx to see if the package is published correctly or file an issue at https://github.com/nrwl/nx/issues. To disable this check at your own risk, you can set the NX_SKIP_PROVENANCE_CHECK environment variable to true. 
+ Error: No attestation URL found
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:26.329Z - [AI-AGENTS]: Failed to compute agent configuration status from latest Nx. Error: An error occurred while checking the provenance of nx@latest. This could indicate a security risk. Please double check https://www.npmjs.com/package/nx to see if the package is published correctly or file an issue at https://github.com/nrwl/nx/issues. To disable this check at your own risk, you can set the NX_SKIP_PROVENANCE_CHECK environment variable to true. 
+ Error: No attestation URL found
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:26.329Z - [AI-AGENTS]: Agent configuration status computation completed: 0 fully configured, 0 outdated, 0 partially configured, 0 non-configured
+DEBUG nx::native::ide::install: Detected editor: Unknown
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:27.767Z - [Messenger] Sending message type: GET_ESTIMATED_TASK_TIMINGS
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:27.767Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.768Z - Received raw message of length 260
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.768Z - Received json message of type GET_ESTIMATED_TASK_TIMINGS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.770Z - Serializing response for GET_ESTIMATED_TASK_TIMINGS message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.770Z - Responding to GET_ESTIMATED_TASK_TIMINGS message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.770Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.770Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.770Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 2. Response time: 0.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:27.774Z - [Messenger] Received message, length: 104
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:27.865Z - [Messenger] Sending message type: RECORD_OUTPUTS_HASH_BATCH
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:27.865Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.865Z - Received raw message of length 123
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.865Z - Received json message of type RECORD_OUTPUTS_HASH_BATCH
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.869Z - Serializing response for RECORD_OUTPUTS_HASH_BATCH message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.869Z - Responding to RECORD_OUTPUTS_HASH_BATCH message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.869Z - [REQUEST]: Responding to the client. recordOutputsHashBatch
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.869Z - Done responding to the client recordOutputsHashBatch
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.869Z - Handled json message RECORD_OUTPUTS_HASH_BATCH. Handling time: 4. Response time: 0.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:27.870Z - [Messenger] Received message, length: 2
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:27.875Z - [Messenger] Sending message type: RECORD_TASK_RUNS
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:27.875Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.875Z - Received raw message of length 222
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.875Z - Received json message of type RECORD_TASK_RUNS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.886Z - Serializing response for RECORD_TASK_RUNS message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.886Z - Responding to RECORD_TASK_RUNS message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.887Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.887Z - Done responding to the client handleRecordTaskRuns
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.887Z - Handled json message RECORD_TASK_RUNS. Handling time: 11. Response time: 1.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:27.887Z - [Messenger] Received message, length: 4
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.905Z - [WATCHER]: 0 file(s) created or restored, 3 file(s) modified, 0 file(s) deleted
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.905Z - [WATCHER]: File changes detected:
+Created:
+(none)
+Updated:
+  - packages/shared/src/lib/tenants/generic.ts
+  - packages/shared/src/lib/tenants/msi.ts
+  - packages/shared/src/lib/tenants/flotilla.ts
+Deleted:
+(none)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.905Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:27.906Z - [WATCHER]: Processing file changes in outputs
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.009Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.009Z - [REQUEST]: packages/shared/src/lib/tenants/generic.ts,packages/shared/src/lib/tenants/msi.ts,packages/shared/src/lib/tenants/flotilla.ts
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.009Z - [REQUEST]: 
+[plugin-client] restarting worker for "@nx/angular/plugin"
+[isolated-plugin] spawned worker for "@nx/angular/plugin" (pid: 953674, socket: /tmp/plugin953462-4-4112.638103.sock)
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 953676, socket: /tmp/plugin953462-5-4122.150595.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 953682, socket: /tmp/plugin953462-6-4130.949227.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:28.052Z - [Messenger] Sending message type: PROCESS_IN_BACKGROUND
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:28.059Z - [Messenger] Message sent
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 953693, socket: /tmp/plugin953462-7-4139.989494.sock)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.066Z - Time taken for 'hash changed files from watcher' 1.8453859999999622ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.074Z - Received raw message of length 689843
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.084Z - Received json message of type PROCESS_IN_BACKGROUND
+Was not able to require.resolve module nx/src/utils/app-root from the following paths: /home/m/develop/product/onboarded/node_modules/nx/node_modules,/home/m/develop/product/onboarded/node_modules. This may be expected.
+Was not able to require.resolve module nx/src/utils/app-root from the following paths: /home/m/develop/product/onboarded/node_modules/nx/node_modules,/home/m/develop/product/onboarded/node_modules. This may be expected.
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.310Z - Serializing response for PROCESS_IN_BACKGROUND message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.310Z - Responding to PROCESS_IN_BACKGROUND message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.310Z - [REQUEST]: Responding to the client. PROCESS_IN_BACKGROUND
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.310Z - Done responding to the client PROCESS_IN_BACKGROUND
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.310Z - Handled json message PROCESS_IN_BACKGROUND. Handling time: 226. Response time: 0.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:28.310Z - [Messenger] Received message, length: 2
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.312Z - Uploading file artifacts
+
+ NX   Nx Cloud: Storing 11139679581729062810 with storeV2
+
+[plugin-worker] "nx/core/package-json" (pid: 953682) listening on /tmp/plugin953462-6-4130.949227.sock
+Time taken for 'plugin worker 953682 code loading' 139.349147ms
+[plugin-worker] "nx/core/package-json" (pid: 953682) connected
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 953676) listening on /tmp/plugin953462-5-4122.150595.sock
+Time taken for 'plugin worker 953676 code loading' 150.51365199999998ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 953676) connected
+[plugin-worker] "@nx/angular/plugin" (pid: 953674) listening on /tmp/plugin953462-4-4112.638103.sock
+Time taken for 'plugin worker 953674 code loading' 147.31926900000002ms
+[plugin-worker] "@nx/angular/plugin" (pid: 953674) connected
+[plugin-worker] "nx/core/project-json" (pid: 953693) listening on /tmp/plugin953462-7-4139.989494.sock
+Time taken for 'plugin worker 953693 code loading' 157.87346499999998ms
+[plugin-worker] "nx/core/project-json" (pid: 953693) connected
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 953693)
+[isolated-plugin] connected to worker for "@nx/angular/plugin" (pid: 953674)
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 953676)
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 953682)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.321Z - Time taken for 'start-plugin-worker:@nx/angular/plugin' 304.84471399999984ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.321Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 296.0603680000004ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.321Z - Time taken for 'start-plugin-worker:nx/core/package-json' 287.3138149999995ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.321Z - Time taken for 'start-plugin-worker:nx/core/project-json' 277.0959979999998ms
+[plugin-worker] "nx/core/project-json" (pid: 953693) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[plugin-worker] "nx/core/package-json" (pid: 953682) loaded successfully
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 953676) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 16.97516999999999ms
+[plugin-worker] "@nx/angular/plugin" (pid: 953674) loaded successfully
+[isolated-plugin] shutting down worker for "@nx/angular/plugin" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.498Z - Time taken for 'build-project-configs' 474.2836619999998ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.498Z - Time taken for 'createNodes:merge' 3.7898519999998825ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.498Z - Time taken for 'get-all-workspace-files' 0.2403150000000096ms
+Time taken for 'build typescript dependencies' 0.19596899999999096ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.526Z - [SYNC]: collect registered sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.526Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.527Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.527Z - Time taken for 'total execution time for createProjectGraph()' 30.712131000000227ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.527Z - Time taken for 'createDependencies' 24.82942599999933ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.527Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 24.595078000000285ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.527Z - Time taken for 'createMetadata' 0.03199099999983446ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.527Z - Time taken for 'serialize graph' 4.980504999999539ms
+
+ NX   Nx Cloud: Stored 11139679581729062810 /home/m/develop/product/onboarded/.nx/cache/terminalOutputs/11139679581729062810
+
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.613Z - Done uploading file artifacts
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:28.614Z - Sending EndRun request
+[Nx Cloud Debug] Attempting to acquire filesystem lock with path:  /home/m/develop/product/onboarded/.nx/cache/client-instance-id.lock
+[Nx Cloud Debug] Failed to create folder lock at path: /home/m/develop/product/onboarded/.nx/cache/client-instance-id.lock
+[Nx Cloud] Unable to detect a VCS context from the environment.
+
+ NX   RunEnd. Completed tasks
+
+
+[
+  "@onboarded/core:generate-ts"
+]
+
+RunEnd duration: 112
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:29.117Z - Done sending EndRun request
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:40.608Z - [Messenger] Sending message type: GET_CONFIGURE_AI_AGENTS_STATUS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.608Z - Established a connection. Number of open connections: 2
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:40.609Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.610Z - Received raw message of length 41
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.610Z - Received json message of type GET_CONFIGURE_AI_AGENTS_STATUS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.610Z - [AI-AGENTS]: Returning cached agent configuration status
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.610Z - Serializing response for GET_CONFIGURE_AI_AGENTS_STATUS message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.610Z - Responding to GET_CONFIGURE_AI_AGENTS_STATUS message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.610Z - [REQUEST]: Responding to the client. handleGetConfigureAiAgentsStatus
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.610Z - Done responding to the client handleGetConfigureAiAgentsStatus
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.610Z - Handled json message GET_CONFIGURE_AI_AGENTS_STATUS. Handling time: 0. Response time: 0.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:40.610Z - [Messenger] Received message, length: 104
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.610Z - Closed a connection. Number of open connections: 1
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:40.611Z - [Messenger] Sending message type: POST_TASKS_EXECUTION
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:40.611Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.611Z - Received raw message of length 3692
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.611Z - Received json message of type POST_TASKS_EXECUTION
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.611Z - Serializing response for POST_TASKS_EXECUTION message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.611Z - Responding to POST_TASKS_EXECUTION message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.611Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.612Z - Done responding to the client handleRunPostTasksExecution
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.612Z - Handled json message POST_TASKS_EXECUTION. Handling time: 0. Response time: 1.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:40.612Z - [Messenger] Received message, length: 4
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.612Z - Time taken for 'postTasksExecution' 0.21595299999898998ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:40.633Z - Closed a connection. Number of open connections: 0
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.817Z - Established a connection. Number of open connections: 1
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.818Z - Closed a connection. Number of open connections: 0
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.820Z - Established a connection. Number of open connections: 1
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.821Z - Closed a connection. Number of open connections: 0
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.822Z - Established a connection. Number of open connections: 1
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:49.822Z - [Messenger] Setting up socket listeners
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:49.824Z - [Messenger] listen() complete
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:49.871Z - [Messenger] Sending message type: GET_NX_CONSOLE_STATUS
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:49.872Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.873Z - Received raw message of length 7246
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.873Z - Received json message of type GET_NX_CONSOLE_STATUS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.873Z - Refreshing env var PATH from client connection.
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.873Z - Refreshing env var ATUIN_HISTORY_ID from client connection.
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.873Z - Graph recompute necessary due to env variable refresh
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.874Z - Serializing response for GET_NX_CONSOLE_STATUS message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.874Z - Responding to GET_NX_CONSOLE_STATUS message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.874Z - [REQUEST]: Responding to the client. handleGetNxConsoleStatus
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.874Z - Done responding to the client handleGetNxConsoleStatus
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.874Z - Handled json message GET_NX_CONSOLE_STATUS. Handling time: 0. Response time: 0.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:49.878Z - [Messenger] Received message, length: 22
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:49.917Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:49.917Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.917Z - Received raw message of length 32
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.917Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.917Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.918Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.918Z - [REQUEST]: 
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.918Z - [REQUEST]: 
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.925Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.925Z - Streaming message to client: progress update for topic graph-construction
+[plugin-client] restarting worker for "@nx/angular/plugin"
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:49.925Z - [Messenger] Received message, length: 47
+[isolated-plugin] spawned worker for "@nx/angular/plugin" (pid: 954160, socket: /tmp/plugin953462-8-26022.904237.sock)
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 954161, socket: /tmp/plugin953462-9-26027.386021.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 954170, socket: /tmp/plugin953462-10-26034.327946.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 954178, socket: /tmp/plugin953462-11-26040.699117.sock)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:49.949Z - Time taken for 'hash changed files from watcher' 0.4057890000003681ms
+[plugin-worker] "@nx/angular/plugin" (pid: 954160) listening on /tmp/plugin953462-8-26022.904237.sock
+Time taken for 'plugin worker 954160 code loading' 105.894035ms
+[isolated-plugin] connected to worker for "@nx/angular/plugin" (pid: 954160)
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 954170)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.075Z - Time taken for 'start-plugin-worker:@nx/angular/plugin' 149.15315900000132ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.075Z - Time taken for 'start-plugin-worker:nx/core/package-json' 138.47183700000096ms
+[plugin-worker] "nx/core/package-json" (pid: 954170) listening on /tmp/plugin953462-10-26034.327946.sock
+[plugin-worker] "nx/core/package-json" (pid: 954170) connected
+[plugin-worker] "@nx/angular/plugin" (pid: 954160) connected
+Time taken for 'plugin worker 954170 code loading' 100.322623ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 954161) listening on /tmp/plugin953462-9-26027.386021.sock
+Time taken for 'plugin worker 954161 code loading' 107.486512ms
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 954161)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.084Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 154.51623499999914ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 954161) connected
+[plugin-worker] "nx/core/project-json" (pid: 954178) listening on /tmp/plugin953462-11-26040.699117.sock
+Time taken for 'plugin worker 954178 code loading' 125.94978799999998ms
+[plugin-worker] "nx/core/package-json" (pid: 954170) loaded successfully
+[plugin-worker] "nx/core/project-json" (pid: 954178) connected
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 954161) loaded successfully
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 954178)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.133Z - Time taken for 'start-plugin-worker:nx/core/project-json' 189.67258399999992ms
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.142Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:50.142Z - [Messenger] Received message, length: 177
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 12.568111000000016ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.156Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:50.157Z - [Messenger] Received message, length: 140
+[plugin-worker] "nx/core/project-json" (pid: 954178) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.188Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:50.188Z - [Messenger] Received message, length: 99
+[plugin-worker] "@nx/angular/plugin" (pid: 954160) loaded successfully
+[isolated-plugin] shutting down worker for "@nx/angular/plugin" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.212Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:50.213Z - [Messenger] Received message, length: 47
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.220Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:50.220Z - [Messenger] Received message, length: 47
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.223Z - Time taken for 'build-project-configs' 289.8895730000004ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.223Z - Time taken for 'createNodes:merge' 2.0620190000008733ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.223Z - Time taken for 'get-all-workspace-files' 0.21623499999986961ms
+Time taken for 'build typescript dependencies' 0.25605600000000095ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.243Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:50.243Z - [Messenger] Received message, length: 47
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.258Z - Wrote project graph cache to /home/m/develop/product/onboarded/.nx/workspace-data/project-graph.json
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.259Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.259Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.259Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.260Z - Time taken for 'total for creating and serializing project graph' 341.3082030000005ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.260Z - Time taken for 'total execution time for createProjectGraph()' 31.171438000001217ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.260Z - Time taken for 'createDependencies' 26.760066000002553ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.260Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 26.288870000000315ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.260Z - Time taken for 'createMetadata' 0.021265999999741325ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.260Z - Time taken for 'serialize graph' 3.732216000000335ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.260Z - Time taken for 'write cache' 7.757007000000158ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.262Z - Done responding to the client project-graph
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.263Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 342. Response time: 4.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:27:50.263Z - [Messenger] Received message, length: 712586
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:27:50.271Z - Closed a connection. Number of open connections: 0
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.000Z - [WATCHER]: packages/core/tenants/twenty/domain/domain.json was modified
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.000Z - [WATCHER]: File changes detected:
+Created:
+(none)
+Updated:
+  - packages/core/tenants/twenty/domain/domain.json
+Deleted:
+(none)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.001Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.001Z - [WATCHER]: Processing file changes in outputs
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.103Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.103Z - [REQUEST]: packages/core/tenants/twenty/domain/domain.json
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.103Z - [REQUEST]: 
+[plugin-client] restarting worker for "@nx/angular/plugin"
+[isolated-plugin] spawned worker for "@nx/angular/plugin" (pid: 956460, socket: /tmp/plugin953462-12-158207.871614.sock)
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 956461, socket: /tmp/plugin953462-13-158214.147055.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 956472, socket: /tmp/plugin953462-14-158222.775441.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 956473, socket: /tmp/plugin953462-15-158229.3782.sock)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.139Z - Time taken for 'hash changed files from watcher' 0.5726300000096671ms
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 956461)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.319Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 201.93430900000385ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 956461) listening on /tmp/plugin953462-13-158214.147055.sock
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 956461) connected
+Time taken for 'plugin worker 956461 code loading' 158.222138ms
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 956472)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.328Z - Time taken for 'start-plugin-worker:nx/core/package-json' 202.84184000000823ms
+[plugin-worker] "nx/core/package-json" (pid: 956472) listening on /tmp/plugin953462-14-158222.775441.sock
+[plugin-worker] "@nx/angular/plugin" (pid: 956460) listening on /tmp/plugin953462-12-158207.871614.sock
+Time taken for 'plugin worker 956460 code loading' 162.891232ms
+[plugin-worker] "nx/core/package-json" (pid: 956472) connected
+Time taken for 'plugin worker 956472 code loading' 146.581969ms
+[plugin-worker] "nx/core/project-json" (pid: 956473) listening on /tmp/plugin953462-15-158229.3782.sock
+Time taken for 'plugin worker 956473 code loading' 153.781364ms
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 956473)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.338Z - Time taken for 'start-plugin-worker:nx/core/project-json' 206.03281500001322ms
+[isolated-plugin] connected to worker for "@nx/angular/plugin" (pid: 956460)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.339Z - Time taken for 'start-plugin-worker:@nx/angular/plugin' 228.58713300002273ms
+[plugin-worker] "nx/core/project-json" (pid: 956473) connected
+[plugin-worker] "@nx/angular/plugin" (pid: 956460) connected
+[plugin-worker] "nx/core/package-json" (pid: 956472) loaded successfully
+[plugin-worker] "nx/core/project-json" (pid: 956473) loaded successfully
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 956461) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 21.058979000000022ms
+[plugin-worker] "@nx/angular/plugin" (pid: 956460) loaded successfully
+[isolated-plugin] shutting down worker for "@nx/angular/plugin" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.545Z - Time taken for 'build-project-configs' 418.7797520000022ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.545Z - Time taken for 'createNodes:merge' 4.075550000008661ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.545Z - Time taken for 'get-all-workspace-files' 0.6653360000054818ms
+Time taken for 'build typescript dependencies' 11.101155000000006ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.595Z - [SYNC]: collect registered sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.596Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.596Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.597Z - Time taken for 'total execution time for createProjectGraph()' 55.42502699999022ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.597Z - Time taken for 'createDependencies' 45.98838799999794ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.597Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 45.765128999977605ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.597Z - Time taken for 'createMetadata' 0.12870400000247173ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:30:02.597Z - Time taken for 'serialize graph' 6.795390000013867ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:05.536Z - [WATCHER]: 4 file(s) created or restored, 1 file(s) modified, 0 file(s) deleted
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:05.537Z - [WATCHER]: File changes detected:
+Created:
+  - packages/core/generated/twenty/nav_maps.ps1
+  - packages/core/generated/twenty/nav_maps.zsh
+  - packages/core/generated/twenty/scan_rules.zsh
+  - packages/core/generated/twenty/scan_rules.ps1
+Updated:
+  - packages/shared/src/lib/tenants/twenty.ts
+Deleted:
+(none)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:05.537Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:05.538Z - [WATCHER]: Processing file changes in outputs
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:05.641Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:05.641Z - [REQUEST]: packages/core/generated/twenty/nav_maps.ps1,packages/core/generated/twenty/nav_maps.zsh,packages/core/generated/twenty/scan_rules.zsh,packages/core/generated/twenty/scan_rules.ps1,packages/shared/src/lib/tenants/twenty.ts
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:05.641Z - [REQUEST]: 
+[plugin-client] restarting worker for "@nx/angular/plugin"
+[isolated-plugin] spawned worker for "@nx/angular/plugin" (pid: 967452, socket: /tmp/plugin953462-16-821741.961566.sock)
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 967453, socket: /tmp/plugin953462-17-821749.029606.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 967460, socket: /tmp/plugin953462-18-821757.121946.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 967465, socket: /tmp/plugin953462-19-821765.679721.sock)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:05.678Z - Time taken for 'hash changed files from watcher' 1.9265919999452308ms
+[plugin-worker] "@nx/angular/plugin" (pid: 967452) listening on /tmp/plugin953462-16-821741.961566.sock
+Time taken for 'plugin worker 967452 code loading' 138.245036ms
+[isolated-plugin] connected to worker for "@nx/angular/plugin" (pid: 967452)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:05.856Z - Time taken for 'start-plugin-worker:@nx/angular/plugin' 211.01511599996593ms
+[plugin-worker] "@nx/angular/plugin" (pid: 967452) connected
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 967453) listening on /tmp/plugin953462-17-821749.029606.sock
+Time taken for 'plugin worker 967453 code loading' 151.563981ms
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 967453)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:05.865Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 213.4942260000389ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 967453) connected
+[plugin-worker] "nx/core/package-json" (pid: 967460) listening on /tmp/plugin953462-18-821757.121946.sock
+Time taken for 'plugin worker 967460 code loading' 152.09195ms
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 967460)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:05.878Z - Time taken for 'start-plugin-worker:nx/core/package-json' 218.30491100007202ms
+[plugin-worker] "nx/core/package-json" (pid: 967460) connected
+[plugin-worker] "nx/core/project-json" (pid: 967465) listening on /tmp/plugin953462-19-821765.679721.sock
+Time taken for 'plugin worker 967465 code loading' 164.727138ms
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 967465)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:05.899Z - Time taken for 'start-plugin-worker:nx/core/project-json' 230.26427100005094ms
+[plugin-worker] "nx/core/project-json" (pid: 967465) connected
+[plugin-worker] "nx/core/package-json" (pid: 967460) loaded successfully
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 967453) loaded successfully
+[plugin-worker] "nx/core/project-json" (pid: 967465) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 14.700812000000042ms
+[plugin-worker] "@nx/angular/plugin" (pid: 967452) loaded successfully
+[isolated-plugin] shutting down worker for "@nx/angular/plugin" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:06.025Z - Time taken for 'build-project-configs' 369.1205589999445ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:06.025Z - Time taken for 'createNodes:merge' 2.645187000045553ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:06.025Z - Time taken for 'get-all-workspace-files' 0.27707499999087304ms
+Time taken for 'build typescript dependencies' 11.981355000000008ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:06.061Z - [SYNC]: collect registered sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:06.061Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:06.061Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:06.062Z - Time taken for 'total execution time for createProjectGraph()' 41.41495300002862ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:06.062Z - Time taken for 'createDependencies' 35.01005799998529ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:06.062Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 34.79481200000737ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:06.062Z - Time taken for 'createMetadata' 0.13058599992655218ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:06.062Z - Time taken for 'serialize graph' 4.406991999945603ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:30.713Z - [WATCHER]: Processing file changes in outputs
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:30.714Z - [WATCHER]: 0 file(s) created or restored, 24 file(s) modified, 0 file(s) deleted
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:30.714Z - [WATCHER]: File changes detected:
+Created:
+(none)
+Updated:
+  - packages/core/generated/msi/nav_maps.zsh
+  - packages/core/generated/msi/nav_maps.ps1
+  - packages/core/generated/flotilla/scan_rules.zsh
+  - packages/core/generated/generic/nav_maps.zsh
+  - packages/core/generated/msi/scan_rules.zsh
+  - packages/core/generated/flotilla/nav_maps.ps1
+  - packages/core/generated/flotilla/scan_rules.ps1
+  - packages/shared/src/lib/tenants/flotilla.ts
+  - packages/core/generated/flotilla/nav_maps_db.ps1
+  - packages/core/generated/twenty/nav_maps.ps1
+  ... and 14 more
+Deleted:
+(none)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:30.714Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:30.917Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:30.917Z - [REQUEST]: packages/core/generated/msi/nav_maps.zsh,packages/core/generated/msi/nav_maps.ps1,packages/core/generated/flotilla/scan_rules.zsh,packages/core/generated/generic/nav_maps.zsh,packages/core/generated/msi/scan_rules.zsh,packages/core/generated/flotilla/nav_maps.ps1,packages/core/generated/flotilla/scan_rules.ps1,packages/shared/src/lib/tenants/flotilla.ts,packages/core/generated/flotilla/nav_maps_db.ps1,packages/core/generated/twenty/nav_maps.ps1,packages/core/generated/msi/nav_maps_db.ps1,packages/core/generated/twenty/nav_maps.zsh,packages/core/generated/twenty/scan_rules.ps1,packages/core/generated/generic/scan_rules.ps1,packages/core/generated/flotilla/nav_maps_db.zsh,packages/core/generated/generic/nav_maps.ps1,packages/shared/src/lib/tenants/twenty.ts,packages/shared/src/lib/tenants/generic.ts,packages/core/generated/flotilla/nav_maps.zsh,packages/core/generated/generic/scan_rules.zsh,packages/core/generated/twenty/scan_rules.zsh,packages/shared/src/lib/tenants/msi.ts,packages/core/generated/msi/scan_rules.ps1,packages/core/generated/msi/nav_maps_db.zsh
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:30.917Z - [REQUEST]: 
+[plugin-client] restarting worker for "@nx/angular/plugin"
+[isolated-plugin] spawned worker for "@nx/angular/plugin" (pid: 968027, socket: /tmp/plugin953462-20-847018.485622.sock)
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 968028, socket: /tmp/plugin953462-21-847026.743841.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 968039, socket: /tmp/plugin953462-22-847036.691948.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 968044, socket: /tmp/plugin953462-23-847044.08105.sock)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:30.955Z - Time taken for 'hash changed files from watcher' 2.192960000014864ms
+[plugin-worker] "@nx/angular/plugin" (pid: 968027) listening on /tmp/plugin953462-20-847018.485622.sock
+Time taken for 'plugin worker 968027 code loading' 148.926133ms
+[isolated-plugin] connected to worker for "@nx/angular/plugin" (pid: 968027)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.131Z - Time taken for 'start-plugin-worker:@nx/angular/plugin' 209.88520300004166ms
+[plugin-worker] "nx/core/package-json" (pid: 968039) listening on /tmp/plugin953462-22-847036.691948.sock
+[plugin-worker] "@nx/angular/plugin" (pid: 968027) connected
+Time taken for 'plugin worker 968039 code loading' 144.099277ms
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 968039)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.141Z - Time taken for 'start-plugin-worker:nx/core/package-json' 201.82794099999592ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 968028) listening on /tmp/plugin953462-21-847026.743841.sock
+[plugin-worker] "nx/core/package-json" (pid: 968039) connected
+Time taken for 'plugin worker 968028 code loading' 147.176814ms
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 968028)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.152Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 223.19043399998918ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 968028) connected
+[plugin-worker] "nx/core/project-json" (pid: 968044) listening on /tmp/plugin953462-23-847044.08105.sock
+Time taken for 'plugin worker 968044 code loading' 159.046979ms
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 968044)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.174Z - Time taken for 'start-plugin-worker:nx/core/project-json' 227.5942910000449ms
+[plugin-worker] "nx/core/project-json" (pid: 968044) connected
+[plugin-worker] "nx/core/package-json" (pid: 968039) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[plugin-worker] "nx/core/project-json" (pid: 968044) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 968028) loaded successfully
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 13.330587999999977ms
+[plugin-worker] "@nx/angular/plugin" (pid: 968027) loaded successfully
+[isolated-plugin] shutting down worker for "@nx/angular/plugin" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.317Z - Time taken for 'build-project-configs' 387.51465699996334ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.317Z - Time taken for 'createNodes:merge' 3.8710059999721125ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.317Z - Time taken for 'get-all-workspace-files' 0.3015040000900626ms
+Time taken for 'build typescript dependencies' 7.606560000000002ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.348Z - [SYNC]: collect registered sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.348Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.348Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.348Z - Time taken for 'total execution time for createProjectGraph()' 34.16818299994338ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.348Z - Time taken for 'createDependencies' 29.299817999941297ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.348Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 29.13369100005366ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.348Z - Time taken for 'createMetadata' 0.017968000029213727ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:41:31.348Z - Time taken for 'serialize graph' 4.0316259999526665ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:12.712Z - [WATCHER]: 0 file(s) created or restored, 24 file(s) modified, 0 file(s) deleted
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:12.713Z - [WATCHER]: File changes detected:
+Created:
+(none)
+Updated:
+  - packages/core/generated/msi/nav_maps_db.zsh
+  - packages/core/generated/flotilla/scan_rules.zsh
+  - packages/core/generated/generic/nav_maps.zsh
+  - packages/core/generated/msi/nav_maps_db.ps1
+  - packages/core/generated/twenty/scan_rules.zsh
+  - packages/shared/src/lib/tenants/msi.ts
+  - packages/core/generated/generic/nav_maps.ps1
+  - packages/core/generated/flotilla/scan_rules.ps1
+  - packages/core/generated/twenty/scan_rules.ps1
+  - packages/core/generated/msi/nav_maps.zsh
+  ... and 14 more
+Deleted:
+(none)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:12.713Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:12.713Z - [WATCHER]: Processing file changes in outputs
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.114Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.114Z - [REQUEST]: packages/core/generated/msi/nav_maps_db.zsh,packages/core/generated/flotilla/scan_rules.zsh,packages/core/generated/generic/nav_maps.zsh,packages/core/generated/msi/nav_maps_db.ps1,packages/core/generated/twenty/scan_rules.zsh,packages/shared/src/lib/tenants/msi.ts,packages/core/generated/generic/nav_maps.ps1,packages/core/generated/flotilla/scan_rules.ps1,packages/core/generated/twenty/scan_rules.ps1,packages/core/generated/msi/nav_maps.zsh,packages/core/generated/msi/nav_maps.ps1,packages/core/generated/flotilla/nav_maps_db.ps1,packages/core/generated/twenty/nav_maps.ps1,packages/core/generated/flotilla/nav_maps.zsh,packages/shared/src/lib/tenants/twenty.ts,packages/core/generated/msi/scan_rules.zsh,packages/core/generated/flotilla/nav_maps.ps1,packages/shared/src/lib/tenants/flotilla.ts,packages/core/generated/generic/scan_rules.ps1,packages/core/generated/generic/scan_rules.zsh,packages/core/generated/twenty/nav_maps.zsh,packages/core/generated/flotilla/nav_maps_db.zsh,packages/shared/src/lib/tenants/generic.ts,packages/core/generated/msi/scan_rules.ps1
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.114Z - [REQUEST]: 
+[plugin-client] restarting worker for "@nx/angular/plugin"
+[isolated-plugin] spawned worker for "@nx/angular/plugin" (pid: 969072, socket: /tmp/plugin953462-24-889221.03924.sock)
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 969073, socket: /tmp/plugin953462-25-889226.101283.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 969084, socket: /tmp/plugin953462-26-889232.585126.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 969090, socket: /tmp/plugin953462-27-889239.389152.sock)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.149Z - Time taken for 'hash changed files from watcher' 1.5388289999682456ms
+[plugin-worker] "@nx/angular/plugin" (pid: 969072) listening on /tmp/plugin953462-24-889221.03924.sock
+Time taken for 'plugin worker 969072 code loading' 109.634769ms
+[isolated-plugin] connected to worker for "@nx/angular/plugin" (pid: 969072)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.273Z - Time taken for 'start-plugin-worker:@nx/angular/plugin' 149.73650799994357ms
+[plugin-worker] "@nx/angular/plugin" (pid: 969072) connected
+[plugin-worker] "nx/core/package-json" (pid: 969084) listening on /tmp/plugin953462-26-889232.585126.sock
+Time taken for 'plugin worker 969084 code loading' 100.66648900000001ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 969073) listening on /tmp/plugin953462-25-889226.101283.sock
+Time taken for 'plugin worker 969073 code loading' 108.34328199999999ms
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 969073)
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 969084)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.284Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 155.14727800001856ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.284Z - Time taken for 'start-plugin-worker:nx/core/package-json' 149.1942969999509ms
+[plugin-worker] "nx/core/package-json" (pid: 969084) connected
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 969073) connected
+[plugin-worker] "nx/core/project-json" (pid: 969090) listening on /tmp/plugin953462-27-889239.389152.sock
+Time taken for 'plugin worker 969090 code loading' 98.67380999999999ms
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 969090)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.295Z - Time taken for 'start-plugin-worker:nx/core/project-json' 153.17478300002404ms
+[plugin-worker] "nx/core/project-json" (pid: 969090) connected
+[plugin-worker] "nx/core/package-json" (pid: 969084) loaded successfully
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 969073) loaded successfully
+[plugin-worker] "nx/core/project-json" (pid: 969090) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 17.398408999999987ms
+[plugin-worker] "@nx/angular/plugin" (pid: 969072) loaded successfully
+[isolated-plugin] shutting down worker for "@nx/angular/plugin" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.405Z - Time taken for 'build-project-configs' 274.024977000081ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.405Z - Time taken for 'createNodes:merge' 2.3040599999949336ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.405Z - Time taken for 'get-all-workspace-files' 0.22242700005881488ms
+Time taken for 'build typescript dependencies' 6.317898000000014ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.431Z - [SYNC]: collect registered sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.432Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.432Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.432Z - Time taken for 'total execution time for createProjectGraph()' 29.360162000055425ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.432Z - Time taken for 'createDependencies' 24.779958000057377ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.432Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 24.64288299996406ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.432Z - Time taken for 'createMetadata' 0.014387000002898276ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:42:13.432Z - Time taken for 'serialize graph' 3.8240950000472367ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.447Z - Established a connection. Number of open connections: 1
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.448Z - Closed a connection. Number of open connections: 0
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.449Z - Established a connection. Number of open connections: 1
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.450Z - Closed a connection. Number of open connections: 0
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.450Z - Established a connection. Number of open connections: 1
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.450Z - [Messenger] Setting up socket listeners
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.451Z - [Messenger] listen() complete
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.511Z - [Messenger] Sending message type: GET_NX_CONSOLE_STATUS
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.512Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.513Z - Received raw message of length 7698
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.513Z - Received json message of type GET_NX_CONSOLE_STATUS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.513Z - Refreshing env var OB_DEFAULT_TENANT from client connection.
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.513Z - Refreshing env var INFOPATH from client connection.
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.513Z - Refreshing env var ATUIN_HISTORY_ID from client connection.
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.513Z - Refreshing env var PATH from client connection.
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.513Z - Refreshing env var DBUS_SESSION_BUS_PID from client connection.
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.513Z - Graph recompute necessary due to env variable refresh
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.513Z - Serializing response for GET_NX_CONSOLE_STATUS message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.514Z - Responding to GET_NX_CONSOLE_STATUS message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.514Z - [REQUEST]: Responding to the client. handleGetNxConsoleStatus
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.514Z - Done responding to the client handleGetNxConsoleStatus
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.514Z - Handled json message GET_NX_CONSOLE_STATUS. Handling time: 0. Response time: 1.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.516Z - [Messenger] Received message, length: 22
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.552Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.553Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.553Z - Received raw message of length 32
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.553Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.554Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.554Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.555Z - [REQUEST]: 
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.555Z - [REQUEST]: 
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.558Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.558Z - Streaming message to client: progress update for topic graph-construction
+[plugin-client] restarting worker for "@nx/angular/plugin"
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.559Z - [Messenger] Received message, length: 47
+[isolated-plugin] spawned worker for "@nx/angular/plugin" (pid: 970281, socket: /tmp/plugin953462-28-941656.60137.sock)
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 970282, socket: /tmp/plugin953462-29-941661.728562.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 970289, socket: /tmp/plugin953462-30-941669.471476.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 970299, socket: /tmp/plugin953462-31-941677.55756.sock)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.590Z - Time taken for 'hash changed files from watcher' 0.42421500000637025ms
+[plugin-worker] "@nx/angular/plugin" (pid: 970281) listening on /tmp/plugin953462-28-941656.60137.sock
+Time taken for 'plugin worker 970281 code loading' 101.12685099999999ms
+[isolated-plugin] connected to worker for "@nx/angular/plugin" (pid: 970281)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.710Z - Time taken for 'start-plugin-worker:@nx/angular/plugin' 150.88680600002408ms
+[plugin-worker] "@nx/angular/plugin" (pid: 970281) connected
+[plugin-worker] "nx/core/package-json" (pid: 970289) listening on /tmp/plugin953462-30-941669.471476.sock
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 970282) listening on /tmp/plugin953462-29-941661.728562.sock
+Time taken for 'plugin worker 970289 code loading' 123.871823ms
+Time taken for 'plugin worker 970282 code loading' 131.978633ms
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 970282)
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 970289)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.751Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 186.2106640000129ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.751Z - Time taken for 'start-plugin-worker:nx/core/package-json' 179.23467799997889ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 970282) connected
+[plugin-worker] "nx/core/package-json" (pid: 970289) connected
+[plugin-worker] "nx/core/project-json" (pid: 970299) listening on /tmp/plugin953462-31-941677.55756.sock
+Time taken for 'plugin worker 970299 code loading' 127.24490600000001ms
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 970299)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.772Z - Time taken for 'start-plugin-worker:nx/core/project-json' 193.55517399997916ms
+[plugin-worker] "nx/core/project-json" (pid: 970299) connected
+[plugin-worker] "nx/core/package-json" (pid: 970289) loaded successfully
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 970282) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.818Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.819Z - [Messenger] Received message, length: 177
+[plugin-worker] "nx/core/project-json" (pid: 970299) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.837Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.838Z - [Messenger] Received message, length: 151
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 16.726148999999992ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.843Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.844Z - [Messenger] Received message, length: 99
+[plugin-worker] "@nx/angular/plugin" (pid: 970281) loaded successfully
+[isolated-plugin] shutting down worker for "@nx/angular/plugin" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.855Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.855Z - [Messenger] Received message, length: 47
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.863Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.863Z - [Messenger] Received message, length: 47
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.866Z - Time taken for 'build-project-configs' 299.0173829999985ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.866Z - Time taken for 'createNodes:merge' 2.6347469999454916ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.866Z - Time taken for 'get-all-workspace-files' 0.25129899999592453ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.881Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.882Z - [Messenger] Received message, length: 47
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.898Z - Wrote project graph cache to /home/m/develop/product/onboarded/.nx/workspace-data/project-graph.json
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.899Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.899Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.899Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.900Z - Time taken for 'total for creating and serializing project graph' 345.03206100000534ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.900Z - Time taken for 'total execution time for createProjectGraph()' 27.051722000003792ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.900Z - Time taken for 'createDependencies' 22.46246800001245ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.900Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 22.09371399995871ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.900Z - Time taken for 'createMetadata' 0.025382000021636486ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.900Z - Time taken for 'serialize graph' 4.866259999922477ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.900Z - Time taken for 'write cache' 7.380044999998063ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.903Z - Done responding to the client project-graph
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.903Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 346. Response time: 4.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.905Z - [Messenger] Received message, length: 712586
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.912Z - [Messenger] Sending message type: PRE_TASKS_EXECUTION
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.912Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.913Z - Received raw message of length 1230
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.913Z - Received json message of type PRE_TASKS_EXECUTION
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.913Z - Serializing response for PRE_TASKS_EXECUTION message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.913Z - Responding to PRE_TASKS_EXECUTION message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.914Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.914Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.914Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 1.
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.914Z - Time taken for 'preTasksExecution' 0.35367099998984486ms
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.914Z - [Messenger] Received message, length: 2
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.951Z - [Messenger] Sending message type: HASH_TASKS
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.951Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.952Z - Received raw message of length 38990
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.952Z - Received json message of type HASH_TASKS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.953Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 4.320873ms - processed 4 tasks (setup: 3.516212ms, parallel_planning: 796.967µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "8614531354258240040" (".shellcheckrc") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "6461724828740095107" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "204822987476125847" ("pyproject.toml") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "8570738307516982097" ("scripts/py") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "1225136643880051562" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "6088421679909269816"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12878525481575426106" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "12697348542354315501"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "6461724828740095107" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12878525481575426106" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "6461724828740095107" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12878525481575426106" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "12697348542354315501"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "12697348542354315501"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 3.627572ms - processed 4 plans (setup: 330.751µs, hashing: 3.293296ms, assembly: 86.934µs)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.969Z - Serializing response for HASH_TASKS message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.970Z - Responding to HASH_TASKS message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.970Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.970Z - Done responding to the client handleHashTasks
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:05.970Z - Handled json message HASH_TASKS. Handling time: 17. Response time: 1.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:05.970Z - [Messenger] Received message, length: 3835
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:06.174Z - [Messenger] Sending message type: GET_ESTIMATED_TASK_TIMINGS
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:06.174Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.174Z - Received raw message of length 260
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.174Z - Received json message of type GET_ESTIMATED_TASK_TIMINGS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.175Z - Serializing response for GET_ESTIMATED_TASK_TIMINGS message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.175Z - Responding to GET_ESTIMATED_TASK_TIMINGS message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.175Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.175Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.175Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 1. Response time: 0.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:06.175Z - [Messenger] Received message, length: 104
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:06.259Z - [Messenger] Sending message type: RECORD_OUTPUTS_HASH_BATCH
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:06.259Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.260Z - Received raw message of length 123
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.260Z - Received json message of type RECORD_OUTPUTS_HASH_BATCH
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.262Z - Serializing response for RECORD_OUTPUTS_HASH_BATCH message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.262Z - Responding to RECORD_OUTPUTS_HASH_BATCH message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.262Z - [REQUEST]: Responding to the client. recordOutputsHashBatch
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.263Z - Done responding to the client recordOutputsHashBatch
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.263Z - Handled json message RECORD_OUTPUTS_HASH_BATCH. Handling time: 2. Response time: 1.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:06.263Z - [Messenger] Received message, length: 2
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.299Z - [WATCHER]: Processing file changes in outputs
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.299Z - [WATCHER]: 0 file(s) created or restored, 4 file(s) modified, 0 file(s) deleted
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.299Z - [WATCHER]: File changes detected:
+Created:
+(none)
+Updated:
+  - packages/shared/src/lib/tenants/msi.ts
+  - packages/shared/src/lib/tenants/generic.ts
+  - packages/shared/src/lib/tenants/flotilla.ts
+  - packages/shared/src/lib/tenants/twenty.ts
+Deleted:
+(none)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.299Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.401Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.401Z - [REQUEST]: packages/shared/src/lib/tenants/msi.ts,packages/shared/src/lib/tenants/generic.ts,packages/shared/src/lib/tenants/flotilla.ts,packages/shared/src/lib/tenants/twenty.ts
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.401Z - [REQUEST]: 
+[plugin-client] restarting worker for "@nx/angular/plugin"
+[isolated-plugin] spawned worker for "@nx/angular/plugin" (pid: 970376, socket: /tmp/plugin953462-32-942508.242407.sock)
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 970377, socket: /tmp/plugin953462-33-942514.414112.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 970388, socket: /tmp/plugin953462-34-942526.542335.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 970389, socket: /tmp/plugin953462-35-942541.957094.sock)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.460Z - Time taken for 'hash changed files from watcher' 1.5092820000136271ms
+[isolated-plugin] connected to worker for "@nx/angular/plugin" (pid: 970376)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.627Z - Time taken for 'start-plugin-worker:@nx/angular/plugin' 216.48536599997897ms
+[plugin-worker] "@nx/angular/plugin" (pid: 970376) listening on /tmp/plugin953462-32-942508.242407.sock
+[plugin-worker] "@nx/angular/plugin" (pid: 970376) connected
+Time taken for 'plugin worker 970376 code loading' 156.994737ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 970377) listening on /tmp/plugin953462-33-942514.414112.sock
+Time taken for 'plugin worker 970377 code loading' 169.012627ms
+[plugin-worker] "nx/core/project-json" (pid: 970389) listening on /tmp/plugin953462-35-942541.957094.sock
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 970377)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.662Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 245.26281700003892ms
+Time taken for 'plugin worker 970389 code loading' 143.082293ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 970377) connected
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 970389)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.668Z - Time taken for 'start-plugin-worker:nx/core/project-json' 223.51935000007506ms
+[plugin-worker] "nx/core/project-json" (pid: 970389) connected
+[plugin-worker] "nx/core/package-json" (pid: 970388) listening on /tmp/plugin953462-34-942526.542335.sock
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 970388)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.709Z - Time taken for 'start-plugin-worker:nx/core/package-json' 280.414638999966ms
+[plugin-worker] "nx/core/package-json" (pid: 970388) connected
+Time taken for 'plugin worker 970388 code loading' 190.26313000000002ms
+[plugin-worker] "nx/core/project-json" (pid: 970389) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 970377) loaded successfully
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 12.712278000000026ms
+[plugin-worker] "nx/core/package-json" (pid: 970388) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[plugin-worker] "@nx/angular/plugin" (pid: 970376) loaded successfully
+[isolated-plugin] shutting down worker for "@nx/angular/plugin" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.849Z - Time taken for 'build-project-configs' 418.6191010000184ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.850Z - Time taken for 'createNodes:merge' 3.7625620000762865ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.850Z - Time taken for 'get-all-workspace-files' 0.9888819999760017ms
+Time taken for 'build typescript dependencies' 0.3011350000000448ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.896Z - [SYNC]: collect registered sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.896Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.896Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.896Z - Time taken for 'total execution time for createProjectGraph()' 59.59883000003174ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.896Z - Time taken for 'createDependencies' 49.030025999993086ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.896Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 48.8216989999637ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.896Z - Time taken for 'createMetadata' 0.02516799990553409ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:06.896Z - Time taken for 'serialize graph' 4.613419999950565ms
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:14.937Z - [Messenger] Sending message type: RECORD_TASK_RUNS
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:14.938Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.938Z - Received raw message of length 765
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.938Z - Received json message of type RECORD_TASK_RUNS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.947Z - Serializing response for RECORD_TASK_RUNS message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.947Z - Responding to RECORD_TASK_RUNS message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.947Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.947Z - Done responding to the client handleRecordTaskRuns
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.947Z - Handled json message RECORD_TASK_RUNS. Handling time: 9. Response time: 0.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:14.948Z - [Messenger] Received message, length: 4
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:14.949Z - [Messenger] Sending message type: GET_FLAKY_TASKS
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:14.949Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.949Z - Received raw message of length 83
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.950Z - Received json message of type GET_FLAKY_TASKS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.951Z - Serializing response for GET_FLAKY_TASKS message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.951Z - Responding to GET_FLAKY_TASKS message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.951Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.951Z - Done responding to the client handleGetFlakyTasks
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.951Z - Handled json message GET_FLAKY_TASKS. Handling time: 1. Response time: 0.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:14.951Z - [Messenger] Received message, length: 2
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:14.957Z - [Messenger] Sending message type: PROCESS_IN_BACKGROUND
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:14.973Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.977Z - Received raw message of length 713078
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:14.986Z - Received json message of type PROCESS_IN_BACKGROUND
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:15.001Z - Serializing response for PROCESS_IN_BACKGROUND message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:15.001Z - Responding to PROCESS_IN_BACKGROUND message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:15.001Z - [REQUEST]: Responding to the client. PROCESS_IN_BACKGROUND
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:15.001Z - Done responding to the client PROCESS_IN_BACKGROUND
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:15.001Z - Handled json message PROCESS_IN_BACKGROUND. Handling time: 15. Response time: 0.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:15.002Z - [Messenger] Received message, length: 2
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:15.003Z - Uploading file artifacts
+
+ NX   Nx Cloud: Storing 18016008757281755011 with storeV2
+
+
+ NX   Nx Cloud: Storing 11781502193298616412 with storeV2
+
+
+ NX   Nx Cloud: Storing 18281350096150070038 with storeV2
+
+
+ NX   Nx Cloud: Storing 10303943910226855011 with storeV2
+
+
+ NX   Nx Cloud: Stored 11781502193298616412 /home/m/develop/product/onboarded/.nx/cache/terminalOutputs/11781502193298616412
+
+
+ NX   Nx Cloud: Stored 18281350096150070038 /home/m/develop/product/onboarded/.nx/cache/terminalOutputs/18281350096150070038
+
+
+ NX   Nx Cloud: Stored 10303943910226855011 /home/m/develop/product/onboarded/.nx/cache/terminalOutputs/10303943910226855011
+
+
+ NX   Nx Cloud: Stored 18016008757281755011 /home/m/develop/product/onboarded/.nx/cache/terminalOutputs/18016008757281755011
+
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:15.344Z - Done uploading file artifacts
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:15.344Z - Sending EndRun request
+[Nx Cloud Debug] Attempting to acquire filesystem lock with path:  /home/m/develop/product/onboarded/.nx/cache/client-instance-id.lock
+[Nx Cloud Debug] Failed to create folder lock at path: /home/m/develop/product/onboarded/.nx/cache/client-instance-id.lock
+[Nx Cloud] Unable to detect a VCS context from the environment.
+
+ NX   RunEnd. Completed tasks
+
+
+[
+  "@onboarded/core:generate-ts",
+  "@onboarded/shared:generate",
+  "@onboarded/portal:typecheck",
+  "@onboarded/shared:typecheck"
+]
+
+RunEnd duration: 127
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:15.865Z - Done sending EndRun request
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:17.967Z - [Messenger] Sending message type: GET_CONFIGURE_AI_AGENTS_STATUS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.967Z - Established a connection. Number of open connections: 2
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:17.967Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.967Z - Closed a connection. Number of open connections: 1
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.967Z - Received raw message of length 41
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.967Z - Received json message of type GET_CONFIGURE_AI_AGENTS_STATUS
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.967Z - [AI-AGENTS]: Returning cached agent configuration status
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.967Z - Serializing response for GET_CONFIGURE_AI_AGENTS_STATUS message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.967Z - Responding to GET_CONFIGURE_AI_AGENTS_STATUS message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.967Z - [REQUEST]: Responding to the client. handleGetConfigureAiAgentsStatus
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.967Z - Done responding to the client handleGetConfigureAiAgentsStatus
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.967Z - Handled json message GET_CONFIGURE_AI_AGENTS_STATUS. Handling time: 0. Response time: 0.
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:17.967Z - [Messenger] Received message, length: 104
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:17.968Z - [Messenger] Sending message type: POST_TASKS_EXECUTION
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:17.968Z - [Messenger] Message sent
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.968Z - Received raw message of length 23871
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.969Z - Received json message of type POST_TASKS_EXECUTION
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.969Z - Serializing response for POST_TASKS_EXECUTION message in json mode
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.969Z - Responding to POST_TASKS_EXECUTION message
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.969Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.969Z - Done responding to the client handleRunPostTasksExecution
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.969Z - Handled json message POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.970Z - Time taken for 'postTasksExecution' 0.45744999998714775ms
+[NX v22.7.2 Daemon Client] - 2026-11-30T13:43:17.970Z - [Messenger] Received message, length: 4
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:17.987Z - Closed a connection. Number of open connections: 0
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:58.911Z - [WATCHER]: 0 file(s) created or restored, 4 file(s) modified, 0 file(s) deleted
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:58.911Z - [WATCHER]: File changes detected:
+Created:
+(none)
+Updated:
+  - packages/shared/src/lib/tenants/flotilla.ts
+  - packages/shared/src/lib/tenants/twenty.ts
+  - packages/shared/src/lib/tenants/generic.ts
+  - packages/shared/src/lib/tenants/msi.ts
+Deleted:
+(none)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:58.911Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:58.912Z - [WATCHER]: Processing file changes in outputs
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.112Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.112Z - [REQUEST]: packages/shared/src/lib/tenants/flotilla.ts,packages/shared/src/lib/tenants/twenty.ts,packages/shared/src/lib/tenants/generic.ts,packages/shared/src/lib/tenants/msi.ts
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.112Z - [REQUEST]: 
+[plugin-client] restarting worker for "@nx/angular/plugin"
+[isolated-plugin] spawned worker for "@nx/angular/plugin" (pid: 971442, socket: /tmp/plugin953462-36-995216.36201.sock)
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 971443, socket: /tmp/plugin953462-37-995221.223374.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 971454, socket: /tmp/plugin953462-38-995228.341389.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 971456, socket: /tmp/plugin953462-39-995235.565237.sock)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.144Z - Time taken for 'hash changed files from watcher' 1.3300950000993907ms
+[plugin-worker] "@nx/angular/plugin" (pid: 971442) listening on /tmp/plugin953462-36-995216.36201.sock
+[isolated-plugin] connected to worker for "@nx/angular/plugin" (pid: 971442)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.268Z - Time taken for 'start-plugin-worker:@nx/angular/plugin' 149.31791400001384ms
+Time taken for 'plugin worker 971442 code loading' 102.145772ms
+[plugin-worker] "@nx/angular/plugin" (pid: 971442) connected
+[plugin-worker] "nx/core/package-json" (pid: 971454) listening on /tmp/plugin953462-38-995228.341389.sock
+Time taken for 'plugin worker 971454 code loading' 109.163995ms
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 971443)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.288Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 164.0138389999047ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 971443) listening on /tmp/plugin953462-37-995221.223374.sock
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 971454)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.288Z - Time taken for 'start-plugin-worker:nx/core/package-json' 157.66560199996457ms
+[plugin-worker] "nx/core/package-json" (pid: 971454) connected
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 971443) connected
+[plugin-worker] "nx/core/project-json" (pid: 971456) listening on /tmp/plugin953462-39-995235.565237.sock
+Time taken for 'plugin worker 971443 code loading' 116.74777700000001ms
+Time taken for 'plugin worker 971456 code loading' 109.09257400000001ms
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 971456)
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.297Z - Time taken for 'start-plugin-worker:nx/core/project-json' 159.37994999997318ms
+[plugin-worker] "nx/core/project-json" (pid: 971456) connected
+[plugin-worker] "nx/core/package-json" (pid: 971454) loaded successfully
+[plugin-worker] "nx/core/project-json" (pid: 971456) loaded successfully
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 971443) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 11.65372099999999ms
+[plugin-worker] "@nx/angular/plugin" (pid: 971442) loaded successfully
+[isolated-plugin] shutting down worker for "@nx/angular/plugin" after createNodes
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.403Z - Time taken for 'build-project-configs' 276.5889820000157ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.403Z - Time taken for 'createNodes:merge' 3.111371999955736ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.403Z - Time taken for 'get-all-workspace-files' 0.20505600003525615ms
+Time taken for 'build typescript dependencies' 0.36047700000000304ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.433Z - [SYNC]: collect registered sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.434Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.434Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.434Z - Time taken for 'total execution time for createProjectGraph()' 33.502329999930225ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.434Z - Time taken for 'createDependencies' 29.57613499998115ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.434Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 29.427707999944687ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.434Z - Time taken for 'createMetadata' 0.021010000025853515ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:43:59.434Z - Time taken for 'serialize graph' 3.7229809999698773ms
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:44:48.899Z - [WATCHER]: Processing file changes in outputs
+[NX v22.7.2 Daemon Server] - 2026-11-30T13:44:48.956Z - [WATCHER]: Processing file changes in outputs
+[NX v22.7.2 Daemon Server] - 2026-11-30T16:43:58.918Z - [WATCHER]: Stopping the watcher for /home/m/develop/product/onboarded (sources)
+[NX v22.7.2 Daemon Server] - 2026-11-30T16:43:58.919Z - [WATCHER]: Stopping the watcher for /home/m/develop/product/onboarded (outputs)
+[NX v22.7.2 Daemon Server] - 2026-11-30T16:43:58.921Z - Server stopped because: "10800000ms of inactivity"

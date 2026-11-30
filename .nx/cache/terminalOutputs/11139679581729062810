@@ -1,0 +1,18 @@
+> scripts/py packages/core/scripts/generate_adapters.py --all --ts-only
+
+
+Generating tenant: flotilla
+  wrote  packages/shared/src/lib/tenants/flotilla.ts
+  ✔  Equinor Flotilla + ISAR v1.0.0 — 13 ops, 5 rules, 7 schemas, 6 clusters
+
+Generating tenant: generic
+  wrote  packages/shared/src/lib/tenants/generic.ts
+  ✔  Onboarded v1.0.0 — 10 ops, 5 rules, 0 schemas, 0 clusters
+
+Generating tenant: msi
+  wrote  packages/shared/src/lib/tenants/msi.ts
+  ✔  Onboarded.MSI v4.0.0 — 48 ops, 5 rules, 6 schemas, 9 clusters
+
+Generating tenant: twenty
+Validation FAILED for tenant 'twenty' (1 error(s)):
+  ✗  Missing top-level key: 'scan_rules'

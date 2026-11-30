@@ -18,7 +18,7 @@
 
 REPO=${REPO:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)}
 if [ -x "$REPO/.venv/bin/python" ]; then PY=${PY:-$REPO/.venv/bin/python}; else PY=${PY:-python3}; fi
-export PYTHONPATH="$REPO/packages/api/src:$REPO/packages/dba/src:$REPO/packages/admin-cli/src${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH="$REPO/packages/api/src:$REPO/packages/dba/src:$REPO/packages/admin-cli/src:$REPO/packages/agent/src${PYTHONPATH:+:$PYTHONPATH}"
 GATE_FAST=${GATE_FAST:-0}; GATE_STRICT=${GATE_STRICT:-0}; GATE_VERBOSE=${GATE_VERBOSE:-0}
 GATE_LOG_DIR=${GATE_LOG_DIR:-$REPO/.gates/logs}
 mkdir -p "$GATE_LOG_DIR"

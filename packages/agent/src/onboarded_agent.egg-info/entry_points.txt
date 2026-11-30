@@ -1,0 +1,2 @@
+[console_scripts]
+ob-agent = onboarded_agent.__main__:main

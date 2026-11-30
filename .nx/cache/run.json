@@ -1,8 +1,8 @@
 {
   "run": {
-    "command": "nx build @onboarded/portal",
-    "startTime": "2026-11-26T09:13:32.777Z",
-    "endTime": "2026-11-26T09:13:37.380Z",
+    "command": "nx run-many -t typecheck",
+    "startTime": "2026-11-30T13:43:06.162Z",
+    "endTime": "2026-11-30T13:43:14.936Z",
     "inner": false
   },
   "tasks": [
@@ -10,23 +10,45 @@
       "taskId": "@onboarded/core:generate-ts",
       "target": "generate-ts",
       "projectName": "@onboarded/core",
-      "hash": "8106542299879623949",
-      "startTime": "2026-11-26T09:13:32.792Z",
-      "endTime": "2026-11-26T09:13:32.863Z",
+      "hash": "11781502193298616412",
+      "startTime": "2026-11-30T13:43:06.177Z",
+      "endTime": "2026-11-30T13:43:06.259Z",
       "params": "",
       "cacheStatus": "cache-miss",
       "status": 0
     },
     {
-      "taskId": "@onboarded/portal:build:production",
-      "target": "build",
-      "projectName": "@onboarded/portal",
-      "hash": "1723333179647115069",
-      "startTime": "2026-11-26T09:13:33.051Z",
-      "endTime": "2026-11-26T09:13:37.363Z",
+      "taskId": "@onboarded/shared:generate",
+      "target": "generate",
+      "projectName": "@onboarded/shared",
+      "hash": "18281350096150070038",
+      "startTime": "2026-11-30T13:43:06.465Z",
+      "endTime": "2026-11-30T13:43:06.476Z",
       "params": "",
       "cacheStatus": "cache-miss",
       "status": 0
+    },
+    {
+      "taskId": "@onboarded/portal:typecheck",
+      "target": "typecheck",
+      "projectName": "@onboarded/portal",
+      "hash": "18016008757281755011",
+      "startTime": "2026-11-30T13:43:06.465Z",
+      "endTime": "2026-11-30T13:43:12.972Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "@onboarded/shared:typecheck",
+      "target": "typecheck",
+      "projectName": "@onboarded/shared",
+      "hash": "10303943910226855011",
+      "startTime": "2026-11-30T13:43:06.476Z",
+      "endTime": "2026-11-30T13:43:14.935Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 1
     }
   ]
 }

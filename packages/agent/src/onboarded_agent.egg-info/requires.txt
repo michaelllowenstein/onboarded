@@ -1,0 +1,6 @@
+pydantic>=2.7
+mcp<3,>=2.0
+
+[test]
+pytest>=8
+anyio>=4
