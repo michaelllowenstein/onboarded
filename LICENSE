@@ -1,21 +1,31 @@
-MIT License
-
-Copyright (c) 2026 [Michael Lowenstein]
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Onboarded — End User License Agreement (EULA)
+Dec 1, 2026 · @Michael Lowenstein
+Draft EULA template for Onboarded, a proprietary, patent-pending application. Fill in bracketed placeholders before use, and have counsel review before distributing to any user.
+1. Grant of License
+Subject to the terms of this Agreement, [COMPANY NAME] ("Licensor") grants you ("Licensee" or "User") a limited, non-exclusive, non-transferable, revocable license to install and use Onboarded (the "Software") solely for [internal business purposes / personal use — specify]. This license does not constitute a sale, and Licensor retains all right, title, and interest in the Software, including all intellectual property rights.
+This license is granted only for the version(s) of the Software Licensor makes available to you, and only for as long as you comply with this Agreement.
+2. Restrictions
+You may not, and may not permit others to:
+• Copy, modify, adapt, translate, or create derivative works of the Software;
+• Reverse engineer, decompile, disassemble, or otherwise attempt to derive the source code, algorithms, or underlying methods of the Software, except to the extent such restriction is prohibited by applicable law;
+• Sell, rent, lease, sublicense, distribute, or otherwise transfer the Software or this license to any third party;
+• Remove, obscure, or alter any proprietary notices (including patent-pending, copyright, or trademark notices) on the Software;
+• Use the Software to build a competing product or service;
+• Use the Software in any manner that violates applicable law.
+3. Intellectual Property & Patent Notice
+The Software, including its source code, object code, design, structure, and any associated documentation, is the exclusive property of Licensor and is protected by copyright, trade secret, and other intellectual property laws. No rights are granted to you other than the limited license expressly set out in Section 1.
+Patent-pending notice: One or more aspects of the Software are the subject of a pending patent application. No license, express or implied, is granted under any patent or pending patent application of Licensor except as may be expressly stated in a separate written agreement. Use of the Software does not grant you any right to practice any patented or patent-pending method or system embodied in it beyond ordinary use of the Software as licensed here.
+Any feedback, suggestions, or improvements you provide regarding the Software may be used by Licensor without restriction or compensation to you.
+4. Confidentiality
+Because the Software relates to a pending patent application, any non-public information you receive about its underlying methods, architecture, or functionality ("Confidential Information") must be kept confidential. You agree not to disclose Confidential Information to any third party without Licensor's prior written consent, and to use it only as necessary to use the Software under this Agreement.
+This obligation does not apply to information that is or becomes publicly available through no fault of yours, or that you can show was already known to you before disclosure. This section is especially important while the patent application remains pending: public disclosure of the underlying invention before (or outside the grace period after) filing can affect patentability in some jurisdictions.
+5. Term and Termination
+This Agreement is effective upon your first use of the Software and continues until terminated. Licensor may terminate this Agreement immediately if you breach any term of this Agreement. You may terminate this Agreement at any time by ceasing use of the Software and destroying all copies in your possession.
+Upon termination, your license to use the Software ends immediately, and Sections 2 (Restrictions), 3 (Intellectual Property & Patent Notice), 4 (Confidentiality), 6 (Disclaimer of Warranty), and 7 (Limitation of Liability) survive termination.
+6. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE UNINTERRUPTED, ERROR-FREE, OR SECURE, OR THAT ANY PENDING PATENT APPLICATION WILL RESULT IN AN ISSUED PATENT.
+7. Limitation of Liability
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, REVENUE, DATA, OR GOODWILL, ARISING FROM YOUR USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. LICENSOR'S TOTAL LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED [THE AMOUNT YOU PAID FOR THE SOFTWARE / A FIXED CAP, e.g. $100].
+8. Governing Law & Miscellaneous
+This Agreement is governed by the laws of THE UNITED STATES & CANADA, without regard to conflict-of-law principles. Any dispute arising under this Agreement shall be resolved in the courts located in THE UNITED STATES & CANADA, and you consent to personal jurisdiction there.
+If any provision of this Agreement is held unenforceable, the remaining provisions remain in full force. This Agreement constitutes the entire agreement between you and Licensor regarding the Software and supersedes any prior agreements. Licensor may update this Agreement from time to time; continued use of the Software after an update constitutes acceptance of the revised terms.
